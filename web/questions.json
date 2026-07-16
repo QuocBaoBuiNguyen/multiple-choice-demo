@@ -1,0 +1,5002 @@
+[
+ {
+  "question": "What is the Q-code for true bearing from the station?",
+  "options": [
+   "QTE.",
+   "QDM",
+   "QDR",
+   "QFE"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A message concerning an aircraft being threatened by grave and imminent danger, requiring immediate assistance is called....",
+  "options": [
+   "class B message.",
+   "flight safety message.",
+   "urgency message.",
+   "distress message"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Air-ground communication is considered to be...",
+  "options": [
+   "One-way communication from stations or locations on the surface of the earth to aircraft.",
+   "One-way communication from aircraft to stations or locations on the surface of the earth.",
+   "Two- way communication from aircraft and stations or locations on the surface of the earth",
+   "a method in which telecommunications between two stations can take place in both directions simultaneously."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In descending order, the priority of the following messages in the aeronautical mobile service is:",
+  "options": [
+   "Meteorological message, direction finding message, flight safety message.",
+   "Flight regularity message, distress message, meteorological message.",
+   "Flight safety message,meteorological message, flight regularity message",
+   "Flight safety message, direction finding message, urgency message."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "As the pilot of G-ACME, you need to know your magnetic track to the aerodrome at Karlsgrab. What message should you transmit to the aerodrome ATS unit?",
+  "options": [
+   "'Karlsgrab Approach, Golf Alfa Charlie Mike Echo request QFE'.",
+   "'Karlsgrab Homer, Golf Alfa Charlie Mike Echo request QDR'.",
+   "'Karlsgrab Homer,Golf Alfa Charlie Mike Echo request QDM'",
+   "'Karlsgrab Approach, Golf Alfa Charlie Mike Echo request QTE'."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What does 'HS' mean on an airfield listing?",
+  "options": [
+   "Available from sunrise to sunset.",
+   "Available to meet operational requirements.",
+   "Available during the hours of scheduled operations",
+   "Available from sunset to sunrise."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You are unsure of the holding procedure at the relevant VOR or NDB. How should you ask ATC for assistance with that?",
+  "options": [
+   "\"Say again holding information'.",
+   "'Request holding instructions’",
+   "'Request holding information'.",
+   "'Confirm holding procedure'."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is a TMA?",
+  "options": [
+   "Transponder Mandatory Area.",
+   "Terminal Control Area",
+   "Traffic Control Area.",
+   "Transition Mandatory Altitude."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is a TMA?",
+  "options": [
+   "Transponder Mandatory Area.",
+   "Terminal Control Area",
+   "Traffic Control Area.",
+   "Transition Mandatory Altitude."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What are the Q codes used to establish altitude and height?",
+  "options": [
+   "QDM and QNE.",
+   "QFE and QNE.",
+   "QNH and QFE",
+   "QTE and QUJ."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What does the term Expected Approach Time mean?",
+  "options": [
+   "The holding time over the radio facility from which the instrument approach procedure for a landing will be initiated.",
+   "The time at which ATC expects that an arriving aircraft,following a delay,will leave the holding point to complete its approach for a landing",
+   "The time at which an arriving aircraft expects to arrive over the appropriate designated navigation aid serving the destination aerodrome.",
+   "The time at which an arriving aircraft, upon reaching the radio aid serving the destination aerodrome, will commence the instrument approach procedure for a landing."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the abbreviation RNAV mean?",
+  "options": [
+   "Radar aided navigation.",
+   "Route navigation.",
+   "Area navigation",
+   "Radio navigation."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In RTF phraseology what does the abbreviation LPV stand for?",
+  "options": [
+   "Localiser performance with vertical guidance",
+   "Localiser procedure with vertical guidance.",
+   "Limited parallel and vertical visibility.",
+   "Localiser parallel and vertical visibility."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What does the abbreviation PAPI mean?",
+  "options": [
+   "Precise Aircraft Power Indications.",
+   "Perform Aerodrome Pattern if Instructed.",
+   "Precision Approach Path Indicator",
+   "Planned Aircraft Personnel Instructions."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What does D-ATIS stand for?",
+  "options": [
+   "Data Link -Automated Terminal Information Station.",
+   "Data Link -Automatic Terminal Information Station.",
+   "Data Link - Automatic Terminal Information Service",
+   "Data Link -Automated Terminal Information Service."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The priority of the instruction taxi to runway 05 is...",
+  "options": [
+   "greater than runway 07 cleared to land.",
+   "greater than caution, construction work left of taxiway.",
+   "the same as line- up runway 07 and wait",
+   "greater than transmit for QDM."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What does the abbreviation MLS mean?",
+  "options": [
+   "Microwave landing system",
+   "Minimum safe level.",
+   "Mean sea level.",
+   "Minimum sector level."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the messages listed below shall not be handled by the aeronautical mobile service?",
+  "options": [
+   "Radio teletype messages",
+   "Meteorological messages.",
+   "Urgency messages.",
+   "Flight safety messages."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What does the abbreviation \"HX\" mean?",
+  "options": [
+   "No specific working hours",
+   "Sunrise to sunset.",
+   "Continuous day and night service.",
+   "Sunset to sunrise."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An aircraft is flying en route when the pilot makes the following call: \"Bern_, BIGJET 347, passing 3000 ft, turning inbound BANOX, climbing FL60\". Which is the most suitable suffix for the Bern station?",
+  "options": [
+   "GROUND.",
+   "CONTROL",
+   "ARRIVAL.",
+   "TOWER."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the abbreviation AFIS mean?",
+  "options": [
+   "Aerodrome flashing identification signal.",
+   "Aerodrome flight information service",
+   "Aeronautical flight information system.",
+   "Automatic flight information service."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the term \"duplex communication\" mean?",
+  "options": [
+   "One way communication from stations or locations on the surface of the Earth to aircraft.",
+   "One way communication from aircraft to stations or locations on the surface of the Earth.",
+   "Communication between two stations that can take place in both directions simultaneously",
+   "Communication relating to air navigation that is for all aircraft and stations within range."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "A message concerning aircraft parts and material urgently required is...",
+  "options": [
+   "a flight security message.",
+   "a flight safety message.",
+   "an urgency message.",
+   "a flight regularity message"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When flying in accordance with IFR, which of the following best describes the term Visual approach?",
+  "options": [
+   "A visual manoeuvre executed by an IFR flight when the weather conditions at the aerodrome of destination are equal to or better than the required VMC minima.",
+   "An extension of an instrument approach procedure to bring an aircraft into position for landing on a runway which is not suitably located for straight-in-approach.",
+   "An approach executed by an IFR flight unable to maintain VMC.",
+   "An approach by an IFR flight when either part or all of an instrument approach procedure is not completed and the approach is executed in visual reference to terrain"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "You are entering a hold at the OEM beacon, Your (abbreviated) callsign is S-TA. ATC ask you to report when you pass OEM for the racetrack pattern. You should transmit...",
+  "options": [
+   "'S- TA,OEM outbound'",
+   "'OEM outbound, S-TA'.",
+   "'OEM inbound, S-TA'.",
+   "'S-TA, OEM inbound'."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What does QTE mean?",
+  "options": [
+   "Magnetic Heading to the station.",
+   "True bearing from the station",
+   "True heading to the station (no wind).",
+   "Magnetic bearing from the station."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the Q-code for magnetic bearing from the station?",
+  "options": [
+   "QTE.",
+   "QDR",
+   "QDM.",
+   "QFE."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the abbreviation \"HJ\" mean?",
+  "options": [
+   "Sunset to sunrise.",
+   "Continuous day and night service.",
+   "No specific working hours.",
+   "Sunrise to sunset"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which abbreviation is used for the term control zone?",
+  "options": [
+   "CTR",
+   "CZ.",
+   "CTZ.",
+   "CTA."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Air-ground communication is considered to be...",
+  "options": [
+   "one-way communication and thus duplex.",
+   "one-way communication and thus simplex.",
+   "two- way communication and thus simplex",
+   "two-way communication and thus duplex."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Air-to-ground communication is considered to be...",
+  "options": [
+   "one- way communication from aircraft to stations or locations on the surface of the Earth",
+   "a method in which telecommunication between two stations can take place in both directions simultaneously.",
+   "one-way communication from stations or locations on the surface of the Earth to aircraft.",
+   "two-way communication from aircraft to stations or locations on the surface of the Earth."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which Q-code is used to report altitude?",
+  "options": [
+   "QNJ.",
+   "QFF.",
+   "QFE.",
+   "QNH"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "You are the pilot of an aircraft operating near Bern airport. You require a magnetic heading, in still air, to steer towards the airport. Your registration is G-ABCD. What is the correct transmission to get the heading?",
+  "options": [
+   "G-ABCD, request QDM Bern Approach G-ABCD.",
+   "Bern Approach,G- ABCD,request QDM G- ABCD",
+   "Bern Approach, G-ABCD, request QTE G-ABCD.",
+   "Bern Approach, G-ABCD, request QDR G-ABCD."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the order of priority of the following messages in the aeronautical mobile service?",
+  "options": [
+   "Distress message,urgency message,direction finding message",
+   "Meteorological message, direction finding message, flight regularity message.",
+   "Direction finding message, distress message, urgency message.",
+   "Distress message, flight safety message, urgency message."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following Q codes are solely used to communicate directions and bearings in RTF air-ground communications?",
+  "options": [
+   "QFE and QNH.",
+   "QDM and QDR",
+   "QDM and QFE.",
+   "QNH and QDR."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the abbreviation \"FIR\" mean?",
+  "options": [
+   "Flight information radar.",
+   "Flow information received.",
+   "Flight information region",
+   "Flight information required."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The message to an aeronautical ground station \"please call a taxi-cab for us. We will arrive at 1045\" is:",
+  "options": [
+   "An urgency message.",
+   "An unauthorized message",
+   "A flight regularity message.",
+   "A flight safety messages."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Select the air traffic service in charge of control of local traffic, take-offs and landings at an airport.",
+  "options": [
+   "TOWER",
+   "CONTROL.",
+   "RADAR.",
+   "AIR TRAFFIC CENTRE."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following is the correct suffix for the ATC unit controlling the traffic using the movement area?",
+  "options": [
+   "APPROACH.",
+   "DELIVERY.",
+   "GROUND",
+   "RADAR."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the Q code for the true bearing to a station?",
+  "options": [
+   "QTE.",
+   "QDM.",
+   "QUJ",
+   "QDR."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You are temporarily unsure of your position and wish to plot your position using true bearings from two nearby airfields equipped with DF (direction finding). Which is the correct 'Q' code to use?",
+  "options": [
+   "QUJ.",
+   "QDM.",
+   "QDR.",
+   "QTE"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The priority of the pilot`s message request QDM is....",
+  "options": [
+   "less than descend to flight level....",
+   "less than request climb to flight level....",
+   "same as latest QNH 1018 ?.",
+   "greater than turn left heading....,"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What does QDR mean?",
+  "options": [
+   "True bearing from the station.",
+   "Magnetic Heading to the station (no wind).",
+   "Magnetic bearing from the station",
+   "True heading to the station."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You are the pilot of an aircraft registration G-ABCD. You are flying cross country and wish to know your true bearing from Bern airport. Which option gives a correct transmission?",
+  "options": [
+   "Bern Approach,G-ABCD,request true bearing,G-ABCD",
+   "Bern Approach, G-ABCD, requesting QDM.",
+   "Bern Approach, G-ABCD, transmitting for true bearing, I say again transmitting for true bearing.",
+   "True bearing, Bern Tower, G-ABCD requesting true bearing."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In radiotelephony communication, what does the word cancel mean?",
+  "options": [
+   "Annul the previously transmitted clearance",
+   "A change has been made to your last clearance.",
+   "Wait and I will call you.",
+   "Consider that transmission as not sent."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In radiotelephony communication, which word or phrase shall be used in order to repeat for clarity or emphasis?",
+  "options": [
+   "I say again",
+   "Verify.",
+   "Confirm.",
+   "Read back."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What does the instruction \"Go around\" mean?",
+  "options": [
+   "Carry out a missed approach",
+   "Make a 360° turn.",
+   "Overtake the aircraft ahead.",
+   "Proceed with your message."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "During an IFR flight, ATC passes the pilot the following message: 'D-EASA, reset squawk 5416, new QNH 1022, contact Bern Control on 124.680'. The pilot's read back contains the...",
+  "options": [
+   "squawk,the new QNH and the new assigned frequency",
+   "new assigned frequency only.",
+   "new QNH only.",
+   "new assigned frequency and the new QNH. The controller can see the squawk on the radar screen."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "How should aircraft XY-ABC call Stephenville TOWER on initial call?",
+  "options": [
+   "Stephenville XY-ABC.",
+   "Stephenville TOWER XY- ABC",
+   "Stephenville TOWER X-BC.",
+   "TOWER XY-ABC."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is SELCAL?",
+  "options": [
+   "A system in which two-way radiotelephony communication can be established between two aircraft of the same operator.",
+   "A system provided for direct exchange of information between ATS units.",
+   "A system that permits selective calling of individual aircraft over a radiotelephone channel linking a ground station with the aircraft,which is unmonitored by the aircraft crew",
+   "A system in which two-way radiotelephony communication between more than two stations can take place simultaneously, when they are in the area of jurisdiction of the same ATS unit."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What's the recommended speech rate in radio telecommunications.",
+  "options": [
+   "200 words per minute.",
+   "150 words per minute.",
+   "90 words per minute.",
+   "100 words per minute"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What would be the controllers response to a request from Fastair 345 for a time check? (23:31UTC)",
+  "options": [
+   "Fastair 345 time two three three one",
+   "Fastair 345 one one three one.",
+   "Fastair 345 time check three one UTC.",
+   "Fastair 345 time check twenty three thirty one."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You are flying an aircraft with the callsign Jetset 376, at 2000 ft, with the altimeter set to 1015 hPa. ATC ask you to report the level. What is the correct reply?",
+  "options": [
+   "2000 ft,QNH 1015,Jetset 376",
+   "Jetset 376 maintaining 2000 ft.",
+   "Jetset 376 is maintaining level 2000 ft on QNH 1015.",
+   "Maintaining level 2000 ft, Jetset 376."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You are operating flight QuickJet 123 and have departed from the aerodrome Bucharest Otopeni. You are about to exit the TMA. Bucharest Approach instructs you to contact Bucharest Control on 125.155. How do you acknowledge the transfer?",
+  "options": [
+   "QuickJet 123 contacting 125.155.",
+   "Roger QuickJet 123.",
+   "125,155 QuickJet 123",
+   "Contacting Bucharest Control QuickJet 123."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which traffic message from ATC is most likely to make you change your heading or level?",
+  "options": [
+   "Traffic, twelve o'clock, 500 ft below, opposite direction.",
+   "Traffic, six o'clock, same level, behind you.",
+   "Traffic, six o'clock, 500 ft above, opposite direction.",
+   "Traffic,twelve o'clock,same level,opposite direction"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In accordance with ICAO radiotelephony communication procedures what is the meaning of the phrase \"CONFIRM\"?",
+  "options": [
+   "I have received your: clearance, instruction, action, information.",
+   "Examine a system or procedure to identify an obvious or possible problem.",
+   "I request verification of: a clearance,instruction,action,information",
+   "My last transmission is ended, and I expect a response from you in due time."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In general, what is the radiotelephony call sign suffix for the aeronautical station providing radar service?",
+  "options": [
+   "RADAR-CONTROL.",
+   "CONTROL.",
+   "RADAR-SERVICE.",
+   "RADAR"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which of the following calls is a general call?",
+  "options": [
+   "YX-DEF Stephenville CONTROL.",
+   "YX-ABC, YX-BCD, YX-CDE Stephenville CONTROL.",
+   "ALL STATIONS Stephenville CONTROL",
+   "YX-EFG, YX-FGH over."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In radiotelephony communication, what does the word recleared mean?",
+  "options": [
+   "An error has been made in my last transmission.",
+   "A change has been made to your last clearance",
+   "Consider that transmission as not sent.",
+   "Permission for proposed action granted."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The pilot is approaching the destination and the runway is already in sight. How should the pilot ask for a visual approach?",
+  "options": [
+   "\"Fastair 123, ready visual approach.\"",
+   "\"Fastair 123,request visual approach.’’.",
+   "\"Fastair 123, able visual approach.\"",
+   "\"Fastair 123, field in sight. Any chance for a visual approach?\""
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An aircraft callsign can be abbreviated after satisfactory communication has been established, no confusion is likely to arise, and...",
+  "options": [
+   "if the aircraft station deems it necessary to call the ground station with its abbreviated callsign.",
+   "after the aircraft station and the ground station agree to use the abbreviated callsign.",
+   "after the abbreviated callsign has been used by the ground station",
+   "if there are a lot of other communications on the frequency."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which of the following should always be spelled out in a transmission (using the radiotelephony spelling alphabet)?",
+  "options": [
+   "The type of aircraft in an aircraft callsign.",
+   "The telephony designator used in an aircraft callsign.",
+   "The identification letter of the current Automatic Terminal Information Service",
+   "The names of radio navigation aids such as VORS and NDBs, and waypoints."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An ATS uses the phrase \"BREAK BREAK\". They are indicating that:",
+  "options": [
+   "I am indicating the separation between portions of the message.",
+   "I am shortly going on a break.",
+   "I am ceasing transmission to one callsign and immediately commencing communications with another callsign in a busy R/ T environment",
+   "An aircraft is in distress and all other transmissions must cease."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "When can you change your callsign from the callsign entered at item 7 of your flight plan to your aircraft registration?",
+  "options": [
+   "Only when instructed to by ATC,which will be temporary,in the interests of safety",
+   "Following an approved request to ATC.",
+   "Never.",
+   "Whenever you consider it necessary."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which report should the pilot make during an approach when the aircraft is 15 km from touchdown?",
+  "options": [
+   "LONG APPROACH.",
+   "LONG FINAL",
+   "STRAIGHT-IN APPROACH.",
+   "EXTEND DOWNWIND."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Select the letter code for HB-FRO.",
+  "options": [
+   "Hotel Bravo Fox Roma Olka.",
+   "Hotel Bravo Foxtrot Romeo Oscar",
+   "Hotel Bravo Foxy Romeo Oscar.",
+   "Hector Brasil Foxtrot Romeo Oscar."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When would the phrase \"revert to flight plan call sign\" be used?",
+  "options": [
+   "When changing to the next sector frequency.",
+   "If the aircraft station deems it necessary to call the ground station with its flight plan call sign.",
+   "Never.",
+   "When there is a likelihood that confusion may occur because of similar call signs"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In radiotelephony communication, what phrase shall be used when asking for the readability of a transmission?",
+  "options": [
+   "Report readability.",
+   "Read you loud and clear.",
+   "Radio check",
+   "Read back."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "MSAW stands for...",
+  "options": [
+   "Minimum Surface Altitude Warning.",
+   "Minimum Sector Area Warning.",
+   "Minimum Safe Altitude Warning",
+   "Minimum Sector Altitude Warning."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What would you transmit to ATC if you only understood the first part of their message to you?",
+  "options": [
+   "Confirm all after (last word received clearly).",
+   "Repeat from (last word received clearly).",
+   "Reclear all from (last word received clearly).",
+   "Say again all after ( last word received clearly)"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the correct way of spelling out ERL VOR in a radio message?",
+  "options": [
+   "Echo Romeo Lima VOR",
+   "Echo Romeo Lina VOR.",
+   "Echao Romeo Lima VOR.",
+   "Echo Rome Lima VOR."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You are in aircraft D-CURE. What is the correct read back to the following message \"Runway in use 10, Wind 130/10kts, Braking action poor, QNH 1008\"",
+  "options": [
+   "RWY 10, Wind 130/10kts, QNH 1008, DCURE.",
+   "RWY 10,QNH 1008,DCURE",
+   "RWY 10, RE.",
+   "QNH 1008."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "ATC clears Fastair 345 to descend from FL 100 to FL 80. What is the correct read back by the pilot?",
+  "options": [
+   "Down to flight level 80, Fastair 345.",
+   "Descending to 80, Fastair 345.",
+   "Leaving flight level 100 descending to flight level 80,Fastair 345",
+   "Leaving 100 to 80, Fastair 345."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which form shall be used when first contacting a ground station, if the aircraft registration marking is used as a call sign?",
+  "options": [
+   "The first three characters of the aircraft registration marking.",
+   "The last three characters of the aircraft registration marking.",
+   "All characters of the aircraft registration marking",
+   "The first letter and the last two characters of the aircraft registration marking."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What phrase should a pilot use to acknowledge that they have received ATIS Information Golf?",
+  "options": [
+   "We have the ATIS Golf.",
+   "We have the information.",
+   "Weather Golf received.",
+   "Information Golf"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "ATC gives the following instruction \"Fastair 123 traffic 9 o clock, 5 miles, opposite direction, same level, report in sight\". You do not see the traffic but you have a TCAS TA from the traffic. Your response is:",
+  "options": [
+   "\"Looking Fastair 123’’",
+   "\"Searching Fastair 123\".",
+   "\"TCAS TA, Fastair 123\".",
+   "\"Monitoring TCAS, Fastair 123\"."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is SELCAL?",
+  "options": [
+   "An air to ground communications system that is not monitored by the aircrew",
+   "An air to air communications system.",
+   "A system for exchange of messages between Air Traffic Service Units via the Aeronautical Fixed Telephone Network.",
+   "A system which enables multiple stations to transmit simultaneously."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In voice communications what language and phraseology is recommended?",
+  "options": [
+   "English only.",
+   "ICAO standard phraseology or plain language",
+   "ICAO standard phraseology or the English language.",
+   "ICAO standard phraseology."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "How should a pilot terminate the read-back of an ATC clearance?",
+  "options": [
+   "With his own aircraft call sign",
+   "With the word wilco.",
+   "With the word roger.",
+   "With the ATC ground station call sign."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "How should the altimeter setting QNH 1000 be transmitted?",
+  "options": [
+   "QNH One zero, zero, zero.",
+   "One zero, zero, zero hectopascals.",
+   "QNH one thousand",
+   "One zero, zero, zero."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In radiotelephony communication, what does the word contact mean?",
+  "options": [
+   "Establish radio contact with ( another given station)",
+   "Listen out on (frequency).",
+   "That is correct.",
+   "Radar contact established."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You suspect that the FMS may be affected by erroneous inputs from some receivers. To confirm your position you propose to plot true bearings from two radio stations with VDF facilities. What should you request from each station?",
+  "options": [
+   "QNH.",
+   "QTE",
+   "QDR.",
+   "QDM."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Must a general call be acknowledged?",
+  "options": [
+   "Yes, from all stations in a random sequence.",
+   "No",
+   "Yes, from all stations in the sequence they have been addressed.",
+   "Yes, but only from the station first called."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the meaning of the phrase \"Break Break\" when used by an Air Traffic Services unit?",
+  "options": [
+   "I hereby indicate that all stations shall omit read-backs.",
+   "I hereby indicate the separation between messages transmitted to different aircraft in a very busy environment",
+   "I hereby indicate that an urgent message has to be transmitted by any receiving station to another station with which radiocommunication has previously been broken.",
+   "I hereby indicate that an incident has occurred and that I will shortly cease to provide Air Traffic Services."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the radiotelephony call sign for the aeronautical station providing flight information service?",
+  "options": [
+   "FLIGHT INFORMATION CENTRE.",
+   "INFORMATION",
+   "CONTROL.",
+   "FLIGHT CENTRE."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "During the transmission of numbers containing a decimal point the term DECIMAL...",
+  "options": [
+   "must be spoken only if followed by three digits.",
+   "must always be transmitted",
+   "can be omitted if no chance of misunderstanding exists.",
+   "can be omitted with friendly ATS units only."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "How shall a pilot ask for a QFE?",
+  "options": [
+   "Normally speaking the letters as a complete word.",
+   "Using the Morse Codes.",
+   "Using the spelling and phonetic alphabet.",
+   "Normally speaking using the constituent letters"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In radiotelephony communication, what does the term break break indicate?",
+  "options": [
+   "The separation between messages transmitted to different aircraft in a very busy environment",
+   "My transmission has ended but I expect a response from you.",
+   "The separation between portions of a message transmitted to an aircraft station.",
+   "The exchange of transmissions is ended and no response is expected."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the correct meaning of the standard word ROGER?",
+  "options": [
+   "I have received all of your last transmission",
+   "I am standing by to receive your message.",
+   "I shall comply with your instruction.",
+   "I shall reply later."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which elements of instructions or information shall always be read back?",
+  "options": [
+   "Time check, runway-in-use, altimeter settings, level instructions, SSR codes.",
+   "Runway- in- use,altimeter settings,SSR codes,level instructions, heading and speed instructions",
+   "Surface wind, visibility, ground temperature, runway-in-use, altimeter settings, heading and speed instructions.",
+   "Runway-in-use, visibility, surface wind, heading instructions, altimeter settings."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When is the ICAO Phonetic alphabet used to spell out words?",
+  "options": [
+   "Always when cleared to a navaid or waypoint.",
+   "When the crew is unsure of the correct pronunciation and to avoid lack of intelligibility",
+   "Always when cleared to a VOR.",
+   "Always when reading aircraft registration or cleared to a waypoint or navaid."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "During radar vectoring, the controller asks the pilot of XY-ABC to turn on to heading 360°. What is the correct read back of this instruction?",
+  "options": [
+   "Heading three six zero,X- BC",
+   "A read back is not necessary as XY-ABC has been identified.",
+   "Heading three hundred sixty, X-BC.",
+   "Heading north, X-BC."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which elements of a position report cannot be omitted?",
+  "options": [
+   "Aircraft identification, position, next position.",
+   "Aircraft identification,position,time",
+   "Aircraft identification, position, time, level.",
+   "Aircraft identification, position, level."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the radiotelephony call sign for the aeronautical station indicating approach control radar departures?",
+  "options": [
+   "DEPARTURE",
+   "RADAR.",
+   "CONTROL.",
+   "APPROACH."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the correct call sign of Fastair 345 in the initial call to the aerodrome control tower and the approach control unit, if the aircraft has a maximum take-off weight of more than 136 tonnes?",
+  "options": [
+   "Fastair 345 heavy",
+   "Fastair 345 wide body.",
+   "Fastair 345.",
+   "Heavy Fastair 345."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the correct way to transmit and read back frequency 120.375 MHz (VHF channel separated by 25 KHz)?",
+  "options": [
+   "One two zero three seven.",
+   "One two zero decimal three seven five.",
+   "One twenty decimal three seven.",
+   "One two zero decimal three seven"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The controller instructs you to \"STOP SQUAWK CHARLIE, WRONG INDICATION\". This means that the controller...",
+  "options": [
+   "wants you to deselect the altitude reporting function on your transponder",
+   "wants you to switch off your transponder completely.",
+   "has an incorrect position indication for your aircraft on his/her primary radar.",
+   "is informing you that he/she can only determine your bearing within 10 degrees."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What does the instruction \"Orbit right\" mean?",
+  "options": [
+   "Right-hand circuits are in use.",
+   "Leave the runway to the right.",
+   "Turn right to avoid other traffic.",
+   "Make 360° turns to the right"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "How should the instruction to contact Stephenville RADAR on 132.0083 MHz be phrased?",
+  "options": [
+   "Contact Stephenville RADAR 132.0083.",
+   "Contact Stephenville RADAR 132.010",
+   "Changing over to Stephenville RADAR.",
+   "Contact Stephenville RADAR Frequency 132.0083."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An Airbus A319, registration G-HTBD has the callsign 'Sunny Air HTBD!. What is the abbreviated form of this callsign?",
+  "options": [
+   "Sunny Air BD",
+   "Airbus HT.",
+   "Airbus BD.",
+   "Sunny Air HT.."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You are on the apron at Bucharest Otopeni and have asked TWR for a radio check. Otopeni TWR replies: 'Quickjet 123 Tower reading you five'. What was the readability of your transmission?",
+  "options": [
+   "Perfectly readable",
+   "Readable but with difficulty.",
+   "Readable.",
+   "Readable now and then."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In radiotelephony communication, which phrase shall be used if you want to say: Communication is difficult. Please send every word or group of words twice?",
+  "options": [
+   "Say again, say again.",
+   "Words twice",
+   "Repeat twice.",
+   "Message second time."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which of the following weather phenomena should be reported to ATC?",
+  "options": [
+   "Light turbulence.",
+   "Embedded cumulonimbus ( CB)",
+   "Sandstorm, well left of your track.",
+   "Streaks of altostratus (AS) clouds ahead of you."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What may be omitted in a read back to the controller? 1.Traffic information.2. Radar control 3. Transition level 4. Level instructions",
+  "options": [
+   "1, 3 and 4.",
+   "1",
+   "3.",
+   "1, 2 and 3."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "To indicate that the aircraft is no longer occupying the active runway, a pilot shall report to the controller...",
+  "options": [
+   "clear of runway.",
+   "runway vacated",
+   "runway free.",
+   "runway cleared."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Shall an ATC route clearance always be read back?",
+  "options": [
+   "No, if the content of the ATC clearance is clear and no confusion is likely to arise.",
+   "No, if the communication channel is overloaded.",
+   "No, if the ATC route clearance is transmitted in a published form (e.g. Standard Instrument Departure Route/SID).",
+   "Yes,unless authorized otherwise by the ATS authority concerned"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is used by ATC to separate a part of a message?",
+  "options": [
+   "Over.",
+   "Wait out.",
+   "Break",
+   "Break break."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the readability scale?",
+  "options": [
+   "A-E.",
+   "1 – 10.",
+   "1- 5",
+   "0-5."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In the event that a controller issued a clearance or an instruction contradictory to the TCAS Resolution Advisory (RA), the flight crew will follow the RA and inform the controller:",
+  "options": [
+   "\"Unable Now\".",
+   "\"Unable,TCAS RA\"",
+   "\"Wilco after TCAS RA\".",
+   "\"Unable to Comply\"."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the pilots response when instructed by ATC to \"When reaching FL120 contact 'call sign' 118.4\"",
+  "options": [
+   "\"Leaving FL120 contact 'call sign' 118.4\".",
+   "\"Passing FL120 contact 'call sign' 118.4\".",
+   "\"At FL120 contact 'call sign' 118.4\".",
+   "\"When reaching FL120 contact 'call sign' 118.4\""
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In radiotelephony communication, what does the word approved mean?",
+  "options": [
+   "I repeat for clarity or emphasis.",
+   "Permission for proposed action granted",
+   "That is correct.",
+   "Authorized to proceed under the conditions specified."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The initial call of an aircraft starts with 'Swiss Radar, Flyer 311 Super.... What is the reason for the addition of 'Super' to the call sign?",
+  "options": [
+   "It is an ambulance flight requesting priority due to the critical condition of the patient.",
+   "The maximum take off mass of that aircraft is 137 tonnes or more.",
+   "The relevant aircraft is capable of cruising at supersonic speeds.",
+   "The type of that aircraft is listed as 'Super' by the competent authority"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When shall an aircraft in the 'heavy' wake turbulence category include the word Heavy immediately after its call sign e.g. Fastair 345 heavy?",
+  "options": [
+   "In all calls.",
+   "In the initial call to the aerodrome control tower and the approach control unit",
+   "It can be avoided because it is visible on the flight plan.",
+   "In all calls to the aerodrome tower and the approach control unit."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What would be the response to the following transmission from ATC. \"Loopair 125 turn right heading 050 for separation\".",
+  "options": [
+   "\"Right 050 for separation Loopair 125\".",
+   "\"Turn right heading 050 Loopair 125’’",
+   "\"Heading 050 for separation Loopair 125\".",
+   "\"Wilco Loopair 125\"."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "How shall a pilot inform the control tower that he is prepared for take-off?",
+  "options": [
+   "Ready for take-off.",
+   "Ready to go.",
+   "Ready to line-up.",
+   "Ready for departure"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Your aircraft registration is G-ZBKN. Your flight number is BA 0093. Your approved company callsign is 'Speedbird'. How may that be abbreviated?",
+  "options": [
+   "G-BKN.",
+   "Speedbird 0093",
+   "British Airways 0093.",
+   "BA 0093."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Aside from the mandatory information that must be read back to a controller, which of the following information can be excluded in a readback?",
+  "options": [
+   "Pressure Settings.",
+   "Traffic information",
+   "Transition Level.",
+   "Airspeed Instructions."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "From your cruising altitude at FL 240, you want to descend to flight level 100. What is your transmission to the radar controller?",
+  "options": [
+   "Request flight level one-hundred.",
+   "Request descent to flight level one-zero-zero.",
+   "Request descent to flight level one hundred",
+   "We would like to start descent to flight level one-zero-zero."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "ATC instruct you to contact Stephenville Tower and there is no response on the new frequency. What action should you take?",
+  "options": [
+   "Try an alternative frequency.",
+   "Attempt to contact on 121.5 Mhz",
+   "Contact other aircraft for relay.",
+   "Return to previous frequency"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "On the flight deck a successful 'logon procedure' enables...",
+  "options": [
+   "activation of the Mode S capability of the aircraft.",
+   "radar identification of the aircraft by ATC.",
+   "voice communications to be established between the aircraft and an aeronautical ground station.",
+   "a CPDLC connection to be established between an ATS unit and the aircraft"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "It is now 23:37 local time in London Gatwick on 20 December. A pilot requests a time check before start up. What will be the answer of the controller, omitting the call sign?",
+  "options": [
+   "Time one one three seven papa mike.",
+   "Time check three seven UTC.",
+   "Time check two three three seven UTC.",
+   "Time two three three seven"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which phrase shall be used if you want to say \"Pass me the following information...?\"",
+  "options": [
+   "Check.",
+   "Say again.",
+   "Report",
+   "Request."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft call sign may be abbreviated when communication has been (1)____________ and (2)___________ is likely to occur.",
+  "options": [
+   "( 1) established;( 2) NO confusion",
+   "(1) attempted; (2) an error.",
+   "(1) established; (2) NO error.",
+   "(1) attempted; (2) as little confusion as possible."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An aircraft has been cleared to cross an active runway and advised to report when it has completed the crossing and left the runway. What is the correct wording for this report?",
+  "options": [
+   "'Fastair 345 runway clear'.",
+   "'Fastair 345 crossing completed'.",
+   "'Fastair 345 runway vacated’",
+   "'Fastair 345 clear of runway'."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What does TCAS mean?",
+  "options": [
+   "Traffic Control Aircraft System.",
+   "Traffic Alert System.",
+   "Traffic Collision Avoidance System",
+   "Traffic Collision Addressing System."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the correct response to the following message from ATC? \"Globe Air 345 line up and wait runway 23 left.\"",
+  "options": [
+   "Line up runway 23, Globe Air 345.",
+   "Line up and wait runway 23 left,Globe Air 345",
+   "Globe Air 345 line up.",
+   "Globe Air 345 line up and wait runway 23 left, awaiting take-off clearance."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An aircraft is on the approach to land. At what point during the approach would the pilot report 'Final'?",
+  "options": [
+   "At a distance of 4 nm or less from the landing runway",
+   "As soon as visual contact with the aerodrome is established.",
+   "When established on the extended centreline of the runway.",
+   "At a distance of 5 nm or greater from touchdown."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following communications contains the standard indication that radar vectoring is completed?",
+  "options": [
+   "Clear of traffic, direct LESDO.",
+   "Set heading to LESDO.",
+   "Resume own navigation to LESDO",
+   "Radar failure, proceed LESDO."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In radiotelephony communication, what does the word disregard mean?",
+  "options": [
+   "Annul the previously transmitted clearance.",
+   "An error has been made in this transmission.",
+   "Wait and I will call you.",
+   "Consider that transmission as not sent"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which phraseology would ATC use to ask if a pilot is able to accept a visual approach?",
+  "options": [
+   "Acknowledge visual approach runway (number).",
+   "Advise able to accept visual approach runway ( number)",
+   "Check if OK for visual approach runway (number).",
+   "Confirm visual approach runway (number)."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "A Boeing 747 is registered as F-JACD, it is timetabled as Air France flight AF 1234 and uses the airline call sign. Which of the following is a correct full call sign?",
+  "options": [
+   "Air France 34 Heavy.",
+   "Air France FCD.",
+   "Boeing 747 ACD.",
+   "Air France JACD Heavy"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which of the following is correct with regards to phraseology when transmitting radio messages?",
+  "options": [
+   "Use ICAO phraseology,abbreviations or plain language",
+   "Always in English.",
+   "Use ICAO Phraseology or English.",
+   "Always use ICAO phraseology."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What number on the readability scale means 'readable now and then'?",
+  "options": [
+   "1.",
+   "4.",
+   "2",
+   "3."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "ATC instructs you to use a new call sign of SKYFALL ZULU GOLF. The correct phraseology is:",
+  "options": [
+   "Change your call sign to Skyfall Zulu Golf",
+   "BAdopt company call sign Skyfall Zulu Golf.",
+   "ATC would not pass a change of call sign and would only use the flight plan callsign.",
+   "Adopt the callsign Skyfall Zulu Golf."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A radio transmission which is 'readable but with difficulty' would correspond to which number on the readability scale?",
+  "options": [
+   "2.",
+   "4.",
+   "3",
+   "5."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "ATC ask if you are able to proceed parallel offset. What does this mean?",
+  "options": [
+   "Can you join the localiser offset for a parallel approach.",
+   "Can you maintain a track parallel to the one you have been cleared on",
+   "Can you rejoin track under own navigation if cleared off track.",
+   "Can you join formation with another aircraft travelling in the same direction."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which station suffix may approve pre-departure clearance?",
+  "options": [
+   "Dispatch.",
+   "Departure.",
+   "Information.",
+   "Delivery"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "How are aeronautical stations referred to?",
+  "options": [
+   "Aeronautical station location and suffix of service provided",
+   "Telephony designator of Aeronautical station identity and a service requested.",
+   "Name of location and a service requested.",
+   "Aeronautical station identity and service provided."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When transmitting time, which time system shall be used?",
+  "options": [
+   "A Local time (LT), 24-hour clock.",
+   "Co- ordinated universal time ( UTC)",
+   "Local time (LT) A.M. and P.M.",
+   "No specific system, as only the minutes are normally required."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What must the crew complete before using controller pilot datalink communication (CPDLC)?",
+  "options": [
+   "The logon (notification phase), including Flight Number.",
+   "The logon ( notification phase),including aircraft unique identifier",
+   "Establish two-way voice communications before declaring CPDLC.",
+   "Nothing - simply start using the CPDLC functions."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "For which of the following messages is a read back is NOT needed?",
+  "options": [
+   "Clearance to backtrack on RWY in use.",
+   "Altimeter setting.",
+   "Wind velocity",
+   "Clearance to take off."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The crew of an aircraft parked on the apron are listing to the ATC frequency in use. Omitting call signs, which of the following messages refers to PBN?",
+  "options": [
+   "'Leave Victor Lima Charlie VOR on radial 150'.",
+   "'Unable RNP4 due to loss of RAIM’",
+   "'India Victor Charlie DME out of service!.",
+   "'Expect VOR zulu approach runway 12'."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does good transmitting technique mean?",
+  "options": [
+   "Transmit long messages without interruption in order to avoid blocking the frequency for a long time.",
+   "Keep the microphone far away since it improves the readability.",
+   "Speak very loudly into the microphone.",
+   "Use a normal conversation tone,speak clearly and distinctly"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Before transmitting the pilot should...",
+  "options": [
+   "make sure that the aircraft is levelled off.",
+   "make sure that the emergency frequency is tuned in at the same time.",
+   "write the message and read it during the transmission.",
+   "listen in on the frequency to be used to ensure no interference will occur with another station that is already transmitting"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "It is 20:43 UTC. A pilot is fourteen minutes from the next waypoint, the CMB VOR, when he/she is asked to give an estimate for CMB. What is the correct reply?",
+  "options": [
+   "Estimate Charlie Mike Bravo VOR fifty seven.",
+   "Estimate Charlie Mike Bravo VOR two zero five seven",
+   "Estimate Charlie Mike Bravo VOR twenty fifty seven.",
+   "Estimate Charlie Mike Bravo VOR zero eight five seven."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the meaning of the phrase Radar service terminated?",
+  "options": [
+   "You will no longer be provided with radar control",
+   "You are now leaving the Terminal Area.",
+   "ATC wants you to continue VFR.",
+   "ATC wants you to reset transponder."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "It is the 23rd December and you are in London, the local time is 2325 hrs. What do you readback for a time check?",
+  "options": [
+   "Two thre two five UTC.",
+   "Two two two five.",
+   "Two three two five",
+   "Twenty two twenty five."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the pilot`s read back for the ATC instruction climb to 2500 feet?",
+  "options": [
+   "Climbing to two thousand five hundred feet",
+   "Up to two thousand five hundred.",
+   "Climbing to two thousand five hundred.",
+   "Climbing to two point five."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the requirement regarding the read-back of conditional clearances?",
+  "options": [
+   "It is compulsory to read-back only the elements of a conditional clearance that can be complied with in full.",
+   "They shall be read back in a manner to clearly indicate that they have been understood",
+   "They shall NOT be read back or acknowledged.",
+   "They should be replied to only if unable to comply."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When instructed by ATC to change frequency you find that it is silent and have no contact. What is the appropriate action?",
+  "options": [
+   "Return to previous frequency and re- establish contact with them",
+   "Attempt to contact other traffic.",
+   "Switch to 121.5 and attempt to make contact with the station on guard.",
+   "Wait until you are able to make contact."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The abbreviation 'PBN' stands for...",
+  "options": [
+   "point-to-point based navigation.",
+   "performance- based navigation",
+   "procedure-based navigation.",
+   "precision-based navigation."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When under radar control ATC advises \" Traffic 2 o'clock 8 miles same level closing\" An appropriate response would be:",
+  "options": [
+   "\"G-ABCD leaving heading\".",
+   "\"Negative contact request vectors,G- ABCD\"",
+   "\"Acknowledged, looking G-ABCD\".",
+   "\"G-ABCD request heading\"."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "A radio transmission which is 'readable now and then' would correspond to which number on the readability scale?",
+  "options": [
+   "5.",
+   "4.",
+   "2",
+   "3."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "How shall a pilot inform a radar control unit that the aircraft is not equipped with transponder?",
+  "options": [
+   "Transponder not available.",
+   "Negative transponder",
+   "Negative squawk.",
+   "No SSR."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What's the recommended speech rate in radio telecommunications.",
+  "options": [
+   "100 words per minute",
+   "90 words per minute.",
+   "200 words per minute.",
+   "150 words per minute."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "F-GTPO is a Robin HR-200 aeroplane. Which of the options below is a correct abbreviation of its call sign?",
+  "options": [
+   "T-PO.",
+   "Robin F-PO.",
+   "F- PO",
+   "Robin 200."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Apart from giving vectors, requesting a report of position, requesting the aircraft to  make turns and the use of SSR, what other way is there for ATC to identify an aircraft?",
+  "options": [
+   "Climb or descend 300 ft with Mode C.",
+   "Request bearing and direction information from a prominent object/ radio aid",
+   "Climb or descend 300 ft with Mode C and make a 360° orbit to the left.",
+   "Request relay from adjacent traffic."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "MSA stands for...",
+  "options": [
+   "Minimum Sector Altitude",
+   "Minimum Safe Area.",
+   "Minimum Safety Altitude.",
+   "Minimum Surface Altitude."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the correct way of transmitting the number 13500 to indicate an altitude or cloud height?",
+  "options": [
+   "one three five hundred.",
+   "one three five zero zero.",
+   "one three thousand five hundred",
+   "thirteen thousand five hundred."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Time 17:10 should be transmitted as...",
+  "options": [
+   "five one zero pm.",
+   "seventeen ten.",
+   "Five one zero.",
+   "one seven one zero"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The radar controller is transmitting: \"Confirm squawk\". What does he mean?",
+  "options": [
+   "The controller wants you to transmit your bearing.",
+   "The controller requests the registration of the aircraft.",
+   "The controller wants to know which code is set on the transponder",
+   "The controller wants you to repeat your last transmission once again."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In radiotelephony communication, what does the word wilco mean?",
+  "options": [
+   "As communication is difficult, I will call you later.",
+   "I have received all of your last transmission.",
+   "I understand your message and will comply with it",
+   "I read you five."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An Airbus A319 is registered as G-HTBD, and has the call sign Sunny Air HTBD. What is the abbreviated form of this call sign?",
+  "options": [
+   "Sunny Air BD",
+   "Airbus HT.",
+   "Airbus BD.",
+   "Sunny Air HT."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What does ACARS mean?",
+  "options": [
+   "Aircraft Alert System.",
+   "Alert Communication Addressing & Reporting System.",
+   "Aircraft Communication Alerting System.",
+   "Aircraft Communication Addressing & Reporting System"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which of these statements best describes the meaning of the phrase Standby?",
+  "options": [
+   "Continue on present heading and listen out.",
+   "Permission granted for action proposed.",
+   "Select STANDBY on the SSR transponder.",
+   "Wait and I will call you"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which of the following only lists instructions and information that should always be read back?",
+  "options": [
+   "QNH, SSR code, and approach aid serviceability.",
+   "ATC clearance, speed instructions, and runway state information.",
+   "SSR code,QNH,take- off clearance, and speed instructions",
+   "QNH, weather information, and runway-in-use."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What radiotelephony suffix of an aeronautical station offers a Flight Information Service?",
+  "options": [
+   "Delivery.",
+   "Apron.",
+   "Dispatch.",
+   "Tower"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When should words be spelt out according to the radiotelephony spelling alphabet in a radio transmission?",
+  "options": [
+   "Any time it is a waypoint or VOR.",
+   "When the crew is unfamiliar with the area.",
+   "Any time it is a callsign or instruction to proceed directly to the specified waypoint.",
+   "If the spelling of proper names,service abbreviations and words is doubtful"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "You hear a strange radio transmission: '1, 2, 3, 4, Lille Approach'. What have you just heard?",
+  "options": [
+   "Lille Approach Time Check broadcast.",
+   "Test transmission by Lille Approach",
+   "Other aircraft trying to contact Lille Approach.",
+   "Lille Approach informing all aircraft to change to frequency 123.4."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which phrase shall be used to confirm that a message has been repeated correctly?",
+  "options": [
+   "That is right.",
+   "That is affirmative.",
+   "Correct",
+   "Affirm."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the correct way of transmitting the number 3500 when indicating an altitude or an height?",
+  "options": [
+   "Three five hundred.",
+   "Three five zero zero.",
+   "Three thousand five hundred",
+   "Three five double zero."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which R/T phrase should the pilot use if he/she receives an instruction from ATC that he/she cannot carry out?",
+  "options": [
+   "Negative instruction.",
+   "Unable followed by a reason",
+   "Impossible to make it.",
+   "Disregard with an explanation why."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "How would the controller ask Fastair 345 for its SSR capability?",
+  "options": [
+   "Fastair 345 report squawk.",
+   "Fastair 345 confirm transponder operating.",
+   "Fastair 345 report SSR.",
+   "Fastair 345 advise transponder capability"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the correct read back to the following conditional clearance? \"EC-ANB, behind the landing C172, line up runway 13 behind.\"",
+  "options": [
+   "Line up runway 13, EC-ANB.",
+   "Behind the landing C172,line up runway 13 behind,EC-ANB",
+   "Line up runway 13, behind, EC-ANB.",
+   "Behind the landing C172, line up runway 13, EC-ANB."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Select the option that states correctly how the following numbers are to be transmitted in a radio message: Squawk 2400, altitude 2400 ft.",
+  "options": [
+   "Squawk two four zero zero,altitude two thousand four hundred",
+   "Squawk two thousand four hundred, altitude two thousand four hundred.",
+   "Squawk two four zero zero, altitude two four zero zero.",
+   "Squawk two thousand four hundred, altitude two four zero zero."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the radiotelephony call sign suffix for the aeronautical station indicating clearance delivery?",
+  "options": [
+   "CLEARANCE.",
+   "GROUND.",
+   "RADIO.",
+   "DELIVERY"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which of the items below must always be read back to ATC?",
+  "options": [
+   "Work in progress on the movement area.",
+   "ATC route clearances",
+   "TWY lights unserviceability.",
+   "Radio checks."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The time is 4:15 pm. What is the correct way of transmitting this time if there is any possibility of confusion about the hour?",
+  "options": [
+   "One six one five",
+   "Sixteen fifteen.",
+   "Four fifteen in the afternoon.",
+   "Four fifteen P.M."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the correct letter code for the call sign \"HB-FPT\"?",
+  "options": [
+   "Hotel Bravo Foxtrot Papa Tango",
+   "Hector Bravo Fox Papa Tango.",
+   "Hector Bravo Foxtrot Papa Tango.",
+   "Hotel Bravo Fox Papa Tango."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In radiotelephony communication, what does the word monitor mean?",
+  "options": [
+   "Establish radio contact with another aircraft.",
+   "Examine a system or procedure.",
+   "Wait and I will call you.",
+   "Listen out on ( frequency)"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "If ATC have experienced a failure of their CPDLC, what should they transmit?",
+  "options": [
+   "'All stations CPDLC unable' (followed by the ATSU name).",
+   "'All stations CPDLC message failure' (followed by the ATSU name).",
+   "'All stations CPDLC failure' ( followed by the ATSU name)",
+   "'All stations CPDLC not working' (followed by the ATSU name)."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft call sign may be abbreviated when communication has been (1). (2).is likely to occur.",
+  "options": [
+   "(1) established; (2) NO error.",
+   "(1) attempted; (2) as little confusion as possible.",
+   "( 1) established;( 2) NO confusion",
+   "(1) attempted; (2) an error."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Regardless of your position, with what reference are time figures transmitted?",
+  "options": [
+   "Greenwich time.",
+   "Winter time.",
+   "Local time.",
+   "UTC"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which of these phrases is used to inform the control tower that a pilot performs a missed approach?",
+  "options": [
+   "Will make another approach.",
+   "Pulling up.",
+   "Going around",
+   "Overshooting."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "RADAR instructs aircraft X-BC: \"X-BC squawk standby\". What does this mean?",
+  "options": [
+   "X-BC is requested to standby on the frequency.",
+   "X- BC is requested to switch to standby position",
+   "X-BC is requested to stand by for radar vectors.",
+   "X-BC is requested to standby as the radar controller is busy."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "A radio transmission which is \"readable but with difficulty\" would correspond to which number on the readability scale?",
+  "options": [
+   "4.",
+   "5.",
+   "2.",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "During an approach ATC require you to hold due to reduced separation with preceeding traffic. The correct phraseology is:",
+  "options": [
+   "\"F-GO make a three sixty turn left for sequencing\".",
+   "\"F- GO make a three hundred and sixty degree turn left for sequencing\"",
+   "\"F-GO rotate left for sequencing\".",
+   "\"F-GO make a complete turn left for sequencing\"."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which phrase should a pilot use to inform ATC that they are initiating a missed approach procedure?",
+  "options": [
+   "Missed approach.",
+   "Pulling up.",
+   "Going around",
+   "Overshooting."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft is instructed to hold short of the runway-in-use. What is the correct phraseology to indicate it will follow this instruction?",
+  "options": [
+   "Holding short",
+   "Roger.",
+   "Wilco.",
+   "Will stop before."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In radiotelephony communication, what does the word acknowledge mean?",
+  "options": [
+   "Repeat all of this message back to me exactly as received.",
+   "Pass me the following information.",
+   "Repeat all of your last transmission.",
+   "Let me know that you have received and understood this message"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The procedure, carried out by crew members, which enables an ATS unit to establish a CPDLC connection with the aircraft is called...",
+  "options": [
+   "'ground forwarding!.",
+   "'contact'.",
+   "'update'.",
+   "'logon'"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the correct phraseology for a temporary suspension of transponder operation?",
+  "options": [
+   "A Squawk standby",
+   "Squawk ident.",
+   "XPDR standby.",
+   "XPDR off."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which word shall be used to ask a station whether you have correctly received a message, clearance, instruction, etc.?",
+  "options": [
+   "Verify.",
+   "Acknowledge.",
+   "Correct.",
+   "Confirm"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Aircraft XY-ABC is making a test transmission with Stephenville TOWER on frequency 118. 7. What is the correct phrasing for this transmission?",
+  "options": [
+   "Stephenville TOWER,XY- ABC radio check 118.7",
+   "Stephenville TOWER, XY-ABC frequency check.",
+   "Stephenville TOWER, XY-ABC pre-flight check.",
+   "Stephenville TOWER, XY-ABC signal check."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You are on stand 513 at Terminal 5 London Heathrow. Which of the following is the comect phraseology for requesting pushback?",
+  "options": [
+   "Globe Air 261, terminal 5 stand 513 request pushback.",
+   "Ground control,Globe Air 261 request pushback,stand 513",
+   "Globe Air 261, stand 513 request pushback.",
+   "Globe Air 261 terminal request pushback."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "A pilot is flying F-GTPO. The controller says: \"F-PO, when passing 1500 ft, contact Lille Approach 126.475\". What will be the reply?",
+  "options": [
+   "126.475, F-PO.",
+   "When passing 1500 ft, contacting 126.475, F-PO.",
+   "When passing 1500 ft,126.475,F-PO",
+   "Contacting 126.475, F-PO."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What does the phrase Squawk 1234? mean?",
+  "options": [
+   "Give a short count for DF (direction finder).",
+   "Select code 1234 on the SSR transponder",
+   "Standby on frequency 123.4 MHZ.",
+   "Make a test transmission on 123.4 MHz."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An Airbus A340 is registered as D-AIFC, it is timetabled as Lufthansa flight LH0057, and uses the callsign 'Lufthansa.... Which is the correct abbreviated callsign the pilot would use?",
+  "options": [
+   "Lufthansa FC",
+   "Lufthansa Airbus FC.",
+   "Lufthansa D-AIFC.",
+   "A340 D-AIFC."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the correct way of spelling out HB-JYC in a radio message?",
+  "options": [
+   "Hotel Bravo India Victor Charlie.",
+   "Hotel Bravo India Yankee Charlie.",
+   "Hotel Bravo Juliet India Kilo.",
+   "Hotel Bravo Juliet Yankee Charlie"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which of the following abbreviated call signs of aircraft XY-ABC is correct?",
+  "options": [
+   "X- BC",
+   "XY-BC.",
+   "BC.",
+   "ABC."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You are using the callsign 'ABC 312', and another aircraft comes on frequency with the callsign 'Echo 312'. What action may the controller take?",
+  "options": [
+   "Both aircraft must start to use their registrations as their callsigns.",
+   "You may be instructed to change the type of callsign temporarily",
+   "You may be asked to make up a new callsign.",
+   "No action is required as the first part of each callsign is different."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Aircraft D-CURE is doing a test transmission with Hamburg Ground on 121.8. What is the correct answer ATC should reply to the test transmission if it is perfectly readable?",
+  "options": [
+   "Hamburg Ground D-CURE read you 5.",
+   "Hamburg Ground on 121.8 D-CURE read you perfectly.",
+   "D- CURE Hamburg Ground read you 5",
+   "D-CURE Hamburg Ground on 121.8 read you 5."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In order to avoid a CB a pilot wants to turn right to a magnetic heading of 100 degrees. What is the correct way to ask the ATC unit for permission?",
+  "options": [
+   "Request right turn to heading one-hundred degrees.",
+   "Request right turn to heading one-double-0.",
+   "Request right turn,heading one- zero- zero",
+   "Request right turn to heading one-point-zero-zero."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You receive the following clearance from TWR:'Quickjet 123 Runway 08R cleared for take-off.What should you read back?",
+  "options": [
+   "Cleared for take-off Quickjet 123.",
+   "Runway 08R cleared for take- off Quickjet 123",
+   "Wilco Quickjet 123 taking-off from runway 08R.",
+   "Wilco taking-off Quickjet 123."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "After the Resolution Advisory (RA) response is completed and a return to the ATC clearance or instruction is initiated, pilots should use the following phraseology:",
+  "options": [
+   "\"Clear of conflict\".",
+   "\"Clear of RA, returning to (assigned clearance)\".",
+   "\"Clear of conflict,returning to ( assigned clearance)\"",
+   "\"Roger RA\"."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You require radar vectors to establish on the localiser at 8nm. The appropriate transmission to ATC would be:",
+  "options": [
+   "\"GABCD request 8nm final’’",
+   "\"GABCD request straight in approach\".",
+   "\"GABCD request vectors for 8nm final for the localiser\".",
+   "\"GABCD request vectors 8 nm final\"."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The time is 9:20 A.M. What is the correct way of transmitting this time if there is no possibility of confusion about the hour?",
+  "options": [
+   "Two zero this hour.",
+   "Two zero",
+   "Twenty.",
+   "Nine twenty A.M."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "RADAR informs aircraft X-BC: \"X-BC identified\". What does this mean?",
+  "options": [
+   "X-BC is not visible on the radar screen.",
+   "X-BC should operate the IDENT-button.",
+   "Radar identification has been achieved",
+   "X-BC should perform an identification turn."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What does the phrase \"Roger\" mean?",
+  "options": [
+   "direct answer in the negative.",
+   "Cleared for take-off or cleared to land.",
+   "I have received all of your last transmission",
+   "A direct answer in the affirmative."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the radiotelephony call sign for the aeronautical station providing a flight information service?",
+  "options": [
+   "CONTROL.",
+   "INFORMATION",
+   "FLIGHT INFORMATION CENTRE.",
+   "FLIGHT CENTRE."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which phrase shall be used if you want to say \"I should like to know... or I wish to obtain...?\"",
+  "options": [
+   "Confirm.",
+   "Report.",
+   "Acknowledge.",
+   "Request"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In radiotelephony communication, which word or phrase shall be used to indicate that a change has been made to the last clearance and this new clearance supersedes the previous clearance or part thereof?",
+  "options": [
+   "Cleared.",
+   "Recleared",
+   "Break break.",
+   "Approved."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An aircraft is flying north-east at 2500 feet. TOWER requests heading and level. What is the correct response?",
+  "options": [
+   "Heading 45 at 2500 feet.",
+   "045 and 2500.",
+   "Heading 045 at 2500 feet",
+   "Heading north-east at level 25."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You receive a message via the CPDLC, and the message is \"MAINTAIN PRESENT SPEED\". The pilot can comply and must select a response. Which of the following is the correct closing response?",
+  "options": [
+   "AFFIRM.",
+   "ROGER WILCO.",
+   "ROGER.",
+   "WILCO"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What radiotelephony transmission should be made when an aircraft starts a descent?",
+  "options": [
+   "Leaving FL 200.",
+   "Leaving level 200 for level 120.",
+   "Leaving FL 200,descending to FL 120",
+   "Starting descent."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which phrase shall be used if you want to say \"Yes?\"",
+  "options": [
+   "Yes.",
+   "Affirm",
+   "Affirmative.",
+   "Roger."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the instruction \"Fastair 345 reset 1240?\" mean?",
+  "options": [
+   "Fastair 345 is instructed to stop squawk 1240 immediately.",
+   "Fastair 345 is requested to reselect assigned code 1240",
+   "Fastair 345 is informed that radar service is terminated at time 12:40.",
+   "Fastair 345 is requested to set new code 1240."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In radiotelephony communication, on the readability scale what does Readability 1 mean?",
+  "options": [
+   "Perfectly readable.",
+   "Readable but with difficulty.",
+   "Readable.",
+   "Unreadable"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Three of the following callsign suffixes indicate that you are in contact with an Air Traffic Services unit. Which callsign indicates you are not talking to an ATS unit?",
+  "options": [
+   "Dispatch",
+   "Approach.",
+   "Tower.",
+   "Ground."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When an aeronautical station broadcasts information to more than one station, the call starts with..",
+  "options": [
+   "please listen.",
+   "all stations",
+   "message to all aircraft on this frequency.",
+   "general broadcast."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the phrase \"Go ahead\" mean?",
+  "options": [
+   "Taxi on.",
+   "Yes.",
+   "Proceed with your message",
+   "Pass me the following information."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Fastair 345 is instructed to contact Stephenville RADAR on channel 132.010 MHz. How would Fastair 345 advise RADAR that it is not 8.33 KHz equipped?",
+  "options": [
+   "Negative frequency 132.010.",
+   "Negative eight point three three",
+   "Negative on 132.008.",
+   "Negative channel 132.0083."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the term clearance limit mean?",
+  "options": [
+   "The time of expiry of an air traffic control clearance.",
+   "The time after which an air traffic control clearance will be automatically cancelled, if the flight has not been commenced.",
+   "The time at which an aircraft is given an air traffic control clearance.",
+   "The point to which an aircraft is granted an air traffic control clearance."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the correct way of transmitting 1001 as a QNH?",
+  "options": [
+   "QNH one double zero one.",
+   "QNH one zero zero one",
+   "QNH one thousand and one.",
+   "QNH one double O one."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which of the following abbreviated call signs of Cherokee XY-ABC is correct?",
+  "options": [
+   "Cherokee X-ABC.",
+   "Cherokee XY-BC.",
+   "Cherokee X-BC.",
+   "Cherokee BC"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In radiotelephony communication, which word or phrase shall be used to indicate a separation between portions of a message?",
+  "options": [
+   "Over.",
+   "Stop.",
+   "Break",
+   "I say again."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In radiotelephony communication, what does the word negative mean?",
+  "options": [
+   "I say again.",
+   "Consider that transmission as not sent.",
+   "Annul the previously transmitted clearance.",
+   "That is not correct"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When can a pilot use an abbreviated call sign of his/her aircraft?",
+  "options": [
+   "When satisfactory communication has been established and provided it will NOT be confusing to do so.",
+   "Never.",
+   "When first establishing contact with an aeronautical station.",
+   "Only if it has first been abbreviated by the aeronautical station"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "You have been calling a station without getting an answer. How long time at least is recommended to wait before making a second call?",
+  "options": [
+   "10 sec",
+   "Wait until the station calls you.",
+   "30 sec.",
+   "3 sec."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which phrase shall be used if the repetition of an entire message is required?",
+  "options": [
+   "Say again",
+   "Repeat your last transmission.",
+   "Repeat your message.",
+   "What was your message?"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "How should the call sign F-GTPO be transmitted in a radio message?",
+  "options": [
+   "Fox Golf Tango Papa Oscar.",
+   "Fox Golf Tango Papa Oliver.",
+   "Fox Golf Tango Papa Oliver.",
+   "Foxtrot Golf Tango Papa Oscar"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the abbreviated call sign of Fastair 2345?",
+  "options": [
+   "No abbreviated form",
+   "Fastair 45.",
+   "2345.",
+   "Fastair 345."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Fastair 345 has been instructed to contact Stephenville ARRIVAL on frequency 118.0.How should the aircraft indicate that it will follow this instruction?",
+  "options": [
+   "118.0 Fastair 345",
+   "Changing to ARRIVAL Fastair 345.",
+   "Changing over Fastair 345.",
+   "Stephenville ARRIVAL Fastair 345."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which word or phrase shall be used when giving authorization to proceed under specified conditions?",
+  "options": [
+   "Go ahead.",
+   "Cleared",
+   "Approved.",
+   "I say again: proceed."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In radiotelephony communication, which word shall be used to indicate that an error has been made in a transmission or message?",
+  "options": [
+   "Correct.",
+   "Negative.",
+   "Correction",
+   "Disregard."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the correct suffix to use when establishing radio contact with an area control centre?",
+  "options": [
+   "CONTROL",
+   "RADIO.",
+   "CENTRE.",
+   "CONTROL CENTRE."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of these phrases is used to communicate that Consider that transmission as not sent?",
+  "options": [
+   "My last transmission is cancelled.",
+   "Disregard",
+   "Cancel my last message.",
+   "Forget it."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Following a reported RA the controller shall not attempt to modify the flight control path, unless the pilot announces:",
+  "options": [
+   "\"Roger RA\".",
+   "\"Clear of conflict returning to ( assigned clearance)’’",
+   "\"Clear of RA, returning to (assigned clearance)\".",
+   "\"Clear of conflict\"."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "How should a pilot inform the control tower that they have to abandon the take- off manoeuvre?",
+  "options": [
+   "Aborting take-off.",
+   "Abandoning take-off.",
+   "Cancelling take-off.",
+   "Stopping"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the correct phraseology to tell ATC that you are not RNAV equipped?",
+  "options": [
+   "Negative RNAV",
+   "Unable RNAV.",
+   "No RNAV.",
+   "Negative RNAV equipment."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An aircraft is cruising with reduced thrust at Mach 0.80 and is able to fly at Mach 0.85. What is the correct reply if ATC asks \"Are you able to increase to Mach 0857\"",
+  "options": [
+   "Roger.",
+   "Negative.",
+   "Wilco.",
+   "Affirm"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A pilot reading back a given QNH setting of 1000 hPa should transmit...",
+  "options": [
+   "QNH one TOU- SAND",
+   "QNH one, zero, zero, zero.",
+   "One, zero, zero, zero.",
+   "One, zero, zero, zero hectopascals."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "RADAR instructs aircraft X-BC: \"X-BC squawk ident\". What does this mean?",
+  "options": [
+   "X-BC should perform an identification turn of at least 020 degrees.",
+   "X-BC shall reselect his assigned mode and code.",
+   "Radar identification has been achieved by correlating an observed radar blip with aircraft XY-ABC.",
+   "X- BC shall operate the IDENT button"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An aircraft is at cruising level when severe turbulence affects its capability to maintain the height-keeping requirements for RVSM. The pilot should inform ATC by transmitting...",
+  "options": [
+   "'Negative RVSM'.",
+   "'RVSM not approved due turbulence'.",
+   "'Unable RVSM due to turbulence’",
+   "'Not RVSM any more due to turbulence'."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What does the phrase \"Read back\" mean?",
+  "options": [
+   "Let me know that you have received and understood this message.",
+   "Check and confirm with originator.",
+   "Did you correctly receive this message?",
+   "Repeat all,or the specified part,of this message back to me exactly as received"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the radiotelephony call sign for the aeronautical station providing surface movement control of aircraft on the manoeuvring area?",
+  "options": [
+   "CONTROL.",
+   "TOWER.",
+   "GROUND",
+   "APPROACH."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "When in contact with Lille Approach on 118.550 MHz, a pilot receives an odd transmission: \"One two three four, Lille Approach.\" What is the reason for this transmission?",
+  "options": [
+   "Lille Approach has just conducted a test transmission",
+   "Lille Approach is asking all stations to change frequency to 123.400 MHz.",
+   "Lille Approach has just provided a time check to all stations.",
+   "Lille Approach is receiving a call from another station called One two three four."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What phrase should ATC use when transmitting the runway visual range (RVR) for runway 16?",
+  "options": [
+   "RVR runway 16 touchdown_meters,mid- point_meters,stop end_meters",
+   "RVR at the beginning of runway 16 ismeters.",
+   "The values of the transmissometer are meters and meters.",
+   "RVR runway 16 meters diagonal meters diagonal_meters."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When the term CAVOK is used in an aviation routine weather report (METAR), what are the values of visibility and cloud?",
+  "options": [
+   "Visibility 10 km or more,no cloud below 5000 feet/ GND",
+   "Visibility more than 5000 m, no cloud below 1500 m/GND.",
+   "Visibility 10 km or more, no cloud below 1500 feet/GND.",
+   "Visibility more than 8 km, no cloud below 3000 feet/GND."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "How is the visibility in an aviation routine weather report (METAR) expressed in plain language?",
+  "options": [
+   "Up to 1500 m in metres,above in kilometres.",
+   "Up to 5000 m in metres, above in kilometres",
+   "In feet and nautical miles.",
+   "In nautical miles only."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the correct way of expressing visibility?",
+  "options": [
+   "Visibility 1.2 kilometres.",
+   "Visibility 1.2 nautical miles.",
+   "Visibility 1200 metres",
+   "Visibility 1200 feet."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In flight, approaching the destination airfield, the pilot is listening to the broadcast ATIS message. Regarding clouds, assuming there are no CBS reported, this ATIS message will report...",
+  "options": [
+   "information about all clouds in the TMA concerned.",
+   "all clouds at all altitudes in the vicinity of the destination airfield, and in areas where approach procedures are defined.",
+   "only clouds below 1500 m (5000 ft).",
+   "clouds below 1500 m ( 5000 ft) or below the highest minimum sector altitude,whichever is greater"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When the term Broken is used in an aviation routine weather report -METAR-, what is the amount of cloud covering the sky?",
+  "options": [
+   "Clear sky below 5000 feet.",
+   "8 octas below 10000 feet.",
+   "1 to 4 octas.",
+   "5 to 7 octas"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In radiotelephony, the correct way to transmit the following wind vector and speed \"170 degrees, 18 knots, gusting 30 knots\" is...",
+  "options": [
+   "wind one seven zero degrees one eight knots gusting three zero knots",
+   "wind one hundred and seventy degrees one eight knots gusting three zero knots.",
+   "wind one seven zero degrees eighteen knots gusting maximum thirty knots.",
+   "wind one hundred and seventy degrees eighteen knots gusting thirty knots."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In a runway report, what does friction coefficient 0.45? mean?",
+  "options": [
+   "Braking action not measurable.",
+   "Braking action medium.",
+   "Braking action good",
+   "Braking action poor."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What unit(s) of measurement shall be used for surface wind speed in aerodrome weather reports in accordance with ICAO Annex 3?",
+  "options": [
+   "Feet per second (ft/sec).",
+   "Kilometres per hour (km/h).",
+   "Metres per second ( m/s) or knots ( kt)",
+   "Statute miles per hour (MPH) or natural units."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The pilot of an aircraft in flight wants to obtain weather information for the destination airport. If available, a D-VOLMET can be obtained...",
+  "options": [
+   "by tuning a specific HF frequency.",
+   "by tuning a specific VHF frequency.",
+   "via ADSB.",
+   "via data link"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A wind of 160 degrees, 18 knots, gusting to 30 knots is transmitted as...",
+  "options": [
+   "Wind one six zero degrees eighteen knots gusting three zero knots.",
+   "Wind one six zero degrees one eight knots gusting three zero knots",
+   "Wind one hundred and sixty degrees eighteen knots gusting to thirty knots.",
+   "Wind from hundred and sixty at eighteen knots gusting to thirty knots."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Information about an aerodrome with an ATIS is also included in the list of VOLMET reports. The QNH is transmitted in...",
+  "options": [
+   "Only ATIS report",
+   "Only VOLMET report",
+   "Both ATIS & VOLMET reports.",
+   "Neither ATIS nor VOLMET report"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You are concerned about the cloud ceiling at your destination 300 nm away. Where can you get the latest weather information?",
+  "options": [
+   "Call FIS and ask if the TAF has been amended.",
+   "Listen to the aerodrome ATIS.",
+   "VOLMET",
+   "Use your TAF from 5 hours ago."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You are 500 nm away from your destination. How can you learn about the latest weather there?",
+  "options": [
+   "D- ATIS through ACARS",
+   "Volmet.",
+   "ATIS of another en route airport.",
+   "ATIS."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The aerodrome weather report includes data on the cloud amount and cloudbase (e.g. BKN 040). The reference for the vertical data is...",
+  "options": [
+   "Aerodrome elevation",
+   "WGS-84 altitude.",
+   "Relevant altimeter setting.",
+   "MSL."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the surface wind at Lisbon according to this METAR? LPPT 150505Z 11006KT 9999 BKN016 M09/M16 Q1006 NOSIG",
+  "options": [
+   "From 110° true, 6 kts.",
+   "Towards 110° magnetic, 6 kts.",
+   "Towards 110° true,6 kts",
+   "From 110° magnetic, 6 kts."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which of the following is correct concerning a METAR?",
+  "options": [
+   "The only cloud type required to be reported is cumulonimbus.",
+   "Observations are made at intervals of 20 minutes.",
+   "Wind direction is reported in degrees true",
+   "The reported visibility is the minimum observed around the horizon."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which information can aircraft in flight obtain by VOLMET?",
+  "options": [
+   "Aviation routine weather reports ( METAR) of specific airports",
+   "Runway reports.",
+   "SPECI and TAF.",
+   "SIGMET."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Given the following METAR select the correct statement:21010KT 2200 SCT015CB BKN025 QNH1020 BLSN",
+  "options": [
+   "Visibility 2200m,QNH1020,blowing snow",
+   "Visibility 2200m, QNH1020, patches light snow.",
+   "Cloud 5 to 7 oktas CB's at 1500ft, QNH 1020.",
+   "Wind in direction 210 at 10 kts, visibility 2200m, QNH1020."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "G-ABCD is wating for ATC to report the runway RVR, the pilot should expect the following: \"G-ABCD runway RVR..............\"",
+  "options": [
+   "500 yards.",
+   "500 metres",
+   "500 feet.",
+   "0.05 km."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is normally used for ATIS broadcasts?",
+  "options": [
+   "DME voice channel.",
+   "NDB frequencies.",
+   "Discrete VHF frequency or/ and VOR",
+   "Voice channel of an ILS."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the definition of CAVOK?",
+  "options": [
+   "Visibility is 10km or more,no significant cloud below 5000ft,no significant weather",
+   "Visibility is 5km or more, no significant cloud below 5000ft, no significant weather.",
+   "Visibility is 5km or more, no significant cloud below 10,000ft, no significant weather.",
+   "Visibility is 10km or more, no significant cloud below 10,000ft, no significant weather."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "With regard to a METAR select the correct statement:",
+  "options": [
+   "Cloud type is only reported for layered cloud in oktas.",
+   "Wind direction is given in degrees true",
+   "Visibility is reported in statute miles.",
+   "A METAR is updated every 20 minutes."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In METAR and SPECI reports, the wind direction is reported in degrees true. The wind passed by the tower to aircraft for landing or take-off purposes is reported in degrees...",
+  "options": [
+   "grid.",
+   "magnetic",
+   "true.",
+   "compass."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is VOLMET?",
+  "options": [
+   "Volume control meter.",
+   "A device used for measuring cloud base.",
+   "Meteorological station.",
+   "Meteorological information for aircraft in flight"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What does the abbreviation ATIS mean?",
+  "options": [
+   "Air traffic information service.",
+   "Airport terminal information service.",
+   "Automatic terminal information service",
+   "Automatic terminal information system."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "When the term Overcast is used in an aviation routine weather report (METAR), what is the amount of clouds covering the sky?",
+  "options": [
+   "It means poor ground visibility.",
+   "50% or more.",
+   "100%",
+   "Less than 50%."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which of the following statements regarding a METAR is correct:",
+  "options": [
+   "Only CB clouds are reported.",
+   "Wind direction is given in degrees true",
+   "METAR observations are carried out every 20 minutes.",
+   "Visibility given is the minimum visibility observed on the horizon."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When the term Scattered is used in an aviation routine weather report -METAR-, what is the amount of cloud covering the sky?",
+  "options": [
+   "The sky is entirely covered (8 octas).",
+   "More than half but less than the full sky is covered (5 to 7 octas).",
+   "Half or less than half of the sky is covered ( 3 or 4 octas)",
+   "The sky is clear below 5000 feet/GND."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "RVR is expressed in which units of measurement?",
+  "options": [
+   "Kilometres.",
+   "Statute miles.",
+   "Metres",
+   "Feet."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which of the following Q codes are used to communicate pressure settings in RTF air- ground communications?",
+  "options": [
+   "QDM and QDR.",
+   "QFE and QNH",
+   "QNH and QDR.",
+   "QFE and QDM."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "How can aviation routine weather reports (METAR) of specific airports be obtained by aircraft in flight?",
+  "options": [
+   "VOLMET",
+   "ATIS.",
+   "AFIS.",
+   "SIGMET."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the transponder code for radio communication failure?",
+  "options": [
+   "6700.",
+   "7700.",
+   "7500.",
+   "7600"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An aircraft on an IFR flight has been directed by ATC to proceed offset using area navigation (RNAV) WITHOUT a specified limit. Shortly after receiving that instruction the pilot suspects a communication failure. What action should be taken by the pilot?",
+  "options": [
+   "Maintain the last assigned speed and level for the remainder of the flight.",
+   "Descend to maintain contact with the ground and land as soon as possible.",
+   "Re- join the current flight plan route no later than the next significant point",
+   "Maintain the last assigned speed and level for a period of 10 minutes, then proceed according to the current flight plan route."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What action is required by the pilot of an aircraft if he/she is unable to establish radio contact with an aeronautical station?",
+  "options": [
+   "Divert to the alternate airport.",
+   "Try to establish communication with other aircraft or aeronautical stations",
+   "Land at the nearest aerodrome appropriate to the route of flight.",
+   "Squawk mode A code 7500."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When a controlled VFR flight transiting a Control Zone suffers a communications failure, what shall the pilot do?1. Continue to fly in either VMC or IMC as meteorological conditions dictate.2. Continue to fly in VMC.3. Leave the Control Zone by the shortest route taking into account the weather conditions, obstacles and known areas of high traffic density.4. Land as soon as possible at the nearest controlled aerodrome in the Control Zone, watching for visual signals when in the aerodrome traffic circuit.5. Land at the nearest suitable aerodrome.6. Report the aircraft's arrival by the most expeditious means to the appropriate ATS Unit.",
+  "options": [
+   "2,3,5, and 6",
+   "2, 4, and 6.",
+   "1,5, and 6.",
+   "1,4 and 6."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You are flying under IFR, en route, and are experiencing communication failure. How would you proceed in this circumstance?",
+  "options": [
+   "Continue to maintain the last assigned speed and level for at least five minutes and set the transponder code to 7500.",
+   "Weather permitting, proceed in VMC to the nearest suitable aerodrome,reporting your arrival by the most expeditious means to ATC",
+   "Rock the aircraft wings, flash the navigational lights at irregular intervals, and perform radio checks to all possible stations.",
+   "Set the transponder code to 7700, change to VFR and complete the remainder of the flight in VMC."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Should a pilot lose communication during a flight, which are the correct ways of trying to establish communication? 1. Use the company ground frequency. 2. Contact other aircraft. 3. Use the previous frequency. 4. Use the pilot-to-pilot frequency. 5. Use another frequency appropriate to the route. 6. Contact other aeronautical stations. 7. Use the designated standby frequency",
+  "options": [
+   "4, 5, 6, and 7.",
+   "1, 2, 5, and 7.",
+   "1, 3, 4, and 6.",
+   "2,3,5,and 6"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "You are flying in accordance with instrument flight rules in visual meteorological conditions and are experiencing communication failure. What would be the best course of action?",
+  "options": [
+   "Set the transponder code to 7500 and descend to the area minimum altitude at the current position.",
+   "Return to the aerodrome of origin and try to establish communication with the air traffic services unit there.",
+   "Set the transponder code 7700 and maintain the last assigned speed and level for the next 5 minutes.",
+   "Land at the nearest suitable aerodrome,if the flight can be continued in visual meteorological conditions"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When an aircraft fails to establish contact on the designated frequency, on which other frequency should the first attempt to re-establish communications be made?",
+  "options": [
+   "On the appropriate UHF emergency frequency.",
+   "On the previous frequency used.",
+   "On 121.5 MHz.",
+   "On the FIR Search And Rescue frequency."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Having lost two way communications with ATC you have been instructed to acknowledge with changes in direction, changes in SSR and ADS-B. What other method could be used?",
+  "options": [
+   "Contact by telephone.",
+   "Squawk Ident",
+   "Flashing lights.",
+   "Altimeter changes."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "If two-way communication with Air Traffic Services is lost, the aircraft will be instructed to acknowledge by making a specified manoeuvre, or to make SSR code and/or ADS-B transmission changes. What other instructions could the aircraft receive to determine whether the receiver is functioning or not?",
+  "options": [
+   "To operate IDENT",
+   "To operate the aircraft lights.",
+   "To contact the Air Traffic Services unit by phone.",
+   "To operate altimeter reference changes."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When an aircraft flying IFR in IMC encounters radio communication failure as it is being vectored or has been directed by ATC to proceed offset using RNAV without a specified limit, it shall proceed in the most direct manner possible to rejoin the current flight plan route no later than the next significant point. To do this, what has to be taken into consideration?",
+  "options": [
+   "Other aircraft from which separation was provided using vectors, as separation from other traffic becomes the pilot's responsibility.",
+   "The deviations that may be needed to maintain visual separation from all other aircraft.",
+   "The maximum turn to return to the current flight plan route is 45 degrees.",
+   "The applicable minimum flight altitude"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When shall the pilot of an aircraft experiencing communications failure keep a watch for instructions passed by visual signals",
+  "options": [
+   "When crossing a FIR boundary.",
+   "When entering a CTR.",
+   "When the aircraft is forming part of the aerodrome traffic at a controlled aerodrome",
+   "When flying within a control area."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Immediately after take-off, you are experiencing communication failure. What would be an appropriate course of action?",
+  "options": [
+   "Join the traffic circuit to land and try to establish communication with ATC using all available means",
+   "Rock the aircraft wings and flash the navigational lights. at irregular intervals, to signal a communication failure.",
+   "Set the transponder code to 7700 and proceed towards destination, in accordance with the flight plan.",
+   "Proceed on the runway heading, level off at the minimum sector altitude and set the transponder code to 7500."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An IFR flight in IMC conditions is being radar vectored when the aircraft experiences radio communication failure. Taking into consideration the applicable minimum flight altitude, the PIC should.?",
+  "options": [
+   "proceed in the most direct manner possible to rejoin the flight plan route no later than the next significant point",
+   "maintain the last assigned heading for a period of 20 minutes, and then adjust in accordance with the flight plan.",
+   "climb to the Minimum Sector Altitude and hold for a period of 7 minutes, and then rejoin the flight plan route.",
+   "maintain the last assigned heading for a period of 7 minutes, and then adjust in accordance with the flight plan."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What action is required by the pilot of an IFR flight if the aircraft is unable to establish radio contact with an aeronautical station?",
+  "options": [
+   "The pilot shall ensure that the radio equipment is functioning correctly and then make a test transmission on the appropriate frequency for the route being flown.",
+   "The aircraft shall squawk Code 7600 and proceed to its original destination in accordance with its filed flight plan.",
+   "The aircraft shall squawk Code 7500 and land at the nearest suitable aerodrome.",
+   "The aircraft shall attempt to establish communication with other aircraft or other aeronautical stations on frequencies appropriate to the route"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An air traffic controller observes an aircraft's SSR code to be 7600. This indicates.?",
+  "options": [
+   "loss of communication",
+   "an emergency.",
+   "aircraft interception.",
+   "a hijacking."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When an aircraft is unable to establish communication due to receiver failure, it shalltransmit reports and the time of its next intended transmission on the frequency in use. Each transmission has to be preceded by the phrase....",
+  "options": [
+   "PAN PAN.",
+   "UNABLE TO RECEIVE.",
+   "NO RECEPTION TRANSMISSION.",
+   "TRANSMITTING BLIND DUE TO RECEIVER FAILURE"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An aircraft experiencing radio communication failure on an IFR flight in IMC has to hold over the designated navigation aid serving the destination aerodrome..?",
+  "options": [
+   "for 3 minutes, if an expected approach time has not been acknowledged.",
+   "until the expected approach time last received and acknowledged",
+   "until 10 minutes after the expected approach time last received and acknowledged.",
+   "for 5 minutes in any case."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In addition to attempting to establish communications with the appropriate air traffic control unit using all other available means, what should a pilot do if he/she is experiencing communication failure in the aerodrome traffic pattern at a controlled aerodrome?",
+  "options": [
+   "Return to the aerodrome of departure.",
+   "Set the transponder code 7700.",
+   "Watch for instructions issued by visual signals",
+   "Maintain the last assigned speed and level for at least 30 minutes."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft on an IFR flight in VMC experiences radio communication failure. The aircraft is assumed to...",
+  "options": [
+   "continue to fly in visual meteorological conditions,and land at the nearest suitable aerodrome",
+   "continue to fly in visual meteorological conditions, and land at the original destination.",
+   "continue to fly to its original destination in instrument or visual meteorological conditions.",
+   "continue to fly in visual meteorological conditions to its original destination or, if that is not possible, the alternate aerodrome."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "On an IFR flight in IMC conditions, you suspect a comms equipment failure. What actions should you take? (1) Make two blind transmissions on the frequency in use stating your intentions. (2) Divert from your current track by 45 degrees for x minutes, and return to track according to flight plan. (3) Land at the nearest suitable airfield. (4) Continue to destination as per flight plan and commence an approach as close as possible to last EAT.",
+  "options": [
+   "1 and 3",
+   "2 and 3",
+   "2 and 4",
+   "1 and 4."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In case the pilot is experiencing communication failure in the aerodrome traffic circuit at a controlled aerodrome, he/she shall attempt to establish communications, using all other available means, with which ATC unit.?",
+  "options": [
+   "TWR",
+   "ACC.",
+   "PAR.",
+   "AIS."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A pilot is unable to hear ATC or any other traffic on frequency; the likely cause is a receiver failure. What are his/her actions regarding position reports and standard phraseology?",
+  "options": [
+   "Transmit reports at the scheduled times on the frequency in use, preceded by the phrase \"Communication failure\", without following this by a complete repetition.",
+   "Transmit reports at the scheduled times or positions on the frequency in use,preceded by the phrase \"Transmitting blind due to receiver failure’’,followed by a complete repetition",
+   "Omit reports except at Flight Information Region (FIR) boundaries, preceded by the phrase \"Blind transmission\", followed by a complete repetition.",
+   "Omit reports; every transmission must be preceded by the phrase \"PAN PAN\", preferably spoken three times."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An aircraft is squawking 7600. What does it indicate?",
+  "options": [
+   "It is about to make a forced landing.",
+   "It is unable to establish communication due to radio equipment failure",
+   "It is diverting to the alternate aerodrome.",
+   "It is requesting immediate level change."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In the event of a communication failure, which of the following statements are correct?1. Before transmitting blind, the aircraft station shall attempt to establish communication on the emergency frequency. 2. After recognizing the voice communications failure, the aircraft station shall attempt to establish communication on the previous channel used. 3. An aircraft operating within a network shall monitor the appropriate VHF channel for calls from nearby aircraft. 4. In case all other attempts fail to establish contact, the aircraft station shall make blind transmissions on the emergency frequency.",
+  "options": [
+   "2 and 4.",
+   "1 and 4.",
+   "1 and 3.",
+   "2 and 3"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A departing aircraft experiencing radio communication failure on an IFR flight under radar vectors is to squawk 7600 and....?",
+  "options": [
+   "regardless of any limitation previously instructed by ATC, return to the route indicated in the current flight plan in the most direct manner.",
+   "maintain the heading last assigned by ATC for a period of 3 minutes and then return to the flight path in accordance with the current flight plan.",
+   "maintain present heading for 1 minute and thereafter return to the route indicated in the current flight plan on the shortest way.",
+   "proceed to the route indicated in the current flight plan in the most direct manner"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In the event that a pilot is required to make a blind transmission, this should be made...?",
+  "options": [
+   "during VFR flights only.",
+   "only once on the designated frequency.",
+   "twice on the designated frequency",
+   "on the emergency frequency only."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An air traffic controller observes an aircraft's SSR code to be 7600. This indicates....?",
+  "options": [
+   "an emergency.",
+   "a hijacking.",
+   "aircraft interception.",
+   "loss of communication"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An aircraft encountering radio communication failure on an IFR flight in IMC has to land, if possible, within..?",
+  "options": [
+   "30 minutes after waiting for the EAT.",
+   "30 minutes after ETA or the last EAT,whichever is later",
+   "15 minutes after vacating the transition layer.",
+   "30 minutes after noticing the radio failure."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The expression transmitting blind due to receiver failure implies that no answer is expected. It is used by...?",
+  "options": [
+   "aground station broadcasting information to all listening stations.",
+   "an aircraft transmitting blind at a non-towered airfield.",
+   "an aircraft aware of receiver failure",
+   "a radar controller performing a PAR -Precision Approach Radar-or SRE - Surveillance Radar Equipment-final approach."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the likely result of a microphone button stuck in the transmit position?",
+  "options": [
+   "Other stations will need to use the words twice technique.",
+   "The frequency can not be used by others",
+   "None.",
+   "Readability will improve for all stations."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "You are flying under IFR in an airspace where radar is used in the provision of air traffic control. You are experiencing receiver failure. The last communication you received was a level assignment. After reaching this level, you should maintain it for a period of how many minutes?",
+  "options": [
+   "15.",
+   "20.",
+   "5.",
+   "7"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Blind transmission shall be made...?",
+  "options": [
+   "on regional guard frequencies only.",
+   "to all available aeronautical stations.",
+   "on the designated frequency in use",
+   "during IFR flights only."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft station fails to establish radio contact with an aeronautical station on the designated frequency. What action is required by the pilot.?",
+  "options": [
+   "Attempt to establish contact with the station on an alternative frequency",
+   "Continue the flight to the destination airport without any communication.",
+   "Return to the airport of departure.",
+   "Land at the nearest airport without an ATC unit."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "If an SSR transponder failure occurs after departure of an IFR flight, the pilot should...",
+  "options": [
+   "land at the nearest suitable aerodrome for repair.",
+   "squawk 7600.",
+   "inform the current ATC unit immediately",
+   "continue the flight in VMC."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "All but one of the following elements are required to be transmitted when an aircraft station is unable to establish communication due to receiver failure. Which element can be excluded?",
+  "options": [
+   "The time of the next intended transmission.",
+   "A complete repetition of the intended message.",
+   "The frequency on which the message is transmitted",
+   "The phrase \"transmitting blind due to receiver failure\"."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Under which of the following circumstances shall an aircraft station squawk 7600?",
+  "options": [
+   "When flying over desert areas.",
+   "When entering bad weather areas.",
+   "In case of radio communication failure",
+   "When approaching a prohibited area."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In case of radio communication failure, which of the following statements is/are correct? 1. A VFR flight can fly in Instrument Meteorological Conditions, as an exception. 2. A VFR flight may, under certain circumstances, enter the relevant control zones. 3. A VFR flight shall squawk 7600.",
+  "options": [
+   "1, 2, and 3.",
+   "2 and 3",
+   "3.",
+   "1 and 3."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The lost communication procedure for IFR flights in IMC states that the pilot must land, if possible, within how many minutes of the estimated time of arrival of the current flight plan?",
+  "options": [
+   "30 minutes",
+   "45 minutes.",
+   "60 minutes.",
+   "10 minutes."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Should a pilot lose communication during a flight, which are the correct ways of trying to establish communication? 1. Use the company ground frequency. 2. Contact other aircraft. 3. Use the previous frequency. 4. Use the pilot-to-pilot frequency. 5. Use another frequency appropriate to the route. 6. Contact other aeronautical stations. 7. Use the designated standby frequency",
+  "options": [
+   "1, 3, 4, and 6.",
+   "1, 2, 5, and 7.",
+   "2,3,5, and 6",
+   "4, 5, 6, and 7."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You are tuning in a new frequency as assigned by ATC. After making multiple calls there is no reply and you notice the frequency is silent. What should you do next?",
+  "options": [
+   "Transmit on the international guard frequency.",
+   "Attempt to establish contact on the previous frequency",
+   "Attempt to contact other traffic on the current frequency.",
+   "Declare a state of Urgency."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "If the transponder fails before the departure for an IFR flight, the pilot must...",
+  "options": [
+   "obtain prior permission from ATC to conduct the flight",
+   "inform ATC after departure.",
+   "inform FIS for relay to the relevant ATC unit.",
+   "insert under item 18 of the flight plan transponder unserviceable."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When transmitting a message preceded by the phrase \"Transmitting blind due to receiver failure\" during an en-route flight, the aircraft station shall also...",
+  "options": [
+   "land at the nearest airfield/airport.",
+   "advise the time of its next intended transmission",
+   "return to the airport of departure.",
+   "join base leg when approaching the airfield for landing."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What action is required by the pilot of an aircraft if unable to establish radio contact with an aeronautical station?",
+  "options": [
+   "The aircraft shall attempt to establish communication with other aircraft or other aeronautical stations on frequencies appropriate to the route",
+   "The pilot shall ensure that the radio equipment is functioning correctly and then make a test transmission on the appropriate frequency for the route being flown.",
+   "The aircraft shall squawk Code 7600 and proceed to its original destination in accordance with its filed flight plan.",
+   "The aircraft shall squawk Code 7500 and land at the nearest suitable aerodrome."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You are experiencing communication failure while on the traffic circuit at a controlled aerodrome. Which of the following actions do you need to take?",
+  "options": [
+   "Transmit blind, on the APP secondary frequency, the number of souls on board and remaining fuel.",
+   "Rock the aircraft wings and flash navigational lights, at irregular intervals, to signal communication failure.",
+   "Set the transponder code to 7700 and perform radio checks, at 1-minute intervals, to all aeronautical stations.",
+   "Transmit blind your messages,twice,and watch for instructions which may be issued by visual signals"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A message preceded by the phrase “transmitting blind due to receiver failure” shall be transmitted...",
+  "options": [
+   "A to all available aeronautical stations.",
+   "on the regional guard frequency.",
+   "on the frequency in use at the time",
+   "on the international emergency frequency."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An Air Traffic Controller notices that an aircraft in the sector has just changed its assigned squawk code from 2000 to 7600. What does this signify?",
+  "options": [
+   "Communication failure",
+   "Unlawful interference.",
+   "The Pilot will declare a Mayday.",
+   "The Pilot has changed to the standard discrete code."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You have been cleared to FL100 in procedural airspace. However, your flight plan states FL310 as your planned cruising level. You are IMC. You attempt to call ATC for clearance to FL310, but there is no response. After squawking 7600 you should then...?",
+  "options": [
+   "remain at FL100 for 7 minutes and then proceed with the flight plan.",
+   "continue to climb according to the flight plan.",
+   "remain at FL100 for 20 minutes and then proceed with the flight plan",
+   "remain at FL100 for 1 minute and then proceed with the flight plan."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft flying under IFR in VMC experiences communication failure. Can the aircraft complete the IFR flight?",
+  "options": [
+   "YES,if the PIC considers it inadvisable to continue in VMC",
+   "It is mandatory to complete the flight in IFR.",
+   "NO, the flight must return to the departure aerodrome in VMC.",
+   "NO, the flight must continue in VMC."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "ICAO has reserved a set of SSR codes for pilots to use in certain conditions. Which of the following is correct?",
+  "options": [
+   "7700 -Unlawful Interference.",
+   "7600 - Communication Failure",
+   "7600 -Distress.",
+   "7500 -Communication Failure."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An aircraft experiencing radio communication failure on an IFR flight in IMC and not expecting any approach delay must start descent over the designated navigational aid serving the destination aerodrome...",
+  "options": [
+   "immediately after reaching the navigation aid in any case.",
+   "at or as close as possible to the Estimated Time of Arrival (ETA) based on the Filed Flight Plan (FPO).",
+   "at or as close as possible to the Estimated Time of Arrival ( ETA) resulting from the Current Flight Plan ( CPL)",
+   "4 minutes after reaching the Initial Approach Fix (IAP)."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Following a radio failure, the pilot on a controlled VFR flight tries to re-establish communications. All transmissions are preceded with 'Transmitting blind'. What must the pilot do after this phrase? 1. Set the SSR code to 7500. 2. Repeat the message twice on the designated channel( s). 3. Include the name of the station being addressed. 4. Deviate from the assigned route by at least 45°",
+  "options": [
+   "3 and 4.",
+   "1 and 4.",
+   "1 and 2.",
+   "2 and 3"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When an aircraft is unable to establish communication due to airborne equipment failure it shall, when so equipped, squawk....?",
+  "options": [
+   "7500.",
+   "7700.",
+   "2000.",
+   "7600"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "If all attempts to establish radio contact with a ground station fail, the pilot of an aeroplane shall transmit messages preceded by the phrase...?",
+  "options": [
+   "Read you one, read you one.",
+   "PAN PAN, PAN PAN, PAN PAN.",
+   "Transmitting blind",
+   "How do you read."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft on an IFR flight, after experiencing radio communication failure in VMC, successfully lands at the nearest suitable aerodrome. What is it supposed to do next?",
+  "options": [
+   "Report its arrival by the most expeditious means to the appropriate Air Traffic Control unit",
+   "Inform the relevant Civil Aviation Authority and have the radio failure repaired as quickly as possible.",
+   "Have the equipment failure repaired within 30 days by an authorised avionics repair facility.",
+   "Report the failure by the most expeditious means to the responsible aerodrome operator."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When an aircraft station is unable to establish communication due to receiver failure, what procedure should be taken?",
+  "options": [
+   "Land at the nearest uncontrolled airfield.",
+   "Transmit at regular times or positions, the phrase \"Transmitting blind due to receiver failure\".",
+   "Transmit reports at scheduled times or positions, preceded by the phrase \"Transmitting blind due to receiver failure’’",
+   "Change to frequency 121.5 MHZ and squawk 7700."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft departing on a SID in European airspace which experiences total radio failure should:",
+  "options": [
+   "Return and land at departure airfield.",
+   "Maintain cleared level for 5 minutes then climb in accordance with flight plan.",
+   "Climb immediately to cleared flight plan level.",
+   "Maintain cleared level for 7 minutes then climb in accordance with flight plan"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Under which circumstances shall an aircraft squawk 7700?",
+  "options": [
+   "When flying within controlled airspace.",
+   "When passing the transition level.",
+   "When following a SID.",
+   "In distress"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "You are the Pilot-in-Command of a commercial air transport flight and have requested assistance due to a passenger experiencing symptoms of a heart attack. A doctor on board is already attending to the passenger. You suddenly hear a radio call of a small single- engined piston aircraft that is experiencing an engine failure. Which radio call has the highest priority? The radio calls of....?",
+  "options": [
+   "your commercial air transport aircraft, due to the medical emergency.",
+   "the first aircraft on the frequency.",
+   "all aircraft on the frequency, as they all have the same priority.",
+   "the small cingle onginod piston aircraft ovporioncing on ongino failure"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "You are concerned that you are in serious and imminent danger during flight. You are in radio contact with Midfeld Approach. What should you prefix your initial emergency message with, and on what frequency should you send it?",
+  "options": [
+   "PAN PAN on Midfeld approach frequency.",
+   "PAN on 121.5 MHz.",
+   "MAYDAY on Midfeld approach frequency",
+   "MAYDAY on 121.5 MHz."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "A signal sent by radiotelephony consisting of the words MAYDAY MAYDAY MAYDAY means..?",
+  "options": [
+   "the aircraft has a very urgent message to transmit concerning the safety of a ship, aircraft or vehicle.",
+   "imminent danger threatens the aircraft and immediate assistance is required",
+   "the aircraft is forced to perform a fuel dumping procedure.",
+   "the aircraft has a message to transmit concerning adverse weather conditions along its route."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Regarding radio telephony procedures, a distress condition is one....?",
+  "options": [
+   "that requires setting the transponder to 7600.",
+   "that requires a PAN PAN broadcast.",
+   "concerning the safety of an aircraft, but which does not require immediate assistance.",
+   "of serious and/ or imminent danger requiring immediate assistance"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What are the actions to be taken by the station addressed or first station acknowledging a distress message? 1. Maintain radio silence. 2. Immediately acknowledge the distress message. 3. Take immediate action to ensure that all necessary information is made available, as soon as possible, to the ATS unit concerned. 4.Take control of the communications or specifically and clearly transfer that responsibility. 5. Relay the message to other stations on the international guard frequency.",
+  "options": [
+   "1, 4 and 5.",
+   "2, 4 and 5.",
+   "2,3 and 4",
+   "1, 2 and 3."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which frequency shall be used for the first transmission of an urgency call?",
+  "options": [
+   "The air-ground frequency in use at the time",
+   "The international emergency frequency.",
+   "Any frequency at pilot's discretion.",
+   "The regional guard frequency."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A pilot has just tuned into the frequency for Seville approach and the first transmission he/she hears is: G-AFFD, cancelling distress. This indicates that the aircraft is...",
+  "options": [
+   "declaring a distress situation.",
+   "cancelling an IFR flight plan.",
+   "no longer declaring a state of urgency.",
+   "no longer in distress"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "During cruise, the flight crew experience an engine failure. As a consequence, the aircraft must start a drift-down. Although the radios are working properly and they do NOT expect any malfunction, the flight crew is NOT able to contact the appropriate ATS unit. Which SSR code should the flight crew use in this scenario?",
+  "options": [
+   "7500.",
+   "7600.",
+   "7000.",
+   "7700"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A pilot hears the start of a distress message from another aircraft to an ATS unit. What should he/she do immediately?",
+  "options": [
+   "Transmit to the distress aircraft, giving his/her position, and offer to help.",
+   "Leave the frequency and call the ATS unit on another frequency.",
+   "Stop transmitting,write the message down,and listen to check if assistance is provided",
+   "Transmit to the ATS unit, giving his/her position, and offer to help."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft has declared an emergency, and has landed. ATC then transfers the aircraft to another frequency. What is the main reason for this frequency transfer?",
+  "options": [
+   "The support from ATC for the emergency traffic ends once the emergency aircraft has landed.",
+   "ATC removes the emergency aircraft from the Tower frequency in order to restore the regular flow of traffic",
+   "To allow for direct contact between the emergency aircraft and rescue and firefighting services on a discrete frequency.",
+   "To ensure confidentiality, a special frequency is used that cannot be monitored by 'Live ATC' services or aviation band scanners."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "During cruise, the senior cabin crew member notifies the flight crew that two armed men are threatening the cabin crew and the passengers. Which SSR code should the flight crew use in this scenario?",
+  "options": [
+   "7500",
+   "7600.",
+   "7700.",
+   "7000."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A Controller receives a (1)_____ call that takes priority over all other messages and instructs all other stations to (2)____",
+  "options": [
+   "(1) PAN PAN; (2) change frequency.",
+   "(1) MAYDAY; (2) change frequency.",
+   "(1) PAN PAN; (2) stop transmitting.",
+   "(1) MAYDAY;( 2) stop transmitting"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When an aircraft station receives the call ALL STATIONS Stephenville RADAR, distress traffic ended...",
+  "options": [
+   "the aircraft station has to advice the other stations in the vicinity.",
+   "normal communication with Stephenville RADAR may be resumed",
+   "the aircraft station has to call Stephenville RADAR to request frequency change.",
+   "receipt of this message must be acknowledged."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "A pilot in flight hears an urgency message but does not hear any station replying. What action must the pilot take?",
+  "options": [
+   "Squawk 7700 and re-transmit all urgency messages received on the emergency frequency 121.5 MHz.",
+   "Return to the previous frequency to avoid interfering with urgency communications",
+   "Acknowledge the urgency message.",
+   "Stop transmitting on the frequency until the Air Traffic Services provide replies."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "On a pilot's active VHF frequency, another traffic has declared a state of urgency. Urgency is defined as a condition...",
+  "options": [
+   "concerning the safety of an aircraft or other vehicle,or of some person on board or within sight,but which does not require immediate assistance",
+   "concerning the illegal seizure of an aircraft in transit and forcing it to go to a different destination, which requires immediate assistance.",
+   "concerning the immediate safety of an aircraft or other vehicle, or of some person on board or within sight, which requires immediate assistance.",
+   "of being in serious and/or imminent danger and of requiring immediate assistance."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "On a pilot's active VHF frequency, another traffic has declared a state of urgency. Urgency is defined as a condition...",
+  "options": [
+   "concerning the illegal seizure of an aircraft in transit and forcing it to go to a different destination, which requires immediate assistance.",
+   "concerning the immediate safety of an aircraft or other vehicle, or of some person on board or within sight, which requires immediate assistance.",
+   "concerning the immediate safety of an aircraft or other vehicle,or of some person on board or within sight,which does not require immediate assistance",
+   "of being in serious and/or imminent danger and of requiring immediate assistance."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You are on a VFR flight in the cruise. You are just about to contact ATC for clearance to cross controlled airspace as you hear the following radio transmission: 'Mayday, Mayday, Mayday, Langen Radar, D-ILAA, engine failure, request vectors to nearest airport, position 20 nm west of Augsburg!. What should you do?",
+  "options": [
+   "Contact ATC and request your clearance immediately to avoid blocking the frequency. Inform ATC of your intention to stay outside of controlled airspace.",
+   "Do not transmit on the frequency until the distress traffic is terminated or transferred to another frequency. Stay outside of controlled airspace",
+   "Immediately respond to the Mayday message and ask for further details.",
+   "Change frequency to 121.5, and stand by for further instructions."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An urgency call should be made..?",
+  "options": [
+   "On 121.5 MHz.",
+   "On the frequency currently in use",
+   "On the SAR frequency.",
+   "121.1 MHz."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which of the following frequencies is an international emergency frequency?",
+  "options": [
+   "121.050 MHz.",
+   "6500 KHz.",
+   "122.500 MHz.",
+   "121.500 MHz"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An aircraft with the call sign Flugprop 565 is in the cruise at FL180 heading south, passing the waypoint RODRI, in contact with Brussels Control. Suddenly a fire develops on board and immediately the pilot decides to descend to FL 70 and divert to the nearest suitable airport Brussels-Charleroi (EBCI), located to the right of track. The recommended order to communicate this emergency situation to ATC, if possible, is...",
+  "options": [
+   "Mayday, Mayday, Mayday, Brussels Control, turning right to Charleroi due to fire on board, descending FL 70, passing RODRI, diverting, Flugprop 565.",
+   "Brussels Control, Flugprop 565, Mayday, Mayday, Mayday, descending FL 70, turning right to Charleroi, passing RODRI, fire on board.",
+   "Mayday, Mayday, Mayday, Brussels Control, Flugprop 565, passing RODRI, fire on board, descending FL 70 and turning right to Charleroi, diverting, Mayday, Mayday, Mayday.",
+   "Mayday,Mayday,Mayday, Brussels Control, Flugprop 565, fire on board, diverting to Charleroi, position RODRI, descending FL 70, heading 180°"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A single-engined aircraft experiences engine fire. Which is the most appropriate radio call for the pilot to make, in order to have priority?",
+  "options": [
+   "Distress ( MAYDAY)",
+   "Urgency (MAYDAY).",
+   "Distress (PAN PAN).",
+   "Urgency (PAN PAN)."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You receive an urgency message on the international distress frequency, but no other station answers. You are required, amongst other actions, to...",
+  "options": [
+   "acknowledge the message to the aircraft in the state of urgency,then take immediate action to make all necessary information available to the appropriate Air Traffic Service unit",
+   "retransmit the urgency message as it was originally transmitted on the frequency with which you are in communication with ATC, but do not communicate directly with the aircraft that made the original transmission.",
+   "retransmit the urgency message as it was originally transmitted on the international distress frequency using your own call sign, but do not communicate directly with the aircraft that made the original transmission.",
+   "acknowledge the message to the aircraft in the state of urgency, and await any instructions the pilot might give you."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Urgency is defined as:",
+  "options": [
+   "A condition concerning the safety of a person on board or within sight and requiring immediate assistance.",
+   "A condition of being threatened by serious and/or imminent danger and of requiring immediate assistance.",
+   "A condition concerning the attitude of an aircraft when intercepting the localizer during an ILS approach.",
+   "A condition concerning the safety of an aircraft other vehicles or of a person on board,but which does not require immediate assistance"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An aircraft in state of emergency shall squawk...",
+  "options": [
+   "7600.",
+   "7500.",
+   "7700",
+   "6700."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which frequency shall be used for the first transmission of a \"MAYDAY\" call?",
+  "options": [
+   "The frequency currently in use",
+   "Any frequency at pilot's discretion.",
+   "The distress frequency 121.5 MHz.",
+   "Any other international emergency frequency."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A signal sent by radiotelephony consisting of the words PAN PAN, PAN PAN, PAN PAN means..?",
+  "options": [
+   "the aircraft is diverting from the route cleared because of a thunderstorm and asks for immediate reclearance.",
+   "The aircraft has an urgent message to transmit concerning the safety of a ship,aircraft or other vehicle,but immediate assistance is not required",
+   "an aircraft on final approach is starting the missed approach procedure.",
+   "imminent danger threatens the aircraft and immediate assistance is required."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "If a pilot under controlled flight conditions is in a state of urgency, which frequency must he/she use to transmit such a message to ATC?",
+  "options": [
+   "The pilot-to-pilot frequency.",
+   "His/ her current air-ground frequency",
+   "The international guard frequency.",
+   "Any active frequency in the Flight information Region (FIR)."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Following a distress traffic situation that has been terminated what is the correct transmission from the controlling ATC unit?",
+  "options": [
+   "\"All stations -Mayday traffic ended\".",
+   "\"All stations - distress traffic ended\"",
+   "\"All stations -Mayday traffic terminated\".",
+   "\"All stations -distress traffic terminated\"."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Following a distress call by other traffic to ATC, under what conditions is a pilot allowed to transmit a message? 1. To transmit a flight safety message. 2. The distress is cancelled or the distress traffic is terminated. 3. All distress traffic has been transferred to other frequencies. 4.When approaching the edge of the area under the ATC unit`s responsibility. 5. The station controlling communications gives permission.",
+  "options": [
+   "1, 3, and 4.",
+   "2,3, and 5",
+   "3, 4, and 5.",
+   "1, 2, and 4."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "You have a problem in the air while in communication with an Air Traffic Service unit, and consider you need assistance. You do not feel in serious and imminent danger. What do you send?",
+  "options": [
+   "A Distress message on the emergency frequency 121.5 MHz.",
+   "A Flight Regularity message on the emergency frequency 121.5 MHz.",
+   "A Flight Safety message on the frequency in use.",
+   "An Urgency message on the frequency in use"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What does it indicate to the ground station, if an aircraft is squawking 7700?",
+  "options": [
+   "The aircraft's transceiver is unserviceable.",
+   "There is a sick passenger on board.",
+   "The aircraft is being hijacked.",
+   "The aircraft is in distress"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A distress communication is in progress and the ATS unit has already acknowledged the distress message. Which of the following conditions must be met in order for you to transmit on the concerned frequency? 1. The distress is cancelled. 2. The distress traffic has been transferred to other frequencies. 3. The ATS unit gives you permission to transmit. 4. You reach your next reporting point.",
+  "options": [
+   "1,2,3",
+   "1, 3, 4.",
+   "1, 2, 4.",
+   "2, 3, 4."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You are pilot in command of a commercial air transport flight flying at cruising altitude. Suddenly one of the passengeres has a heart attack. You decised to land at an en-route aerodrome given the urgency of the situation. Which of the following elements are included in your initial radio message, and in which ideal sequence? 1. PAN PAN MEDICAL (x3). 2. PAN PAN (x3). 3. Your call sign.4. Nature of the urgency condition. 5. Stop transmitting. 6.Your intention",
+  "options": [
+   "1, 3, 4 and then 1 again.",
+   "1, 3, 5 and then 6.",
+   "2,3, 4 and then 6",
+   "2, 3, 4, 5 and then 6."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which category of message has priority over urgency messages?",
+  "options": [
+   "Flight safety.",
+   "Direction-finding.",
+   "Meteorological.",
+   "Distress"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Distress and urgency messages shall normally be maintained on the air-ground frequency used at the time, until.?",
+  "options": [
+   "it is considered that better assistance can be provided by transferring that traffic to another frequency",
+   "search and rescue services take over responsibility for all communications in 121.5 MHz.",
+   "the flight crew members are ready to switch over to 243.0 MHz.",
+   "company dispatch are ready to take responsibility for and manage the situation on their specific allocated company frequency."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You hear an urgency transmission on 121.5 MHz and the transmitting aircraft does not get a response from ATC. What action should you take?",
+  "options": [
+   "Do not acknowledge the transmission and continue to monitor.",
+   "Acknowledge the transmission and immediately relay to ATC",
+   "Do not acknowledge the transmission but immediately relay to ATC.",
+   "Acknowledge the transmission and await further instructions from the pilot."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which of the following messages shall a station in control of distress use to impose silence?",
+  "options": [
+   "Stop transmitting, DISTRESS.",
+   "All stations in this frequency, MAYDAY traffic.",
+   "Stop transmitting,MAYDAY",
+   "Stop transmitting, EMERGENCY."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Radio silence can be imposed by an aeronautical station in the event of...",
+  "options": [
+   "an urgency communication.",
+   "technical difficulties.",
+   "an overload of the frequency.",
+   "distress traffic"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An urgency message shall be preceded by the radiotelephony urgency signal...",
+  "options": [
+   "ALERFA, spoken three times.",
+   "URGENCY, spoken three times.",
+   "MAYDAY, spoken three times.",
+   "PAN PAN,spoken three times"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A pilot hears the following transmission on the active frequency: \"G-AFRD, squawk 7700.\" What does that particular squawk code signify?",
+  "options": [
+   "An urgency situation.",
+   "A delay situation.",
+   "A distress situation",
+   "An intra-european flight."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "On hearing an urgency message a pilot should.?",
+  "options": [
+   "monitor the frequency and offer assistance if required",
+   "impose radio silence on the frequency in use.",
+   "acknowledge the message immediately.",
+   "change the frequency because radio silence will be imposed on the frequency in use."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Who beside the pilot(s) of an emergency aircraft is allowed to transmit on a discrete frequency (DEF) of an airport?",
+  "options": [
+   "The Air Traffic Controller in charge and all the persons involved in Rescue and Fire Fighting.",
+   "The Air Traffic Controller in charge and the Officer in charge of the Rescue and Fire Fighting Services",
+   "The Air Traffic Controller in charge, the Officer in charge of the Rescue and Fire Fighting Services, and the Flight Dispatcher of the emergency aircraft.",
+   "Everybody officially involved in assisting the emergency traffic in any way at that airport."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which of the following messages most closely reflect the correct format for an Urgency message?",
+  "options": [
+   "Pan Pan Pan, Brest Approach, GXYBC, 5nm south of Ushant, in-flight medical emergency, diverting to Brest.",
+   "Pan Pan,Pan Pan,Pan Pan, Brest Approach, GXYBC, in- flight medical emergency, diverting to Brest, 5nm south of Ushant FL 150, heading 280",
+   "Pan Pan Pan, Brest Approach, GXYBC, in-flight medical emergency, 5nm south of Ushant, diverting to Brest.",
+   "Pan Pan, Pan Pan, Pan Pan, GXYBC, 5nm south of Ushant, in-flight medical emergency, diverting to Brest."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the ICAO recommended format for an urgency message? 1. The name of the station being addressed. 2. The identification of the aircraft. 3. Present position, level (i.e. flight level, altitude, etc.,as appropriate) and heading. 4. The nature of the urgency condition.5. The intention of the PIC. 6. Any other useful information",
+  "options": [
+   "2, 1, 3, 4, 5, 6.",
+   "1,2,4,5,3,6",
+   "1, 3, 4, 2, 5, 6.",
+   "1, 2, 3,4,5,6."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Traffic on your current frequency has declared a state of urgency. After several attempts you notice the controller does NOT seem to be receiving the urgency message. What must you do?",
+  "options": [
+   "Relay the message on the international guard frequency.",
+   "Confirm receipt of the urgency call with other stations on frequency.",
+   "Maintain radio silence until ATC has acknowledged the call.",
+   "Reply to the urgency message,advise the ATS unit,and if necessary exercise control of communications"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "You are the pilot of a single-engined piston aircraft on a 3-hour IFR flight. You have been monitoring a slightly increased oil temperature for the last hour. For the last 10 minutes you have been observing various urgency messages on your radio frequency. If you were to transmit a distress message, what would be the priority of urgency messages in relation to distress messages as per the order of aeronautical radio messages? Urgency messages....?",
+  "options": [
+   "have the highest priority.",
+   "have the third highest priority.",
+   "are routine radio messages that have NO special priority.",
+   "have the second highest priority"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which signal should a radiotelephony distress message start with?",
+  "options": [
+   "DISTRESS, DISTRESS, DISTRESS.",
+   "PAN PAN, PAN PAN, PAN PAN.",
+   "MAYDAY,MAYDAY,MAYDAY",
+   "URGENCY, URGENCY, URGENCY."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What action should be taken by the aircraft station first receiving a distress message?",
+  "options": [
+   "Ask the station to change to frequency 121.5 MHZ.",
+   "Immediately acknowledge the distress message.",
+   "Request the nature of emergency in progress, and request further intentions.",
+   "Request position of the station in distress."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "On approach your pre-landing checks reveal that the landing gear may not be fully lowered. You are going to request a fly by of the tower for a visual inspection to confirm gear status. Which of the following would be the correct level and sequence of your message?",
+  "options": [
+   "Mayday (x3), station being called, your callsign, reason, intentions...",
+   "Pan pan ( x3),Station being called,your callsign,reason, intentions...",
+   "Mayday (x3), station being called, reason, intentions, your callsign...",
+   "Pan pan (x3), your callsign, station being called, reason, intentions..."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "You are in cruise flight and observe the following radio transmission: \"PAN PAN, PAN PAN, PAN PAN, Langen Radar, D-ILAA, we have a sick passenger, request vectors to Augsburg airport, position 20 NM west of Augsburg FL160, heading 285\". What category of radio message have you just heard?",
+  "options": [
+   "Distress message",
+   "Urgency message",
+   "Flight safety message",
+   "Flight regularity message"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Select the correct priority of the following messages; 1: Flight Regularity. 2 Meteorological. 3: Distress. 4: Flight Safety. 5: Direction Finding. 6: Urgency",
+  "options": [
+   "4, 6,2,1,3,5",
+   "1, 2,6,3,5,4",
+   "3,6,5,4,2,1",
+   "6, 3,2,4,5,1"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The urgency message to be sent by an aircraft reporting an urgency condition should contain at least the following information:",
+  "options": [
+   "aircraft identification, aerodrome of departure, level and heading.",
+   "aircraft call sign,nature of the urgency condition,pilot`s intention,present position,level and heading.",
+   "aircraft call sign, destination airport, ETA at destination, route of flight.",
+   "name of the station addressed, present position, assistance required."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When an aircraft station receives the call ALL STATIONS Stephenville RADAR, stop transmitting MAYDAY, what is requested?",
+  "options": [
+   "To assist Stephenville RADAR in handling the distress traffic.",
+   "To continue normal communication on the frequency in use.",
+   "Not to interfere with the distress communication.",
+   "To leave the frequency in use."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You are the pilot of a single-engined piston engine aircraft on an IFR flight that experiences an engine failure. You have just finished transmitting a distress message to Bern radar, which has been acknowledged already. You suddenly hear the following transmission from Bern radar: \"All stations stop transmitting, mayday\". What does this mean to you?",
+  "options": [
+   "You should stop transmitting until you hear the message \"Distress traffic ended\" on the frequency.",
+   "You should stop transmitting until all other aircraft have left the frequency.",
+   "You should continue talking to Bern radar and provide updates on your intentions.",
+   "Only if the situation becomes worse should you continue talking to Bern radar."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "When distress communications are in progress, what action should all other stations on the concerned frequency take?",
+  "options": [
+   "Return to the previous assigned frequency.",
+   "Change to the next sector frequency.",
+   "Stop transmitting on the frequency.",
+   "Relay distress messages to the ground station."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Flight OAL 136 has just departed Bern aerodrome, flying the MOLUS 4A RNAV departure, when it experiences a total electrical failure. The flight crew is flying with reference to its standby instruments in IMC, Which one of the following reports constitutes a correct DISTRESS message to Bern Departure?",
+  "options": [
+   "PAN PAN, PAN PAN, PAN PAN, OAL 136, unable RNAV due equipment, experiencing total electrical failure, turning left heading 010° climbing to 7000 ft.",
+   "MAYDAY,Bern Departure OAL 136,unable RNAV due equipment,experiencing total electrical failure, turning left heading 010° climbing to 7000 ft.",
+   "PAN PAN, Bern Departure OAL 136, unable RNAV due equipment, turning left heading 010° climbing to 7000 ft.",
+   "MAYDAY, MAYDAY, MAYDAY, OAL 136 turning left heading 010° climbing to 7000 ft."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Flight safety messages are.?",
+  "options": [
+   "air traffic control messages.",
+   "messages relating to direction finding.",
+   "operation messages concerning non-routine landings.",
+   "messages concerning the safety of an aircraft, a vessel, any other vehicle or a person."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In aviation, the abbreviation 'TA' is used for....?",
+  "options": [
+   "Traffic Advisory and Traffic Altitude",
+   "Traffic Advisory and Terminal Altitude",
+   "Traffic Altitude and Terminal Altitude",
+   "Traffic Advisory and Transition Altitude"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the Q-code for magnetic heading to the station (no wind)?",
+  "options": [
+   "QDM",
+   "QDR",
+   "QTE",
+   "QNE"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Ground-to-air communication is considered to be.?",
+  "options": [
+   "one- way communication from stations or locations on the surface of the Earth to aircraft.",
+   "two-way communication from stations or locations on the surface of the Earth to aircraft.",
+   "one-way communication from aircraft to stations or locations on the surface of the Earth.",
+   "two-way communication from aircraft to stations or locations on the surface of the Earth."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The clearance cleared for immediate take-off runway 03 is...",
+  "options": [
+   "an unauthorized message.",
+   "a flight regularity message.",
+   "a flight safety message.",
+   "an urgency message."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which of the following is an ATS unit in charge of controlling traffic?",
+  "options": [
+   "AFIS",
+   "DEPARTURE",
+   "AIS",
+   "ATIS"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the word report mean?",
+  "options": [
+   "Repeat all of this message back to me exactly as received.",
+   "Listen out on -frequency-.",
+   "Pass me the following information",
+   "Proceed with your message."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What standard word should you use to reply to an ATS message to indicate that you have understood the message, and will carry out the instructions contained in it?",
+  "options": [
+   "Cleared",
+   "Wilco",
+   "Acknowledge",
+   "Approved"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which word or phrase shall be used if you want to say \"Wait and I will call you?\"",
+  "options": [
+   "Standby.",
+   "Roger.",
+   "Go ahead.",
+   "Wilco."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "How shall a pilot inform the ATS unit that the aircraft does not have 8.33 KHz capability?",
+  "options": [
+   "Negative eight point three three frequency equipment.",
+   "Negative eight point three three.",
+   "We do not have this frequency.",
+   "My aircraft is not equipped with eight point three three."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the word check mean?",
+  "options": [
+   "understand your message",
+   "Examine a system or procedure.",
+   "Read back my last instruction",
+   "Confirm your last transmission"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In which cases can the name of a location or call sign suffix be omitted? 1. If communication has been established. 2. If it will NOT cause any confusion. 3. If it is allowed by the Authority. 4.If a VFR flight plan has been filed.",
+  "options": [
+   "1 and 2",
+   "2 and 3",
+   "1 and 4",
+   "3 and 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Who can initiate the LOG ON phase for CPDLC?",
+  "options": [
+   "Either by the flight crew or automatically following a contact request from another ATSU.",
+   "It must be requested beforehand in order to be used.",
+   "Flight crew cannot request it, and only ATSU can send the request.",
+   "From the cockpit by the flight crew."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "ATC require that your transponder is in a rest position, the transmission is?",
+  "options": [
+   "Select transponder off.",
+   "Squawk standby",
+   "Squawk 9999",
+   "Select transponder to standby."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An aircraft has a maximum rate of climb of 1500ft/min, radar instructs the aircraft to climb at 2000ft/min. what is the pilots response.",
+  "options": [
+   "Negative.",
+   "No.",
+   "Unable.",
+   "Wilco."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "RADAR instructs aircraft XY-ABC: \"X-BC reset squawk 1015\". What does this mean?",
+  "options": [
+   "X-BC is requested to set new code 1015.",
+   "X- BC is requested to reselect SSR code 1015.",
+   "X-BC has been identified by SSR code 1015.",
+   "X-BC has been identified at 10:15 (UTC)."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What does the abbreviation TMA stand for?",
+  "options": [
+   "Terminal control area",
+   "Terminal with medical assistance",
+   "Telecommunication media for aviation",
+   "Transponder mandatory area"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What does QDM mean?",
+  "options": [
+   "True bearing from the station",
+   "Magnetic Heading to the station ( no wind)",
+   "Magnetic bearing from the station",
+   "True heading to the station (no wind)"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Complete the definition of an instrument approach procedure: Instrument approach procedure means a series of predetermined manoeuvres by reference to flight instruments with specified protection from obstacles from the initial approach fix, or, where applicable, from the...",
+  "options": [
+   "beginning of a defined arrival route to a point from which a landing can be completed and thereafter,if a landing is not completed,to a position at which holding or en- route obstacle clearance criteria apply.",
+   "end of a defined departure route from which a landing can be completed and thereafter, if a landing is not completed, to a position at which holding or en-route obstacle clearance criteria apply.",
+   "end of a defined departure route to a point from which a landing can be completed.",
+   "beginning of a defined arrival route to a point from which a landing can be completed."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In order to obtain routine bearing information on a controlled flight, an aircraft station shall..?",
+  "options": [
+   "request this on 121.5 MHz.",
+   "call the aeronautical station or the direction finding control station on the listening frequency",
+   "call company dispatch or operations control on a specific frequency provided in flight documents.",
+   "check the compass for any relevant indicators and cross-check the Flight Management System (FMS)."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Regarding categories of messages, which of the following statements is correct?",
+  "options": [
+   "Flight safety messages have priority over urgency messages.",
+   "Communications relating to direction finding have priority over urgency messages.",
+   "Distress messages have priority over urgency messages.",
+   "Urgency messages have priority over distress messages."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Regarding categories of messages, which of the following statements is correct?",
+  "options": [
+   "Flight regularity messages have priority over distress messages.",
+   "Distress messages have priority over urgency medical transport messages.",
+   "Flight safety messages have priority over distress messages.",
+   "Urgency medical transport messages have priority over distress messages."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which abbreviation is used for Co-ordinated universal time?",
+  "options": [
+   "CUT.",
+   "GMT.",
+   "COUT.",
+   "UTC."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What does the term broadcast mean?",
+  "options": [
+   "Two-way communication between aircraft and stations or locations on the surface of the earth.",
+   "A transmission of information relating to air navigation that is not addressed to a specific station or stations",
+   "One-way communication from aircraft to stations or locations on the surface of the earth.",
+   "A transmission containing meteorological and operational information to aircraft engaged in flights over remote and oceanic areas out of range of VHF ground stations."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When a pilot requires a detailed description of a holding procedure, in which order should ATC provide this information?",
+  "options": [
+   "Inbound track, level, fix, right or left turns, leg timings/distance",
+   "Inbound track, fix, level, right or left turns, leg timings/distance",
+   "Level, fix, inbound track, right or left turns, leg timings/distance",
+   "Fix, level,inbound track,right or left turns, leg timings/ distance"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The message addressed to an Area Control Centre request radar vectors to circumnavigate adverse weather is...?",
+  "options": [
+   "an urgency message.",
+   "a message relating to direction finding.",
+   "a flight safety message.",
+   "a meteorological message."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the measured unit for atmospheric pressure and the computed and reported unit for QNH and QFE?",
+  "options": [
+   "psi",
+   "hPa",
+   "atm",
+   "mmHg"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "ATC request that you descend to 1000 feet on the QFE 1030 hPa. What is the correct reply?",
+  "options": [
+   "Descending to height 1000 feet,QFE 1030.",
+   "Descending to altitude 1000 feet on the QFE 1030 hectopascals.",
+   "Descend to level 1000 feet, QFE 1030.",
+   "Wilco, QFE 1030."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Air traffic control messages -clearances, instructions, etc.- belong to the category of.?",
+  "options": [
+   "flight safety messages.",
+   "class B messages.",
+   "flight regularity messages.",
+   "service messages."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Considering the instrument approach, what is an APV?",
+  "options": [
+   "Automatic landing procedure with visual guidance.",
+   "Approach procedure with visual guidance.",
+   "Approach procedure with vertical guidance.",
+   "Automatic landing procedure with vertical guidance."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What does the term \"simplex communication\" mean?",
+  "options": [
+   "Communication between two stations that can take place in both directions simultaneously.",
+   "One way communication from aircraft to staions or locations on the surface of the Earth.",
+   "Any transmission, emission or reception of images, sounds, writing and signals.",
+   "Communication between two stations which takes place in one direction at a time."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "If ATIS is U/S what would you say in the request to ATC.Select 4 answers from: 1. A/C callsign. 2. Station addressed. 3. A/C type. 4. Routing. 5. Request information. 6. FL/altitude",
+  "options": [
+   "Station addressed, A/ C callsign, Routing, Request information",
+   "A/C callsign, A/C type, Routing, Request information",
+   "A/C type, Routing, Request information, FL/altitude",
+   "A/C callsign, Routing, Request information, FL/altitude"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The aircraft is a Robinson 200 registration F-WERT. How may ATC abbreviate the call sign?",
+  "options": [
+   "Robinson FRT",
+   "FWE",
+   "Robinson 200",
+   "FRT"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the correct order for a test transmission?",
+  "options": [
+   "The aircraft identification, the identification of the station being called, the words 'radio check!",
+   "The identification of the station being called,the aircraft identification,the words 'radio check',the frequency being used.",
+   "The words 'radio check', the frequency being used, the identification of the station being called, the aircraft identification.",
+   "The aircraft identification, the words 'radio check', the frequency being used, the identification of the station being called."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "ATC instruct you to \"Transmit for identification and report heading.\" What is the correct answer?",
+  "options": [
+   "Press IDENT on the transponder and report heading.",
+   "Turn transponder to Mode S and report heading.",
+   "Report heading",
+   "Turn transponder to STANDBY and report heading."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You are the Pilot Flying FASTAIR 345. While in the cruise you receive a Traffic Advisory (TA) from your TCAS. Do you need to report this to ATC?",
+  "options": [
+   "NO, NONE of the advisories to the pilot from TCAS need be reported, as the ATC has a separate alerting system.",
+   "NO,but Resolution Advisories requiring a deviation from the ATC clearance must be reported.",
+   "YES, and because the traffic is shown on the TCAS display the correct phrase to use is: \"FASTAIR 345, traffic in sight\".",
+   "YES, the TA must be reported using the following standard phraseology: \"FASTAIR 345, TCAS TA\"."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In radiotelephony communication, which word or phrase shall be used if you want to say: Reduce your rate of speech?",
+  "options": [
+   "Say again.",
+   "Words twice.",
+   "Repeat.",
+   "Speak slower."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "On the readability scale what does Readability 5 mean?",
+  "options": [
+   "Perfectly readable.",
+   "Readable but with difficulty.",
+   "Unreadable.",
+   "Problem to understand."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which phrase shall be used if you want to say: \"An error has been made in this transmission (or message indicated)\". The correct version is ...?",
+  "options": [
+   "QNH 1017, negative 1016.",
+   "QNH 1017, negative I say again 1016.",
+   "QNH 1017,correction QNH 1016.",
+   "QNH 1017, negative QNH 1016."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Test transmissions from ground stations should be no longer than...",
+  "options": [
+   "10 seconds",
+   "30 seconds",
+   "15 seconds",
+   "20 seconds"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You are flying in an area where CPDLC is being used. You have requested a climb to FL340 and the CPDLC reply is 'REPORT MAINTAINING FL340! What CPDLC response should you make?",
+  "options": [
+   "WILCO",
+   "STANDBY",
+   "ROGER",
+   "AFFIRM"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In radiotelephony communication the message will be more effective and understandable, if the operators...",
+  "options": [
+   "use the words twice method.",
+   "maintain the speaking volume at a constant level",
+   "stress the beginning of every message.",
+   "stress the end of message."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In radiotelephony communication, what is meant by the phrase Readability 4?",
+  "options": [
+   "Readable.",
+   "Readable but with difficulty.",
+   "Perfectly readable.",
+   "Readable now and then."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An aircraft has a maximum climb rate of 1500 ft/min. What is the correct reply if ATC asks \"Are you able to increase your rate of climb to 2000 ft/min or greater?\"",
+  "options": [
+   "Unable",
+   "No",
+   "Disregard",
+   "Cancel"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following is a correct statement regarding frequency bands?",
+  "options": [
+   "UHF is lower than VHF",
+   "VHF is higher then UHF",
+   "HF is higher than VHF",
+   "VHF is lower than UHF"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Radio signals are attenuated as they pass through the troposphere. Assuming they are transmitted at the same strength, which of the following VHF signals is likely to suffer least attenuation?",
+  "options": [
+   "An air-to-ground message from an aircraft flying at 30000 feet.",
+   "An air-to-air communication between two aircraft flying at 10000 feet.",
+   "An air- to- air communication between two aircraft flying at 30000 feet.",
+   "A ground-to-air message to an aircraft flying at 30000 feet."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What increases atmospheric attenuation of VHF communications?",
+  "options": [
+   "Both temperature and pressure increasing.",
+   "Both temperature and pressure decreasing.",
+   "Temperature decreasing and pressure increasing.",
+   "Temperature increasing and pressure decreasing."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "London control instructs you to contact Solent radar on 120.225. Solent tells you to expect an ILS approach into runway 20 at Southampton. Solent radar transmits on the (1)___frequency band and the ILS transmits on the (2) frequency band.",
+  "options": [
+   "(1) high; (2) very high",
+   "(1) very high; (2) high",
+   "(1) high; (2) high",
+   "(1) very high;( 2) very high"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the spacing between allocated communication frequencies in the VHF band?",
+  "options": [
+   "8.33 kHz",
+   "8.33 MHz",
+   "25 kHz",
+   "25 MHz"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following would be expected to affect the quality of signals received in the band normally used for aeronautical mobile service voice communications?",
+  "options": [
+   "The strength of the solar wind.",
+   "The density of electrons in the lower ionosphere.",
+   "The composition and albedo of the surface of the Earth below the signal.",
+   "A difference in polarity between the transmitter and receiver aerials"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The aeronautical mobile service uses which category of frequency band and modulation for communications? Select two from the following: 1. UHF. 2. VHF. 3. AM. 4. FM",
+  "options": [
+   "2 and 3",
+   "1 and 2",
+   "1 and 3",
+   "2 and 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What will cause the largest attenuation of a VHF signal?",
+  "options": [
+   "Decrease in the frequency and an increase of air density.",
+   "Increase in both frequency and air density.",
+   "Decrease in both frequency and air density.",
+   "Increase in the frequency and a decrease of the air density"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "During cruise, you decide to monitor weather at the destination and alternate by selecting the ATIS on 130.880 MHz and the Air Force VOLMET on 5450 kHz. The ATIS and VOLMET transmit on which frequency bands, respectively?",
+  "options": [
+   "Very high ( VHF) and high ( HF)",
+   "High (HF) and high (HF)",
+   "Very high (VHF) and ultra high (UHF)",
+   "High (HF) and very high (VHF)"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "To which frequency band does the frequency 118.075 MHz correspond?",
+  "options": [
+   "UHF (Ultra High Frequency).",
+   "HF (High Frequency).",
+   "VHF ( Very High Frequency).",
+   "MF (Medium Frequency)."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "If VOR is 40 miles away, how much weaker is the signal 80 miles away?",
+  "options": [
+   "0.25 of the original strength.",
+   "No change",
+   "0.4 of the original strength",
+   "0.5 of the original strength."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following factors will affect VHF radio wave propagation the most?",
+  "options": [
+   "The shape of the earth",
+   "Terrain",
+   "Atmosphere",
+   "Precipitation and other weather effects"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which is the frequency band containing frequencies of the Aeronautical Mobile Service?",
+  "options": [
+   "118.000 - 136.975 MHZ",
+   "108.000 -117.975 MHz",
+   "1810-2850 KHz",
+   "11650-13200 KHz"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "During the cruise, you have been advised to expect (1)_________ approach into the destination aerodrome. The navaid upon which the approach is based transmits on the (2)_frequency band and has a wavelength of around 100 m to 1 km.",
+  "options": [
+   "(1) a VOR; (2) very high",
+   "(1) an NDB;( 2) medium",
+   "(1) an ILS, (2) ultra high",
+   "(1) a radar; (2) high"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Two aircraft are flying overhead a VOR beacon. Aircraft X is at 1500 ft, aircraft Y is at 15000 ft. The distance to the destination is 80 NM. Both aircraft have tuned their VHF radio to the ATIS frequency of the destination aerodrome. The reception and quality of the received signal...",
+  "options": [
+   "will be better for aircraft X because it is flying lower.",
+   "will be equal for both aircraft because the distance to the destination is the same.",
+   "will be better for aircraft Y because it is flying higher",
+   "CANNOT be determined because we need the actual atmospheric conditions to determine the quality of a VHF signal."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which of the following pairs of frequencies can both be found in the VHF band?",
+  "options": [
+   "108 GHz and 133 GHz.",
+   "122 kHz and 112 kHz.",
+   "132 MHz and 29 MHz.",
+   "49 MHz and 295 MHz."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "VHF waves normally propogate as:",
+  "options": [
+   "Frequency modulated direct waves.",
+   "Amplitude modulated surface waves.",
+   "Frequency modulated surface waves.",
+   "Amplitude modulated direct waves"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "To which frequency bands do the frequencies 118.000 -136.975 MHz of the Aeronautical Mobile Service belong?",
+  "options": [
+   "Low frequency",
+   "Very high frequency",
+   "Medium frequency",
+   "Very low frequency"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "For an aircraft in flight and in contact with a control tower on a VHF frequency, the effective range and quality of VHF radio transmission will be optimum when the aircraft is...",
+  "options": [
+   "high in altitude and far from the control tower.",
+   "low in altitude and far from the control tower.",
+   "high in altitude and close to the control tower.",
+   "low in altitude and close to the control tower."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "A pilot of an aircraft has difficulties hearing a VHF radio transmission due to its distance from the transmitter. What action is most likely to help the pilot to improve the reception?",
+  "options": [
+   "Set the transponder on stand-by.",
+   "Initiate a turn.",
+   "Initiate a descent.",
+   "Initiate a climb."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which are the radio frequency bands normally used for aeronautical radio communications?",
+  "options": [
+   "VHF and MF",
+   "UHF and VHF",
+   "LF and VHF",
+   "HF and VHF"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the frequency band for VHF:",
+  "options": [
+   "300-3000 MHZ",
+   "3-30 MHZ",
+   "300-3000 OMHZ",
+   "30- 300 MHZ"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Aircraft communications are:",
+  "options": [
+   "Amplitude modulated for UHF and frequency modulated for VHF.",
+   "Frequency modulated for VHF, UHF and HF",
+   "Amplitude modulated for VHF,UHF and HF.",
+   "Frequency modulated for UHF and amplitude modulated for VHF"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "If VOR is 40 miles away, how much weaker is the signal 80 miles away?",
+  "options": [
+   "0.5 of the original strength.",
+   "0.25 of the original strength.",
+   "0.4 of the original strength.",
+   "No change."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The transmission, modulation and frequency spectrum utilised by the Aeronautical Mobile Service can be descibed as:",
+  "options": [
+   "Surface wave UHF with amplitude modulation.",
+   "Direct wave VHF with amplitude modulation.",
+   "Direct wave VHF with frequency modulation.",
+   "Surface wave UHF with frequency modulation."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the minimum separation between assignable frequencies in the Aeronautical Mobile Service VHF band?",
+  "options": [
+   "83.3 kHz",
+   "8.33 kHz",
+   "2.5 kHz",
+   "15 kHz"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Where does the VHF band fit within the radio frequency spectrum?",
+  "options": [
+   "Immediately below the SHF band and immediately above the HF band.",
+   "Immediately above the HF band and immediately below the UHF band.",
+   "Immediately above the HF band and immediately below the EHF band.",
+   "Immediately above the MF band and immediately below the UHF band."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which of these stations operating in the VHF band is least likely to be affected by attenuation",
+  "options": [
+   "Aircraft in contact with ground station.",
+   "Ground to ground communication.",
+   "Two aircraft in contact at 10,000 ft.",
+   "Two aircraft in contact at 30,000 ft."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What frequency band do VOR transmitters operate on?",
+  "options": [
+   "VHF",
+   "UHF",
+   "SHF",
+   "EHF"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of these frequencies could be allocated within the VHF voice band for aviation?",
+  "options": [
+   "142.000 MHz",
+   "116.300 MHz",
+   "124.258 MHz",
+   "151.000 MHz"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which phenomena will normally influence the reception of VHF transmission?",
+  "options": [
+   "Level of aircraft and terrain elevations.",
+   "The ionosphere",
+   "Day- and night effect.",
+   "Electrical discharges as they happen frequently in thunderstorms."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which is the High Frequency (HF) radio frequency band?",
+  "options": [
+   "300 kHz to 3000 kHz",
+   "3 MHz to 30 Mhz",
+   "30 MHz to 300 MHz",
+   "300 MHz to 3000 MHz"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which of these frequency ranges are within the VHF band?",
+  "options": [
+   "45 MHz - 291 MHz",
+   "29 MHz -191 MHz",
+   "45 GHz-291 GHz",
+   "191 MHz -330 MHz"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following are VHF radio communication frequencies that are used in aviation?",
+  "options": [
+   "112.775 MHz, 116.358 MHz, and 121.500 MHz.",
+   "108.833 MHz, 110.250 MHz, and 243.00 MHz.",
+   "119.900 MHz,135.692 MHz,and 123.450 MHz.",
+   "108.000 MHz, 117.975 MHz, and 136.992 MHz."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The radio frequency spectrum is divided into various bands. What is the range of frequencies that corresponds to the Very High Frequency (VHF) band?",
+  "options": [
+   "3 MHz to 30 MHz",
+   "30 MHz to 300 MHz",
+   "300 kHz to 3000 kHz",
+   "300 MHz to 3000 MHz"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which of the following offer the best chance to establish communication with an aerodrome on a VHF frequency?",
+  "options": [
+   "Aircraft low, further away from the aerodrome",
+   "Aircraft high, close in to the aerodrome",
+   "Aircraft low, close in to the aerodrome",
+   "Aircraft high,further away from the aerodrome"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the frequency band, and the spacing between allocated frequencies, used for voice communications by the Aeronautical Mobile Service?",
+  "options": [
+   "HF, 25 kHz spacing",
+   "VHF,8.33 kHz spacing",
+   "HF, 8.33 kHz spacing",
+   "VHF, 8.33 MHz spacing."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which of the following pairs of frequencies are both included in the VHF band?",
+  "options": [
+   "45 MHz and 291 MHz.",
+   "119 kHz and 134 kHz.",
+   "119 MHz and 29 MHz.",
+   "134 kHz and 29 MHz."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "How should routine meteorological observations be made by an aircraft in the cruise at FL100?",
+  "options": [
+   "Manually by the pilot on VHF voice radio.",
+   "Either by the pilot or the aircraft.",
+   "Automatically by the aircraft if datalink equipped.",
+   "Manually by the pilot on datalink."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Air Traffic Control may require an aircraft to make routine meteorological reports of air temperature, wind direction and speed, and any icing or turbulence experienced. Aircraft without data link communication equipment are...",
+  "options": [
+   "obliged to report every 30 minutes, regardless of the aircraft's position.",
+   "required to report at a normal ATS reporting point, approximately every 30 minutes.",
+   "expected to report only once, immediately after the request.",
+   "exempt from the need to make such reports unless specifically required by ATC."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The pilot of an aircraft during an approach to land reports severe turbulence between FL 100 and FL 70. This would be classified as.?",
+  "options": [
+   "a special aircraft observation.",
+   "a pilot aftercast observation.",
+   "an other non-routine aircraft observation.",
+   "a routine weather observation."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following weather conditions must be reported to ATC? Light icing. Isolated CB's that have not been forecast. Volcanic eruption in the distance. Dense fog close to track.",
+  "options": [
+   "Light icing.",
+   "Isolated CB's that have not been forecast.",
+   "Dense fog close to track.",
+   "Volcanic eruption in the distance."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which of the following weather conditions would need to be reported to ATC.",
+  "options": [
+   "Isolated thunderstorm close to track.",
+   "Light turbulence on track.",
+   "Light icing.",
+   "Major dust storm some distance from track"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "How many characters are used in the morse code identifier for a navaid?",
+  "options": [
+   "4 letters/numbers followed by the dots and dashes",
+   "2 letters/numbers followed by the dots and dashes",
+   "Up to 3 letters/ numbers followed by the dots and dashes",
+   "1-4 letters/numbers followed by the dots and dashes"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The identification signal for radio navigation aids employs morse code and consist of...",
+  "options": [
+   "two or three letters coded by dots and/ or dashes.",
+   "only three letters coded by dots and/or dashes.",
+   "only two letters coded by dots and/or dashes.",
+   "one to four letters coded by dots and/or dashes."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When would a METAR cause an immediate update to an ATIS?",
+  "options": [
+   "Only when the ceiling and/or visibility changes by a reportable value.",
+   "Upon receipt of any official weather, regardless of content change or reported values.",
+   "Upon receipt of a METAR SPECI",
+   "Every 30 minutes if weather conditions are below those for VFR; otherwise hourly."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which of the following observations during approach and landing must always be reported to the Air Traffic Controller?",
+  "options": [
+   "The visibility seems lower than reported on the ATIS.",
+   "Any icing encountered in the approach.",
+   "Runway braking action is less than reported",
+   "Low drifting snow on the runway."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "While crossing a large mountain range, a pilot encounters moderate turbulence. Is there an obligation to report this?",
+  "options": [
+   "Yes,a special aircraft observation shall be made by air- ground datalink. Where air- ground datalink is not available it shall be reported via voice communication.",
+   "If air-ground datalink is avialable, a special aircraft observation must be reported. If only voice communication is available no report should be made, to avoid frequency congestion.",
+   "No, pilots are not obliged to report on weather conditions. However, if the conditions could affect the safety of other aircraft the pilot can decide to provide a report via voice communication.",
+   "No. Reporting is obligatory in case of severe turbulence, or in case of severe mountain wave associated with moderate turbulence."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An aircraft that encounters or observes certain meteorological phenomena in flight must make a special report. Which of the following must be reported?",
+  "options": [
+   "An isolated thunderstorm observed close to track, unless it has been forecast.",
+   "Light icing experienced by the aircraft.",
+   "A volcanic eruption observed in the distance.",
+   "An area of dense fog observed close to track."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "ATC request you to do routine AIREPS every hour. You encounter turbulence, the passengers are restrained by their seatbelts. Your next AIREP is due shortly. What action must you take?",
+  "options": [
+   "As this is only moderate turbulence a report is not required.",
+   "Omit the routine report and submit a special AIREP.",
+   "Report the turbulence in your next AIREP.",
+   "Make a special AIREP and include the moderate turbulence in your next AIREP."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An aircraft that encounters certain meteorological phenomena in flight must make a special report. Which of the following must be reported?",
+  "options": [
+   "A heavy sandstorm seen some distance from track.",
+   "Light turbulence experienced by the aircraft.",
+   "An isolated thunderstorm seen close to track.",
+   "Light icing experienced by the aircraft."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An aircraft in flight encounters an isolated thunderstorm that is obscured by other cloud. The aircraft does not encounter hail. Must this be reported, and if so, when?",
+  "options": [
+   "Yes, after landing.",
+   "Yes,as soon as possible in a special report.",
+   "There is no requirement to report such a thunderstorm.",
+   "Yes, in the aircraft's next routine meteorological report."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "You are approaching an ATS reporting point. The controller has instructed you to make routine meteorological reports, the last of which was approximately one hour ago. You experience turbulence, which makes occupants feel strain against the seat belts. As required by the Standardised European Rules of the Air (SERA), you should...",
+  "options": [
+   "make a special air report and omit the routine report.",
+   "make the routine report at the reporting point but, since the turbulence is only moderate, it can be excluded from the report.",
+   "include the information in the routine report due at the reporting point.",
+   "include the information in the routine report, which should be made in approximately one hour."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The route forecast included the chance of isolated thunderstorms. While flying innimbostratus cloud, the pilot sees a flash of lightning. What communication, if any, should the pilot make to Air Traffic Services?",
+  "options": [
+   "A special observation report because the pilot has encountered an embedded thunderstorm.",
+   "The observation report can be omitted because thunderstorms were forecast.",
+   "A PAN call on the frequency in use because the pilot's message is urgent.",
+   "The pilot should include the information in the next position report, which is due in 15 minutes."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An aircraft in flight encounters an isolated thunderstorm that is obscured by other cloud. The aircraft does not encounter hail. Must this be reported and if so, when?",
+  "options": [
+   "Yes, in the aircraft's next routine meteorological report.",
+   "Yes, after landing.",
+   "There is no requirement to report such a thunderstorm.",
+   "Yes,as soon as possible in a special report."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "You are Pilot-in-Command of a scheduled international commercial air transport flight, flying at FL140. Your aircraft is equipped with all the necessary communication and navigation equipment. After 30 minutes of flight at cruising altitude, you notice the unserviceability of the air-ground data link. Weather conditions at the moment are moderate to severe icing. Which option is correct regarding meteorological observations?",
+  "options": [
+   "Because the data link is unserviceable,a special meteorological observation should be transmitted via voice communications.",
+   "Because the data link is unserviceable, you are exempted from transmitting both routine and special meteorological observations.",
+   "The routine meteorological observations that are normally transmitted every 15 minutes should now be sent via voice communications.",
+   "You should attempt to re-start the data link system so that routine meteorological observations can be sent. If this remains unserviceable, a special transponder code should be selected."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "If you are requested to report your height, to which Q-code-setting would you refer?",
+  "options": [
+   "QFE",
+   "QDM",
+   "QBI",
+   "QNH"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What does the term \"aeronautical station\" mean?",
+  "options": [
+   "An airborne station forming part of the aeronautical fixed telecommunication network (AFTN)",
+   "A station in the aeronautical telecommunication service located on land or on board of an aircraft to exchange radiotelephony communications",
+   "A station in the aeronautical mobile service located on land or,in certain instances, on board of a ship or on a platform at sea.",
+   "Any station established to exchange radiotelephony communications"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What does the term simplex communication mean?",
+  "options": [
+   "Communication between two stations that can take place in both directions simultaneously.",
+   "One-way communication from aircraft to stations or locations on the surface of the Earth.",
+   "Communication between two stations which takes place in one direction at a time.",
+   "Any transmission, emission, or reception of signs, signals, writing, images, and sounds."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Consider the use of SELCAL. When practical and appropriate, following a successful SELCAL check, SELCAL is used..?",
+  "options": [
+   "by the aeronautical station to transmit a clearance or instruction.",
+   "by the aeronautical station to initiate a call.",
+   "to communicate with other company aircraft.",
+   "to contact ATC units by voice communication."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "You are performing a VFR flight in an aircraft registered YR-BTA. ATC has cleared you to join the aerodrome traffic circuit and report on final, and have used an abbreviated call sign for your aircraft. Which of the following call signs would you use when reporting on final?",
+  "options": [
+   "BTA",
+   "Y- TA",
+   "YR-B",
+   "TA"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which of the following read-backs is correct after ATC have instructed \" FTO Behind the landing Cessna 172 line up and wait behind\"",
+  "options": [
+   "\"Behind the Cessna 172, lining up for immediate departure, FTO\"",
+   "\"Ready for immediate departure FTO.\"",
+   "\"Behind the landing Cessna 172,line up and wait behind,FTO\"",
+   "\"FTO ready for take-off\""
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the correct phrase to use over the intercom between the flight deck and ground crew when you want the tractor to reverse you off the parking stand?",
+  "options": [
+   "Ready for pushback.",
+   "Cleared for pushback.",
+   "Pushback now.",
+   "Commence pushback."
+  ],
+  "answer": 0
+ }
+]
