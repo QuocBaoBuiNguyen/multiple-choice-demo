@@ -1,0 +1,4072 @@
+[
+ {
+  "question": "An aircraft whose maximum approved passenger seating configuration is 7 to 30 seats must be equipped with at least:",
+  "options": [
+   "1 hand fire extinguisher conveniently located in the passenger compartment.",
+   "2 hand fire extinguishers conveniently located in the passenger compartment.",
+   "3 hand fire extinguishers conveniently located in the passenger compartment.",
+   "4 hand fire extinguishers conveniently located in the passenger compartment."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The \"no smoking\" sign must be illuminated:",
+  "options": [
+   "when oxygen is being supplied in the cabin.",
+   "during climb and descent.",
+   "in each cabin section if oxygen is being carried.",
+   "during take-off and landing."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In accordance to EASA AIR OPS, VFR aircraft used for flight in controlled airspace should have:",
+  "options": [
+   "bearing indicator, accurate barometric altimeter.",
+   "equipment necessary for VFR flight.",
+   "one VOR, ADF, DME and ILS.",
+   "2 radios and an SSR transponder."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"An exit Is considered to be out of service when the following elements are inoperative: 1) the external door opening mechanism 2) the internal door opening mechanism 3) the door opening aid device 4) the open door locking system 5) the auxiliary means of evacuation 6) the emergency lighting The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 2, 3, 4, 5, 6",
+   "1, 2, 5, 6",
+   "2, 3, 4, 6",
+   "1, 3, 4, 5"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A polar stereographic chart has a grid printed over it which is parallel to the meridian 054° W, with Grid North in the direction of the North Geographic Pole. An aircraft is following a true course of 330°. At posit ion 80°N 140°E, its grid heading (GH) with this system will be:",
+  "options": [
+   "316°",
+   "276°",
+   "136°",
+   "164°"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In accordance with EASA AIR OPS, an aeroplane whose maximum approved passenger seating configuration is 501 to 600 seats must be equipped with at least:",
+  "options": [
+   "5 hand fire extinguishers conveniently located in the passenger compartment.",
+   "8 hand fire extinguishers conveniently located in the passenger compartment.",
+   "6 hand fire extinguishers conveniently located in the passenger compartment.",
+   "7 hand fire extinguishers conveniently located in the passenger compartment."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "During a transoceanic and polar flight, the transport precession is the rotation in degrees of the Gyro North with respect to the:",
+  "options": [
+   "Compass North.",
+   "Grid North.",
+   "Magnetic North.",
+   "True North."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The minimum longitudinal separation of two aircraft flying in MNPS airspace at the same Flight Level, on the same track and with the same Mach number is:",
+  "options": [
+   "15 minutes.",
+   "5 minutes.",
+   "10 minutes.",
+   "20 minutes."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In case of an engine failure, unable to maintain altitude, how many miles do you have to fly offset of NAT track?",
+  "options": [
+   "2 NM.",
+   "2 NM left.",
+   "15 NM left or right.",
+   "30 NM left."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is a requirement for a time piece if there is no time piece fitted in the aircraft:",
+  "options": [
+   "Each pilot shall have at least one time piece.",
+   "One time piece.",
+   "Two time pieces.",
+   "There is no requirement for carrying a time piece."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "How often should pilot proficiency checks be performed?",
+  "options": [
+   "No less than 6 months between checks.",
+   "2 checks every 13 months.",
+   "3 checks within the year with no less than 4 months between checks.",
+   "2 within a year, more than 4 months between checks."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What skills constitute pilot proficiency checks?",
+  "options": [
+   "Simulator flying skills.",
+   "The ability to land safely.",
+   "Flying technique, emergency procedures and IFR.",
+   "The ability to conform with set procedures."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The ATIS reports destination weather as RVR 200 m, overcast at 100 ft throughout the approach. The approach procedure is ILS/NDB with a locator NOB at the OM. The minima for the approach are DH 200 ft, RVR 600 m. Which of the following statements is true?",
+  "options": [
+   "The approach may not be commenced.",
+   "The approach may be commenced but not continued beyond the OM.",
+   "The approach may be commenced but not continued below 1 000 ft above the aerodrome.",
+   "The approach may be commenced but not continued below DH unless the required visual references are present."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "According to EASA AIR OPS, for operations under IFR or at night the minimum flight crew is 2 pilots for:",
+  "options": [
+   "all turbo-propeller aeroplanes and for all turbo-jet aeroplanes.",
+   "all turbo-propeller aeroplanes with a maximum approved passenger seating configuration of more than 9 and for all turbo-jet aeroplanes.",
+   "all turbo-propeller aeroplanes with a maximum approved passenger seating configuration of more than 19 and for all turbo-jet aeroplanes.",
+   "all turbo-propeller aeroplanes and for all turbo-jet aeroplanes with a maximum approved passenger seating configuration of more than 9."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In accordance with AIR OPS, a commander shall ensure that the amount of usable fuel remaining in flight is not less than the fuel required to proceed to an aerodrome where a safe landing can be made with:",
+  "options": [
+   "fuel to fly 20 minutes at best range speed.",
+   "15 minutes of remaining fuel.",
+   "fuel to hold 30 minutes at 1 500 ft above the aerodrome.",
+   "final reserve fuel remaining."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What are the rules concerning the carriage of persons with reduced mobility (PRM)?",
+  "options": [
+   "Cannot impede the performance of crew duty.",
+   "Must be seated as far away from emergency exits as possible.",
+   "No more than 5% of passengers may be PRMs.",
+   "They must provide their own food."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "At what altitude must you provide oxygen for 10% of the passengers in a pressurised aircraft?",
+  "options": [
+   "for the complete flight.",
+   "for the entire flight above 13 000 ft.",
+   "for the entire flight above 10 000 ft.",
+   "between 10000 ft and 14000 ft after the first 30 minutes."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Who is a key post holder within a company?",
+  "options": [
+   "Safety pilot & safety manager",
+   "Safety standard manager & safety manager",
+   "Safety manager & safety review board",
+   "Safety manager"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "According to AIR OPS, an operator must select a take-off alternate:",
+  "options": [
+   "for an IFR flight with a single-engine aeroplane.",
+   "when the flight duration exceeds 6 hours.",
+   "when conducting a flight over water of more than 2 hours or 400 NM, whichever is the lesser.",
+   "if it would not be possible to return to the aerodrome of departure for meteorological or performance reasons."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In normal flight, what is the position of the emergency lighting switch?",
+  "options": [
+   "ON",
+   "OFF",
+   "ARMED",
+   "STBY"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In MNPS airspace, the speed reference for turbo-jet aircraft is the:",
+  "options": [
+   "indicated airspeed.",
+   "Mach number.",
+   "ground speed.",
+   "true airspeed."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The term Decision Height (DH) is used for:",
+  "options": [
+   "an indirect approach.",
+   "a conventional approach followed by a visual manoeuvre.",
+   "a precision approach.",
+   "a conventional approach."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In accordance with EASA AIR OPS, the minimum required recent experience for a pilot engaged in a single-pilot operation under IFR or at night shall be:",
+  "options": [
+   "5 IFR flights, including 3 take-off and 3 landings carried out during the preceding 30 days on the type or class of aeroplane in the single-pilot role.",
+   "3 IFR flights, including 3 instrument approaches, carried out during the preceding 90 days on the type class of aeroplane in the single-pilot role.",
+   "5 IFR flights, including 3 take-off and 3 landings carried out during the preceding 90 days on the type or class of aeroplane in the single-pilot role.",
+   "5 IFR flights, including 3 instrument approaches, carried out during the preceding 90 days on the type class of aeroplane in the single-pilot role."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Is it necessary to carry the entire Operations Manual on each flight?",
+  "options": [
+   "No, only the parts required for the conduct of the flight and those concerning crew duty.",
+   "No, only the parts required for the conduct of the flight.",
+   "Yes.",
+   "No, only the parts concerning crew duty."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to EASA AIR OPS, the lowest minima to be used by an operator for circling with a category D aeroplane is a meteorological visibility of:",
+  "options": [
+   "1500 m",
+   "1600 m",
+   "2400 m",
+   "3600 m"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "During a flight to Europe, scheduled in MNPS airspace, you expect to cross the 30°W meridian at 0300 UTC. You will normally be:",
+  "options": [
+   "in a day-t ime organised track system.",
+   "outside the validity period of the organised track system.",
+   "in a night-time organised track system.",
+   "within the polar track system."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "During a flight from Europe, scheduled in MNPS airspace, you expect to cross the 30°W meridian at 1330 UTC. You will normally be:",
+  "options": [
+   "outside the validity period of the organised track system.",
+   "in a polar track system.",
+   "in a night-time organised track system.",
+   "in a day-time organised track system."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In the MNPS airspace, a pilot should first of all take the following action in the event of a failure of the last inertial navigation system:",
+  "options": [
+   "notify Air Traffic Control and wait for a reply within a reasonable time.",
+   "request authorization from Control to track another aircraft.",
+   "set a different heading approximately 45° from the previous one.",
+   "immediately climb or descent 1 000 ft."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In accordance with the EASA AIR OPS, an aeroplane with one passenger deck, equipped with 150 passenger seats and effectively carrying 95 passengers, must be equipped with:",
+  "options": [
+   "1 first aid kit.",
+   "2 first aid kits.",
+   "3 first aid kits.",
+   "no first aid kits need to be carried."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Assuming 60 passengers on board a land aeroplane. The intended track will overfly water for a distance of 80 NM from the shore. According to EASA AIR OPS, the minimum number of passenger life jackets to be on board is:",
+  "options": [
+   "0",
+   "66",
+   "60",
+   "none if equipped with life rafts."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is a low visibility take-off?",
+  "options": [
+   "A take-off on a runway where the RVR is less than 400 m.",
+   "A take-off on a runway where the RVR is less than 200 m.",
+   "A take-off on a runway where the RVR is less than 125 m.",
+   "A take-off on a runway where the RVR is less than 50 m."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What must be ensured with respect to navigation equipment?",
+  "options": [
+   "The failure of one piece does not affect another.",
+   "All navigation equipment must be serviceable at the start of flight.",
+   "All equipment must conform to ICAO specifications.",
+   "If one piece of equipment fails there must be a spare available."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In MNPS Airspace between FL285 and FL410 inclusive, what is the vertical separation?",
+  "options": [
+   "500 ft",
+   "1 000 ft",
+   "1 500 ft",
+   "2 000 ft"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In accordance with EASA AIR OPS, for a non-pressurized aircraft, all required cabin crew members shall be supplied with supplemental oxygen during:",
+  "options": [
+   "the entire flight time at pressure altitudes above 10 000 ft.",
+   "the entire flight time at pressure altitudes above 13 000 ft and for any period exceeding 30 minutes at pressure altitudes above 10 000 ft but not exceeding 13 000 ft.",
+   "the entire flight time at pressure altitudes above 13 000 ft.",
+   "the entire flight time after 30 minutes at pressure altitudes greater than 10 000 ft but not exceeding 13 000 ft."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Do infants require their own seat?",
+  "options": [
+   "Yes.",
+   "No.",
+   "Yes, with not diagonal strap.",
+   "No, but a child restraint device is necessary."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An operator shall ensure that for the duration of each flight or series of flights, relevant information is preserved on the ground. This includes:",
+  "options": [
+   "mass and balance documentation, if required.",
+   "a copy of the calculated take-off performance.",
+   "the calculation of the airborne fuel quantity.",
+   "meteorological information."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which errors in estimated minutes shall be reported by aircraft overflying the North Atlantic?",
+  "options": [
+   "5 or more.",
+   "3 or more.",
+   "10 or more.",
+   "2 or more."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Prior conducting an ETOPS flight, the operator shall ensure that:",
+  "options": [
+   "an ETOPS en route alternate aerodrome is available, within either the operator's approved diversion time, or a diversion time based on the MEL generated serviceability status of the aeroplane, whichever is shorter.",
+   "an ETOPS en route alternate aerodrome is available, within either the operator's approved diversion time.",
+   "an ETOPS en route alternate aerodrome is available, within either the operator's approved diversion distance.",
+   "two ETOPS en route alternate aerodromes are available, within either the operator's approved diversion distance, or a diversion time based on the MEL generated serviceability status of the aeroplane, whichever is shorter."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A public transport aeroplane is intended to be operated at FL370. The cabin is fitted with 180 passenger seats. The minimum number of cabin oxygen masks (dispensing units) required for this aeroplane is:",
+  "options": [
+   "198 (110% of the seating capacity).",
+   "270 (150% of the seating capacity).",
+   "240 (one additional mask per seat block).",
+   "210 (one additional mask per seat row)."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In accordance with EASA AIR OPS, for a pressurized aeroplane, the minimum requirement for supplemental oxygen needed to supply 100% of the passengers following a cabin pressurization failure, is:",
+  "options": [
+   "the entire flight time when the cabin pressure altitude exceeds 13000 ft.",
+   "30 minutes.",
+   "the entire flight time where the cabin pressure altitude exceeds 15 000 ft, but in no case less than 10 minutes.",
+   "the entire flight time after 30 minutes at pressure altitude greater than 10000 ft but not exceeding 13 000 ft."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "For a non-precision or circling approach, the Minimum Descent Height (MDH) cannot be lower than:",
+  "options": [
+   "200 ft.",
+   "350 ft.",
+   "400 ft.",
+   "the Obstacle Clearance Height (OCH)."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "RVSM In-Flight procedure - when changing levels, the aircraft shall not overshoot or undershoot the cleared flight level by more than:",
+  "options": [
+   "50 ft",
+   "150 ft",
+   "200 ft",
+   "100 ft"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Astronomic precession:",
+  "options": [
+   "causes the gyro axis to spin to the left in the Southern hemisphere.",
+   "causes the gyro axis to spin to the right in the Southern hemisphere.",
+   "is zero at the North Pole.",
+   "is zero at the South Pole."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In accordance with EASA AIR OPS, all occupants of flight deck seats on flight deck duty in a non-pressurised aircraft shall be supplied with supplemental oxygen for the entire flight time at pressure altitudes above:",
+  "options": [
+   "15000 ft",
+   "10000 ft",
+   "13000 ft",
+   "14000 ft"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the minimum RVR for conducting visual approach operations?",
+  "options": [
+   "800 m",
+   "550 m",
+   "2400 m",
+   "1600 m"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Seats should be allocated for:",
+  "options": [
+   "all persons on board.",
+   "each person on board who is aged 6 months or more.",
+   "each person on board who is aged 12 months or more.",
+   "each person on board who is aged 24 months or more."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "How is an evacuation slide inflated?",
+  "options": [
+   "Using air from the air conditioning system.",
+   "Using air from the aircraft's pneumatic system.",
+   "Using the engine bleed air.",
+   "Using a pressurized gas cylinder which is combined with the slide itself."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "After an accident, the operator of an aircraft equipped with a flight data recorder must keep the original recordings for a minimum period of:",
+  "options": [
+   "60 days.",
+   "30 days.",
+   "90 days.",
+   "45 days."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the definition of Required Navigation Performance (RNP)?",
+  "options": [
+   "A statement of the navigation performance required during a pilot skill test.",
+   "A statement of the navigation performance necessary for operation within a defined airspace.",
+   "A statement of the navigation performance necessary during flight tests for a new aircraft type.",
+   "A statement of the navigation performance required when installing a new navigation aid on the ground."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When the presence of a cabin crew member(s) on a passenger carrying flight is required by regulations, the minimum number of cabin crew members on board generally is:",
+  "options": [
+   "1 cabin crew member for every 25, or fraction of 25, passenger seats installed on the same deck of the aeroplane",
+   "1 cabin crew member for every 50, or fraction of 50, passenger seats installed on the same deck of the aeroplane",
+   "1 cabin crew member for every 75, or fraction of 75, passenger seats installed on the same deck of the aeroplane",
+   "1 cabin crew member for every 90, or fraction of 90, passenger seats installed on the same deck of the aeroplane"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The standard lateral separation minima to be maintained between aircraft flying in NAT MNPS airspace is:",
+  "options": [
+   "30 NM",
+   "60 NM",
+   "90 NM",
+   "120 NM"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The minimum flight crew for night commercial transport of passengers or any flight operated according to the Instrument flight rules is:",
+  "options": [
+   "2 pilots for any aircraft weighing more than 5.7 tons or having more than 9 passenger seats.",
+   "2 pilots for all turbo-jet aircraft and for turbo-prop aircraft with more than 9 passenger seats.",
+   "1 pilot for any aircraft weighing less than 5.7 tons, provided that the maximum certified number of passenger seats is less than 9.",
+   "2 pilots for all turbo-prop aircraft weighing more than 5.7 tons and for all turbo-jet aircraft."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "On a pressurised aeroplane, supplemental oxygen is used to:",
+  "options": [
+   "provide passengers on board with oxygen following a cabin depressurisation.",
+   "assist a passenger with breathing disorders.",
+   "provide seleaed passengers with oxygen.",
+   "to protect crew when fighting fires."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In accordance with the EASA AIR OPS, a single deck aeroplane, equipped with an approved seating capacity of 61 seats and carrying passengers, must be equipped with at least:",
+  "options": [
+   "1 megaphone.",
+   "2 megaphones.",
+   "3 megaphones.",
+   "2 megaphones if there are more than 31 passengers on board."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The abbreviation MNPS means:",
+  "options": [
+   "Main Navigation Performance Specification.",
+   "Minimum Navigation Performance Specification.",
+   "Maximum Navigation Performance Specification.",
+   "Magnetic Navigation Performance Specification."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "You plan to fly from point A (60°N 01 0°E) to point B (60°N 020°E). The Gyro North of the gyro compass, assumed to be operating perfectly, with no rate correction device, is aligned with the True North of point A. The constant gyro heading to be followed when starting from A given that the flight time scheduled is 1 hr 30 min with a zero wind, is equal to:",
+  "options": [
+   "066°",
+   "080°",
+   "076°",
+   "085°"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "According to EASA AIR OPS, a public address system is required to operate on an aeroplane with a maximum approved passenger seating configuration of more than:",
+  "options": [
+   "61",
+   "30",
+   "9",
+   "19"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "For twin-engined aircraft, the take-off alternate shall be located at a distance that: (Annex 6, Part I)",
+  "options": [
+   "does not exceed the equivalent of two hours of flight time, at cruising speed with only one engine operative.",
+   "does not exceed the equivalent of two hour of flight time at cruising speed, all engines operating.",
+   "does not exceed the equivalent of one hour of flight time at cruising speed, all engines operating.",
+   "does not exceed the equivalent of one hour of flight time, at cruising speed with only one engine operative."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "For three and four-engined aeroplanes, the take-off alternate, if required, shall be located (in still air conditions) within:",
+  "options": [
+   "2 hours flight time at one engine inoperative cruising speed.",
+   "2 hours flight time at cruising speed with all engines operating.",
+   "1 hour flight time at one engine inoperative cruising speed.",
+   "1 hour flight time at cruising speed with all engines operating."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An aeroplane command course requires a commander to carry out under supervision:",
+  "options": [
+   "20 hours and at least 10 sectors.",
+   "at least 10 sectors.",
+   "20 hours and at least 5 sectors.",
+   "10 hours and at least 5 sectors."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In accordance with the EASA AIR OPS, an aeroplane equipped with 78 passenger seats and effectively carrying 45 passengers, must be equipped with:",
+  "options": [
+   "1 first aid kit.",
+   "2 first aid kits.",
+   "3 first aid kits.",
+   "no first aid kits need to be carried."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to EASA AIR OPS, a life jacket is mandatory for each person on board a land aeroplane, when flying over water at a distance from the shore of more than:",
+  "options": [
+   "100 NM",
+   "50 NM",
+   "200 NM",
+   "400 NM"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "On board a pressurized aircraft, a flight shall be undertaken only if the aircraft is provided with an oxygen reserve enabling all the crew members to be supplied with oxygen in the event of a cabin depressurization, throughout the flight period, during which the pressure altitude is greater than:",
+  "options": [
+   "12000 ft",
+   "11000 ft",
+   "13000 ft",
+   "10000 ft"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "During the flight of two aircraft in MNPS airspace with a leading aircraft flying at higher speed, the longitudinal separation must not be below:",
+  "options": [
+   "20 minutes.",
+   "10 minutes.",
+   "15 minutes.",
+   "5 minutes."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An aeroplane operating under the 180 minutes ETOPS rule may be up to:",
+  "options": [
+   "90 minutes flying time from the first enroute airport and another 90 minutes from the second enroute airport in still air with one engine inoperative.",
+   "180 minutes flying time to a suitable airport under the prevailing weather condition with one engine inoperative.",
+   "180 minutes flying time from suitable airport in still air at a normal cruising speed.",
+   "180 minutes flying time to a suitable airport in still air with one engine inoperative."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The purpose of the proximity of the emergency evacuation path marking system is to:",
+  "options": [
+   "replace the overhead emergency lighting in case of failure.",
+   "replace the overhead emergency lighting during an emergency evacuation with a thick smoke.",
+   "mark only the exits at the floor level.",
+   "to be used only at night."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "During a flight, the captain is informed that a passenger is using a portable electronic device, which is adversely affecting the aircraft's electrical avionics. The captain:",
+  "options": [
+   "must stop the passenger from using the device.",
+   "may allow the device to be used at take-off and landing.",
+   "may allow the device to be used except during take-off and landing.",
+   "may allow the device to be used with certain exceptions."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to AIR OPS on an IFR flight a commander shall not commence take-off unless the expected weather conditions at the destination and/or required alternate aerodrome(s) are at or above:",
+  "options": [
+   "the planning minima, at the estimated time of arrival.",
+   "the planning minima, during a period from 1 hour before to 1 hour after the estimated time of arrival at the aerodrome.",
+   "the aerodrome operating minima, at the estimated time of arrival, and for a reasonable period before and after such a predicted time.",
+   "the aerodrome operating minima, during a period from 1 hour before to 1 hour after the estimated time of arrival at the aerodrome."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In the event of a contingency which required an en-route diversion to an alternate aerodrome across the direction of the prevailing NAT traffic flow and if prior ATC clearance cannot be obtained, an aircraft not able to maintain its assigned flight level should:",
+  "options": [
+   "immediately descend below FL280 and then acquire a 15 NM offset track.",
+   "immediately descend below FL280 and then acquire a 60 NM offset track.",
+   "minimise its rate of descent while acquiring a 15 NM offset track.",
+   "minimise its rate of descent while acquiring a 60 NM offset track."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Who has the final authority to carry out decisions concerning the specific composition of the cabin crew on a flight (Including the authonty to dismiss a cabin crew member from their duty)?",
+  "options": [
+   "Operator.",
+   "Senior cabin crew member.",
+   "Dispatcher.",
+   "Commander."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A so called VISUAL APPROACH:",
+  "options": [
+   "is performed when either part or all of an instrument approach procedure is not completed and the approach is executed in visual reference to terrain.",
+   "can be performed during IFR approaches, if the cloud base is 1 000 ft higher than the appropriate DA or MDA for that procedure, and the visibility is at least 5.5 km.",
+   "can be performed during IFR approaches, if the cloud base is 1 000 ft higher than the appropriate DA or MDA for that procedure.",
+   "can be performed during IFR and VFR approaches in VMC."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to EASA AIR OPS, a category IIIA precision approach (CAT IIIA) is an approach which may be carried out with a runway visual range of at least:",
+  "options": [
+   "100 m",
+   "50 m",
+   "250 m",
+   "200 m"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "During an ILS procedure, if the information transmitted by the appropriate services and received by the crew contains parameters below the crews operational minimums, the point beyond which the approach must not be continued is:",
+  "options": [
+   "the glideslope interception.",
+   "the FAF.",
+   "the middle marker.",
+   "1 000 ft above the aerodrome."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "During a VORIDME approach you can see the approach lights shortly before reaching the MDH. Can you continue the approach?",
+  "options": [
+   "Yes, you can continue the approach and land.",
+   "No, you must have the runway threshold in sight.",
+   "Yes, but only if you can see the runway threshold lights when passing 100'.",
+   "Yes, you can continue the approach."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "According to EASA AIR OPS, what is the lowest possible MDH for a VOR non- precision approach?",
+  "options": [
+   "250 ft",
+   "300 ft",
+   "350 ft",
+   "450 ft"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The North Atlantic airspace is regulated, among other, according to:",
+  "options": [
+   "the ICAO document 7030 (additional regional procedures).",
+   "rules issued by the bordering States (document 6530).",
+   "rules common to the bordering States, grouped in document 7050 (North Atlantic Ocean Airspace).",
+   "Canadian rules, because this country has the greatest surface area of territorial waters in this airspace."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A pilot has to carry out a single pilot IFR flight on a light twin aircraft for cargo transport. The purpose of the automatic pilot should be at least to hold:",
+  "options": [
+   "heading and altitude.",
+   "heading.",
+   "altitude.",
+   "heading and altitude, and to have a radio axis tracing function."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Above FL410 and needing to go against the NAT track system, you will turn through 45° and ensure 15 NM separation from your planned track. What will you then do?",
+  "options": [
+   "Climb 1 000 ft or descend 500 ft.",
+   "Climb or descend 1 000 ft.",
+   "Climb 500 ft or descend 1 000 ft.",
+   "Climb or descend 500ft."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An aeroplane is intended to be operated at FL370. In accordance with EASA AIR OPS, the number of cabin oxygen masks (dispensing units) required is at least:",
+  "options": [
+   "110% of the seating capacity.",
+   "150% of the seating capacity.",
+   "100% of the seating capacity plus one additional mask per seat block.",
+   "100% of the seating capacity plus one additional mask per seat row."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When leaving MNPS airspace and you have lost communications, what Mach number do you select?",
+  "options": [
+   "Your flight plan Mach number.",
+   "The Mach number to make good the next EET.",
+   "Your last cleared Mach number.",
+   "The TAS as submitted on your flight plan."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "If a pilot has coupled the automatic pilot to the directional gyro equipped with a rate correction device set for astronomical precession, the course followed by the aircraft (in still air conditions) is:",
+  "options": [
+   "a rhumb line.",
+   "a great circle.",
+   "an undetermined track.",
+   "a spherical flight segment."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "How is VOR information in N Canada airspace referenced?",
+  "options": [
+   "Magnetic North.",
+   "Grid North.",
+   "Gyro North.",
+   "True North."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In accordance with AIR OPS, during a VOR procedure, if the reported RVR / visibility is less than the applicable minima, the approach shall not be continued beyond:",
+  "options": [
+   "the middle marker, or 500ft above the aerodrome/heliport if there is no middle marker.",
+   "the FAF, or 1 500ft above the aerodrome/heliport if there is no FAF.",
+   "1 000 ft above the aerodrome/heliport on the final approach segment.",
+   "the final path intersection."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The operator shall establish, implement and maintain a management system that includes:",
+  "options": [
+   "clearly defined lines of responsibility and accountability throughout the operator, including a direct safety accountability of the accountable manager.",
+   "a description of the overall philosophies and principles of the operator with regard to safety, referred to as the safety letter board.",
+   "a reporting system to the competent authority.",
+   "documentation of all management system key processes."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to EASA AIR OPS, what is the planning minima for a destination alternate with a CAT I approach available?",
+  "options": [
+   "Non-precision minima (RVR and the ceiling at or above MDH).",
+   "Non-precision minima plus 200 ft/1 000 m.",
+   "RVR according to Cat I.",
+   "Circling minima."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "If the whole flight is in MNPSA on the organised track system, what should be entered on the flight plan?",
+  "options": [
+   "PTS plus daily code.",
+   "Position at every 10 deg latitude.",
+   "NAT plus daily code.",
+   "OTS plus daily code."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "When are the flight crew members allowed to leave their stations?",
+  "options": [
+   "In the performance of their duties.",
+   "At any time specified by the Operations Manual.",
+   "When having lunch.",
+   "Only when the captain allows it."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to EASA AIR OPS, the lowest minima to be used by an operator in a category B aeroplane for circling are:",
+  "options": [
+   "MDH: 400 ft and visibility: 1 500 m.",
+   "MDH: 500 ft and visibility: 1 600 m.",
+   "MDH: 600 ft and visibility: 2400 m.",
+   "MDH: 700 ft and visibility: 2600 m."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Who shall provide the flight operations personnel with an Operations Manual and also issue the amendments to keep it up to date?",
+  "options": [
+   "Owner of the aircraft.",
+   "Aircraft producer.",
+   "Aircraft operator.",
+   "ATS authority of the state of registry."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The operator shall only conduct CAT II, OTS CAT II or CAT III operations If:",
+  "options": [
+   "all height call-outs below 500 ft above the aerodrome threshold elevation are determined by a radio altimeter.",
+   "all height call-outs below 200 ft above the aerodrome threshold elevation are determined by a radio altimeter.",
+   "all height call-outs below 500 ft above the aerodrome elevation are determined by a radio altimeter.",
+   "all height call-outs below 200 ft above the aerodrome elevation are determined by a radio altimeter."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "A cut-in area:",
+  "options": [
+   "always has a crash axe located next to it.",
+   "is designated as a weaker fuselage area.",
+   "is lit internally by the emergency lighting system.",
+   "is delineated by external markings having right angled corners."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The inflation of an evacuation slide is normally achieved by:",
+  "options": [
+   "the aircraft's general pneumatic circuit.",
+   "a pressurized gas canister combined with the slide itself.",
+   "a manual pump, used when needed by the cabin crew.",
+   "pressurised air from the air conditioning system."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The Runway Visual Range (RVR) is reported when it falls below:",
+  "options": [
+   "800 m",
+   "1200 m",
+   "1000 m",
+   "1500 m"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The coverage angle of the regulatory white position lights, continuously lit in flight and located at the rear of the aircraft, is:",
+  "options": [
+   "110°",
+   "140°",
+   "70°",
+   "220°"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which flight level is not a RVSM level?",
+  "options": [
+   "FL280",
+   "FL290",
+   "FL300",
+   "FL310"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A category I precision approach (CAT I) has:",
+  "options": [
+   "no decision height",
+   "a decision height equal to at least 50 ft.",
+   "a decision height equal to at least 100 ft.",
+   "a decision height equal to at least 200 ft."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Astronomic precession:",
+  "options": [
+   "is zero at the South pole",
+   "is zero at the North pole",
+   "causes the gyro axis to spin to the right in the Northern hemisphere",
+   "causes the gyro axis to spin to the left in the Northern hemisphere"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "To whom may the commander delegate the conduct of the flight?",
+  "options": [
+   "Nobody.",
+   "Any pilot licence holder.",
+   "Another qualified commander.",
+   "The licence holder of a CPL with an instrument rating."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The total duty periods to which a crew member may be assigned shall not exceed:",
+  "options": [
+   "110 duty hours in any 28 consecutive days.",
+   "100 duty hours in any 14 consecutive days.",
+   "60 duty hours in any 7 consecutive days.",
+   "100 duty hours in any 28 consecutive days."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "How many crash axes and crowbars must a 46-seat aircraft of 10000 kg mass have on board?",
+  "options": [
+   "A crash axe and crowbar on the flight deck.",
+   "A crash axe or crowbar on the flight deck and a crash axe or crowbar in the passenger cabin.",
+   "A crash axe and crowbar on the flight deck and a crash axe and crowbar in the passenger cabin.",
+   "A crash axe or crowbar on the flight deck"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Contingency at FL410 necessitates diversion to an alternate against NAT traffic without ATC clearance but able to maintain altitude:",
+  "options": [
+   "turn left or right and climb 1 000 ft/descend 500 ft.",
+   "climb or descend 500 ft.",
+   "climb 500 ft.",
+   "descend 500 ft."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "There are 60 passengers and crew members on board a turbo-prop aircraft _ Its speed is 240 kts _ At a point along the course steered, above the sea, the aircraft is at 1 hr 45 min from an aerodrome suitable for emergency landing. The minimum equipment complying with regulations is:",
+  "options": [
+   "60 life jackets and three 30-seat life boats.",
+   "60 life jackets.",
+   "one 30-seat life boat and two 20-seat life boats.",
+   "60 life jackets and two 30-seat life boats."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the reason for selecting a suitable take-off alternate aerodrome?",
+  "options": [
+   "To ensure a safe landing can be made in case of emergency after take-off when departure aerodrome can not be used due to performance or meteorological reasons.",
+   "To ensure a safe landing can be made in case of emergency after take-off when destination aerodrome can not be used due to performance or meteorological reasons.",
+   "Selection of a suitable take-off alternate aerodrome is always required If the planned flight time to destination is greater than 8 hours.",
+   "A suitable take-off alternate aerodrome serves as a stopover for refuelling purposes on long distance flights."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An airplane has a maximum approved passenger seating configuration of 61 seats and 2 galleys located on the main passenger compartment. No cargo compartment is accessible to crew members in flight. According to EASA AIR OPS, the minimum total number of hand fire-extinguishers required on board is:",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "According to AIR OPS, an operator must select two destination alternates when the appropriate weather reports or forecasts for the destination, or any combination thereof, indicate that during a period commencing _ hour(s) before and ending _ hour(s) after the estimated _ the weather conditions will be below the applicable planning minima.",
+  "options": [
+   "one; one; time of arrival",
+   "two; two; time of arrival",
+   "two; two; time of departure",
+   "one; one; time of departure"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Who checks, before flight, that the aircraft's weight is such that flight can be safely made, and that any transported cargo is properly distributed and secured? (AIR OPS)",
+  "options": [
+   "The operator.",
+   "The captain.",
+   "The mechanic on board, or in his absence the co-pilot.",
+   "The company's cargo technicians."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Which equipment failure is not to be reported to ATC when cruising on a RVSM flight level?",
+  "options": [
+   "Loss of thrust on one or more engines which requires a descent.",
+   "Main hydraulic pump failure.",
+   "Loss of one or more altimetry system.",
+   "Failure of all automatic altitude-control systems."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "According to EASA AIR OPS, a Category IIIB operations, is a precision instrument approach and landing using ILS or MLS with, a decision height lower than 50ft, or no decision height and a runway visual range lower than 200m but no less than:",
+  "options": [
+   "50m",
+   "75m",
+   "125m",
+   "200m"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The battery in a portable emergency locator transmitter (ELT) which is used after an emergency landing or ditching should last for:",
+  "options": [
+   "72 hours",
+   "24 hours",
+   "12 hours",
+   "48 hours"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "According to EASA AIR OPS and assuming the following circumstances: - a Category A aeroplane - an aerodrome equipped with runway edge lighting and centre line lighting and multiple RVR information - an acceptable alternate aerodrome is available What is the minimum RVR value for take-off?",
+  "options": [
+   "200m",
+   "150m",
+   "250m",
+   "300m"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The operator is required to ensure that certain persons are to be permitted into the flight deck providing the Commander is satisfied that his aircraft is not endangered. Who are the permitted personnel?",
+  "options": [
+   "JAR-145 qualified engineers.",
+   "lATA Quality Assurance assessors.",
+   "Security Officers.",
+   "Persons authorized by the Authority."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "During a flight to Europe, planned in MNPS airspace, you expect to cross the 30°W meridian at 0030 UTC. You will then normally be:",
+  "options": [
+   "within the organized night-time flight track system.",
+   "within the organized daytime flight track system.",
+   "out of the validity period of organised flight track system.",
+   "within the polar track system."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "According to EASA AIR OPS, for two-engined aeroplanes in Performance class B or C without an ETOPS approval, the maximum distance from an adequate aerodrome is the distance flown in _ minutes at the one-engine- inoperative cruise speed, or _ nautical miles, whichever is less.",
+  "options": [
+   "60; 300",
+   "120; 300",
+   "120; 200",
+   "60; 200"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What manuals are to be carried on board the aircraft?",
+  "options": [
+   "Operations Manual in total.",
+   "Company instruaions for all flight crew.",
+   "All those specified in the Certificate of Airworthiness.",
+   "Relevant parts of the ops manual and AFM."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In accordance with EASA AIR OPS, the operator must ensure that the dangerous goods documentation of a flight is stored for a minimum period of:",
+  "options": [
+   "3 months",
+   "6 months",
+   "12 months",
+   "2 years"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An aircraft flying above flight level 410 in MNPS Airspace is unable to continue flight in accordance with its Air Traffic Control clearance (degradation of navigational performance requirements, mechanics troubles etc), but is able to maintain its assigned level, and due to a total loss of communications capability, could not obtain a revised clearance from ATC. The aircraft should leave its assigned route or track by turning 45° to the right or left whenever this is possible, and the subsequent action will be, turn to acquire and maintain in either direction track laterally separated by 15 NM from its assigned route and:",
+  "options": [
+   "climb 500 ft or descend 1 000 ft.",
+   "climb or descent 500 ft.",
+   "climb 1 000 ft or descent 500 ft.",
+   "climb or descend 1 000 ft."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "According to North Atlantic MNPSA Operations Manual, what is the transponder code to be selected continuously 30 min after entry into NAT airspace?",
+  "options": [
+   "Code 2000",
+   "Code 7000",
+   "The last assigned code prior to entry into NAT airspace",
+   "Code 7500"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "During take-off an aircraft hits a bird. Due to control vibrations a landing must be made immediately. Following this incident the pilot:",
+  "options": [
+   "must file an AIR PROX report: the Control Tower having given no warning.",
+   "must file a Bird Strike report.",
+   "must file an airworthiness report.",
+   "is not obliged to report this incident."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "A Category I precision approach (CAT I) is an approach which may be carried out with a runway visual range of at least:",
+  "options": [
+   "800 m",
+   "500 m",
+   "550 m",
+   "350 m"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft, 340 NM from land, with one engine inoperative, at cruising speed of 150 kts:",
+  "options": [
+   "does not need life jackets or life rafts.",
+   "must carry life jackets for each passenger only.",
+   "must carry life rafts but life jackets are not necessary.",
+   "must carry life jackets for each passenger and life rafts sufficient to carry all persons on board."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "RVSM was first implemented in which airspace?",
+  "options": [
+   "Pacific",
+   "Europe",
+   "NAT",
+   "Africa"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "For a category D aeroplane, the indicated airspeed at threshold (VAT) is:",
+  "options": [
+   "from 91 - 120 knots.",
+   "from 121 - 140 knots.",
+   "from 141 - 165 knots.",
+   "from 166 - 210 knots."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"An aircraft with a certificated MTOM of 232 000 kg and certificated to carry 350 passengers requires: 1) one crash axe or crowbar on the flight deck 2) one crash axe or crowbar in the rear galley area 3) one crash axe or crowbar in the mid galley area\"",
+  "options": [
+   "2",
+   "1",
+   "1, 2",
+   "1, 2, 3"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The number of hand fire extinguishers which have to be installed in the passenger cabin according to EASA AIR OPS depends on the number of:",
+  "options": [
+   "emergency exits in the cabin.",
+   "seat rows in the cabin.",
+   "passengers in the cabin.",
+   "seats in the cabin."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Who is to ensure safe handling of flights?",
+  "options": [
+   "The operator.",
+   "The authority.",
+   "The state of registration.",
+   "The operations officer."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to EASA AIR OPS, following a decompression, the maximum pressure altitude at which each member of the flight crew on flight deck duty are able to fly with no supplemental oxygen with no flight time limitation is:",
+  "options": [
+   "15000 ft",
+   "13000 ft",
+   "10000 ft",
+   "8000 ft"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Securing of passenger cabin and galley: (a) The operator shall establish procedures to ensure that before taxiing, take-off and landing all exits and escape paths are unobstructed. (b) The commander shall ensure that before take- off and landing. and whenever deemed necessary in the interest of safety, all equipment and baggage are properly secured.",
+  "options": [
+   "(a) is correct; (b) is incorrect",
+   "(a) is incorrect; (b) is correct",
+   "(a) is correct; (b) is correct",
+   "(a) is incorrect; (b) is incorrect"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The crash/fire axe is part of the safety equipment fitted to passenger aircraft. Its function is to:",
+  "options": [
+   "settle an escalating conflict with unruly passengers, who threaten flight safety.",
+   "free access to exits in the event of an evacuation using slides.",
+   "activate a radio survival beacon by cutting off the red coloured top.",
+   "obtain forced access to a fire behind a panel and a general purpose tool during evacuation."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An aeroplane with one passenger deck is configured with 151 seats. The aeroplane is not effectively carrying any passengers. The number of megaphones required on board is:",
+  "options": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "A minimum time track is a:",
+  "options": [
+   "spherical capable flight segment.",
+   "great circle track.",
+   "rhumb line.",
+   "track determined according to weather conditions."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The MNPS (Minimum Navigation Performance Specification) airspace extends from:",
+  "options": [
+   "30° North to 90° North.",
+   "27° North to 90° North.",
+   "27° North to 70° North.",
+   "30° North to 70° North."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In accordance with EASA AIR OPS, on board a non-pressurised aircraft, 10% of the passengers shall be supplied with oxygen throughout the entire flight time, after 30 minutes at pressure altitude greater than:",
+  "options": [
+   "10000 ft but not exceeding 13000 ft.",
+   "10000 ft but not exceeding 12000 ft.",
+   "11 000 ft but not exceeding 13000 ft.",
+   "11 000 ft but not exceeding 12000 ft."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In the area where the MNPS is applicable, the vertical separation that can be applied between FL290 and FL410 inclusive is:",
+  "options": [
+   "2 000 ft",
+   "500 ft",
+   "1 000 ft",
+   "1 500 ft"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "You are parked on a ramp at a latitude of 30° N with a heading of 120° showing on a gyro compass. You experience a delay of 2 hrs 30 min. The gyro does not comprise a rate correction device. What is the effect on your gyro compass indication?",
+  "options": [
+   "32.5°",
+   "-32.5°",
+   "18.75°",
+   "-18.75°"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An operator shall not appoint a person to the post of senior cabin crew member unless that person has at least _ experience as an operating cabin crew member and has completed an appropriate courses.",
+  "options": [
+   "6 months",
+   "9 months",
+   "12 months",
+   "24 months"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The commander shall declare an emergency when the:",
+  "options": [
+   "calculated landing fuel will be lower than the specified minimum within the flight/OPS manual.",
+   "calculated landing fuel at the destination airport is lower than the alternate plus final reserve.",
+   "calculated usable fuel on landing, at the nearest adequate aerodrome where a safe landing can be performed, is less than final reserve fuel.",
+   "calculated usable fuel on landing, at the nearest adequate aerodrome where a safe landing can be performed, is less than for 30 minutes flight time."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Animals on board. When can the captain leave the cockpit to check on them?",
+  "options": [
+   "Only in the interests of safety.",
+   "Regularly, depending on the corresponding animal transporation checklist.",
+   "The animals are checked by the cabin crew.",
+   "Animals cannot be checked during flight."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which equipment is not necessary to get a RVSM approval?",
+  "options": [
+   "Altitude alerting system.",
+   "GPS with altitude reporting system.",
+   "Automatic altitude control system.",
+   "SSR transponder with altitude reporting system in use for altitude keeping."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "According to EASA AIR OPS, without an ETOPS approval, the maximum distance from an adequate aerodrome for two-engined aeroplanes in Performance Class A, with a maximum approved passenger seating configuration of 20 or more, is the distance flown in __ minutes at the one-engine-inoperative cruise speed.",
+  "options": [
+   "30",
+   "90",
+   "120",
+   "60"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "For a pressurised aircraft, the first aid oxygen is designed to:",
+  "options": [
+   "provide oxygen to 10% of passengers at a cabin altitude exceeding 13 000 ft after 30 minutes.",
+   "protect the flight crew and cabin attendants against fumes and noxious gases.",
+   "protect all the occupants against the effects of accidental depressurization.",
+   "provide undiluted oxygen for passengers who, for physiological reasons, might require oxygen following a cabin depressurization."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "If taking off in icing conditions, pilot-in-command must make sure:",
+  "options": [
+   "icing doesn't affect performance within the constraints of the Operations Manual.",
+   "icing doesn't affect the mass and balance of the aeroplane.",
+   "icing on the airframe is not greater than 5 mm.",
+   "anti-ice is still present on the airframe."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When the weather conditions require an alternate aerodrome to be available on take-off, the latter shall be located, for aircraft with three or more engines, at an equivalent distance not exceeding:",
+  "options": [
+   "2 hours of flight at cruising speed with 1 engine inoperative.",
+   "2 hours of flight at cruising speed with all engines operating.",
+   "1 hour of flight at cruising speed with 1 engine inoperative.",
+   "1 hour of flight at cruising speed with all engines operating."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In accordance with EASA AIR OPS, for a Category IIIA approach, the RVR shall not be less than:",
+  "options": [
+   "200 m",
+   "250 m",
+   "230 m",
+   "300 m"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When would you have to specify two destination alternates?",
+  "options": [
+   "When the weather at destination is below minimums two hours before and two hours after expected ETA.",
+   "When the weather at destination is below minimums one hour before and one hour after expected ETA.",
+   "When the destination has a single runway.",
+   "When the destination has a single runway and locator beacon."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Regarding all weather operations, if VAT is from 121 kts to 140 kts, the aeroplane is in:",
+  "options": [
+   "category D.",
+   "category E.",
+   "category C.",
+   "category B."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "According to EASA AIR OPS, when a flight data recorder is required, it must start automatically to record the data:",
+  "options": [
+   "when lining up.",
+   "when taking-off.",
+   "when the landing gear is retracted.",
+   "prior to the aircraft being capable of moving under its own power."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The commander of a public transport aircraft must ensure that passenger seat belts are secure for:",
+  "options": [
+   "take-off and landing.",
+   "take-off, landing. taxiing and turbulence.",
+   "take-off, landing. taxiing, turbulence and during emergencies.",
+   "take-off, landing and turbulence."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "A polar track is a track part of which is included in an area where the horizontal component of the earth magnetic field is less than:",
+  "options": [
+   "17 micro-tesla.",
+   "6 micro-tesla.",
+   "38 micro-tesla.",
+   "10 micro-tesla."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"The information to consider for a straight-in VOR approach is: 1) RVR/Visibility 2) the ceiling 3) the minimum descent altitude/height (MDNH) 4) the decision altitude/height (DNH) Which of the following combinations contains all of the correct statements?\"",
+  "options": [
+   "1, 3, 4",
+   "1, 2, 4",
+   "1, 4",
+   "1, 2, 3"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An autopilot capable of holding at least altitude and heading is compulsory:",
+  "options": [
+   "for single pilot operations in VMC and IMC.",
+   "for single pilot operations under IFR and at night.",
+   "for all aircraft over 5 700 kg.",
+   "for all multi-pilot operations under IFR."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The period of validity of a line check is:",
+  "options": [
+   "6 months.",
+   "12 months.",
+   "18 months.",
+   "2 years."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "According to EASA AIR OPS, an operator shall ensure that each cabin crew member is at least:",
+  "options": [
+   "20 years of age.",
+   "17 years of age.",
+   "21 years of age.",
+   "18 years of age."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "For a category I precision approach, the decision height (DH) cannot be lower than:",
+  "options": [
+   "100 ft",
+   "150 ft",
+   "200 ft",
+   "250 ft"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In VFR public transport on an aircraft for which the flight manual indicates a minimum crew of one pilot, when do the regulations require the presence of a second pilot?",
+  "options": [
+   "If the flight lasts more than 3 hours.",
+   "If the aircraft is a twin-engine.",
+   "If part or all the flight is done at night.",
+   "Never, provided certain conditions are met."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Crew protective breathing equipment shall provide protection for the eyes, nose and mouth and it should provide oxygen for a period of at least:",
+  "options": [
+   "1 hour.",
+   "30 minutes.",
+   "15 minutes.",
+   "10 minutes."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "If no meteorological information is available for the destination, the operator must:",
+  "options": [
+   "not take-off until obtaining destination meteorological forecast.",
+   "take extra fuel to fly two hours at holding speed.",
+   "take extra fuel to fly one hour at holding speed, 1 500 ft above the alternate aerodrome.",
+   "select two destination alternates."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The minimum crew for all turbo propeller aeroplanes is 2 when:",
+  "options": [
+   "there are 9 or more passengers carried.",
+   "the seating configuration is more than 9.",
+   "the seating configuration is more than 19.",
+   "there are more than 19 passengers carried."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When opening an aircraft door from outside, what happens to the escape slide?",
+  "options": [
+   "becomes inflated in its packboard thus preventing its unfolding.",
+   "unfolds and becomes inflated.",
+   "is disarmed.",
+   "unfolds but does not become inflated."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft whose maximum approved passenger seating configuration is 10 seats must be equipped with",
+  "options": [
+   "2 hand fire extinguishers on the flight deck and 2 hand fire extinguishers in the passenger compartment.",
+   "1 hand fire extinguisher on the flight deck and 2 hand fire extinguishers in the passenger compartment.",
+   "3 hand fire extinguishers in the passenger compartment.",
+   "1 hand fire extinguisher on the flight deck and 1 hand fire extinguisher in the passenger compartment."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An unpressurised aircraft is flying above FL100 and therefore must have sufficient oxygen for:",
+  "options": [
+   "both pilots immediately and the cabin crew plus all passengers after 30 minutes above FL100 but below FL130.",
+   "both pilots only.",
+   "both pilots and all passengers.",
+   "both pilots immediately and the cabin crew plus some passengers after 30 minutes above FL100 but below FL130."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The regulatory green navigation light is located on the starboard wing tip, with a coverage angle of:",
+  "options": [
+   "140°",
+   "70°",
+   "110°",
+   "220°"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In a ditching situation, the passenger life jackets will be inflated:",
+  "options": [
+   "once the passengers are in the water.",
+   "immediately after the opening of the exits.",
+   "immediately on ditching.",
+   "when leaving the aircraft."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Who is responsible for providing an Operations Manual in accordance with AIR OPS for the use and guidance of the operations personnel?",
+  "options": [
+   "The aircraft producer.",
+   "The owner of the aircraft.",
+   "The aircraft operator.",
+   "The national authority."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Above what altitude is it mandatory for one of the flight deck crew members to wear an oxygen mask?",
+  "options": [
+   "25000 ft",
+   "32000 ft",
+   "37000 ft",
+   "41000 ft"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "MDA is:",
+  "options": [
+   "a specified height in a Non-precision Approach or Circling Approach below which the descent must not be made without the required visual reference.",
+   "a specified altitude in a Non-precision Approach or Circling Approach below which the descent must not be made without the required visual reference.",
+   "referenced to the Runway Threshold (THR) elevation.",
+   "both B and C are correct."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "According to EASA AIR OPS, who is responsible for establishing Aerodrome Operating Minima for each aerodrome planned to be used for commercial purposes?",
+  "options": [
+   "The Commander.",
+   "The Operator.",
+   "The designated local aerodrome authority.",
+   "The State Authority."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "If the commander of an aircraft violates any local rule, regulation or procedure he is to report the matter:",
+  "options": [
+   "to the Authority of the State of the operator without delay.",
+   "to the local Authority without delay.",
+   "to the local Authority within ten days.",
+   "to the Authority of the State of the operator within 14 days."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "On a polar stereographic chart where the Earth convergence between 2 points located on the parallel 60°N is 20°, the great circle maximum cross-track difference with the straight line joining the 2 points is:",
+  "options": [
+   "9.2 NM",
+   "4.0 NM",
+   "30 NM",
+   "40 NM"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The validity period of a night-time organised track system in MNPS airspace is normally at 30°W, between:",
+  "options": [
+   "0100 UTC to 0800 UTC.",
+   "1030 UTC to 1900 UTC.",
+   "1130 UTC to 1800 UTC.",
+   "0000 UTC to 0800 UTC."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An airplane whose maximum approved passenger seating configuration is greater than 600 seats must be equipped with at least:",
+  "options": [
+   "7 hand fire extinguishers conveniently located in the passenger compartment.",
+   "9 hand fire extinguishers conveniently located in the passenger compartment.",
+   "8 hand fire extinguishers conveniently located in the passenger compartment.",
+   "6 hand fire extinguishers conveniently located in the passenger compartment."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The abbreviation AOC stands for:",
+  "options": [
+   "aircrew operator certificate.",
+   "air operator competence.",
+   "aircraft operation certificate.",
+   "air operator certificate."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Southern hemisphere: on a polar stereographic chart, with a grid referenced on the Greenwich meridian and convergence of 10°W, true heading of 300°, what is grid heading?",
+  "options": [
+   "310°",
+   "300°",
+   "010°",
+   "290°"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Flight crew members on the flight deck shall keep their safety belt fastened:",
+  "options": [
+   "from take-off to landing.",
+   "only during take-off and landing.",
+   "only during take-off and landing and whenever necessary by the commander in the interest of safety.",
+   "while at their station."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Some emergency exits must be equipped with devices so as to help the occupants to get out and reach the ground if their threshold is at a height above the ground greater than: (Note: assume aircraft certified before 31 March 2000)",
+  "options": [
+   "6ft, aeroplane on the ground, one or more legs of the landing gear collapsed.",
+   "6ft, aeroplane on the ground, landing gear extended.",
+   "8ft, aeroplane on the ground, one or more legs of the landing gear collapsed.",
+   "8ft, aeroplane on the ground, landing gear extended."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "How does one define the planned tracks north of 70°N?",
+  "options": [
+   "Latitude in degrees with meridians spaced at 10°.",
+   "Latitude in degrees with meridians spaced at 20°.",
+   "Longitude spaced at 5° intervals.",
+   "Latitude spaced at 5° intervals."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An Air Operator Certificate is applicable to:",
+  "options": [
+   "an operator who is conducting commercial air operations.",
+   "an operator who is conducting operat ions for hire and reward.",
+   "an operator who is conducting areal work.",
+   "all operators."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to EASA AIR OPS, what is the lowest possible MDH for an ILS back-beam (localizer back-course) non-precision approach?",
+  "options": [
+   "100 ft",
+   "200 ft",
+   "300 ft",
+   "Not approved"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "If an operator (A) of a member state provides an aeroplane and complete crew for lease to another operator (B) of a member state (a wet lease-out situation), who is the operator of the aeroplane?",
+  "options": [
+   "B - providing they absolve operator A of any responsibility in the manner in which the aeroplane is operated.",
+   "B - because they are charging the passengers for carriage.",
+   "A - because it is their crew flying the aeroplane.",
+   "A - providing the functions and responsibilities of AIR OPS are retained."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "According to EASA AIR OPS, \"pre-flight inspection\" is the inspection carried out:",
+  "options": [
+   "by the caterer to ensure that the aircraft is prepared with meals and beverages necessary for the flight.",
+   "before flight to ensure that the aircraft is fit for the intended flight. It does not include defect rectification.",
+   "before flight to ensure that the aircraft is fit for the intended flight including defect rectification.",
+   "by the fuel company to ensure that the aircraft is prepared for refuelling."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An accurate time piece available at the pilot's station is a required equipment for VFR and IFR operations. Does it have to be approved by EASA?",
+  "options": [
+   "Yes.",
+   "No.",
+   "Yes, but it can be used while waiting for approval.",
+   "No, provided it has been permanently fitted into the instrument panel and approved by an authorized EASA maintenance facility."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When a potentially hazardous condition is encountered in flight:",
+  "options": [
+   "the appropriate ground station must be notified as soon as practicable.",
+   "other aircraft should be informed without delay.",
+   "the operator must be notified within two hours of landing.",
+   "the Authority must be notified within ten days."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In accordance with AIR OPS, where no outer marker or equivalent position exists, if the reported RVR / Visibility is less than the applicable minima, the approach shall not be continued beyond:",
+  "options": [
+   "1 000 ft above the aerodrome/heliport.",
+   "the FAF.",
+   "the middle marker.",
+   "the glide slope intersection."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In accordance with the fuel policy for isolated aerodromes (AIR OPS), for aeroplanes with turbine engines, the amount of Additional Fuel should not be less than the fuel to fly after arriving overhead the destination aerodrome for:",
+  "options": [
+   "2 hours at normal cruise consumption, including final reserve fuel.",
+   "30 minutes at normal cruise consumption, including final reserve fuel.",
+   "2 hours at holding consumption at 1 500ft (450 m) above aerodrome elevation in standard conditions.",
+   "30 minutes at holding consumption at 1500 ft (450 m) above aerodrome elevation in standard conditions."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "For a twin-engine aeroplane, the standard operational take-off minimums may be used provided an alternate aerodrome is accessible at less than:",
+  "options": [
+   "60 minutes at cruising speed with one engine unserviceable.",
+   "30 minutes at cruising speed with one engine unserviceable.",
+   "30 minutes at cruising speed all engines running.",
+   "60 minutes at cruising speed all engines running."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to AIR OPS, planning minima for a destination aerodrome (heliport) with an applicable precision approach procedure is:",
+  "options": [
+   "RVR / visibility and ceiling at or above DH specified in accordance with AIR OPS, Part-CAT",
+   "RVR / visibility specified in accordance with AIR OPS, Part-CAT",
+   "Non-precision minima plus 200ft 11 000 m.",
+   "Non-precision minima."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In accordance with EASA regulations, the operator shall ensure that",
+  "options": [
+   "for the conduct of VFR flights in class E airspace, flight visibility at and above 3050 m (10 000 ft) is at least 5 km and clear of cloud.",
+   "for the conduct of VFR flights in class C airspace, horizontal distance from clouds is at least 1 000 m.",
+   "for the conduct of VFR flights in class F airspace, vertical distance from clouds is at least 250m.",
+   "for the conduct of VFR flights in class B airspace, horizontal distance from clouds is at least 1 500 m."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A category Ill C precision approach (CAT Ill C) is an approach with:",
+  "options": [
+   "a runway visual range of at least 50 m.",
+   "a runway visual range of at least 75 m.",
+   "a runway visual range of at least 200 m.",
+   "no runway visual range limits."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "For an intercontinental flight routed via the North Atlantic system, how long before start up is requested should your flight plan have been filed?",
+  "options": [
+   "30 min",
+   "6 hrs",
+   "60 min",
+   "3 hrs"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A jet-powered aircraft, flying above the optimum altitude will have:",
+  "options": [
+   "increased manoeuvring limits.",
+   "reduced range.",
+   "increased flight envelope.",
+   "increased Mach number stability."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Commercial airtransport' means:",
+  "options": [
+   "an aircraft operation to transport passengers, cargo or mail for remuneration.",
+   "an aircraft operation to transport passengers and cargo for remuneration or other valuable consideration.",
+   "an aircraft operation to transport passengers, cargo or mail for remuneration or other valuable consideration.",
+   "an operation to transport passengers, cargo or mail for remuneration or other valuable consideration by air or on the ground."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Who is responsible for ensuring operations are conducted on appropriate routes and in appropriate airspace?",
+  "options": [
+   "The operator.",
+   "The competent authority.",
+   "The commander.",
+   "The controller."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "An operator must ensure that, for the duration of each flight, be kept on the ground a copy of the:",
+  "options": [
+   "operational flight plan.",
+   "ATC (Air Traffic Control) flight plan.",
+   "flight plan processing.",
+   "flight route sheet."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which transponder code is correct if you are 40 minutes before entering NAT airspace?",
+  "options": [
+   "7500",
+   "2000",
+   "As requested by ATC",
+   "7000"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "According to EASA AIR OPS, a category A aircraft can carry out an indirect approach followed by a visual manoeuvre only if the horizontal visibility is higher than or equal to:",
+  "options": [
+   "1600 m",
+   "2400 m",
+   "1500 m",
+   "3600 m"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "According to EASA AIR OPS, an aircraft must be equipped with an audio selector panel accessible to each required flight crew member:",
+  "options": [
+   "at all times when carrying passengers.",
+   "when operating under IFR, or under VFR over routes not navigated by reference to visual landmarks.",
+   "when operating in controlled airspace.",
+   "when operating under IFR."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "On arriving overhead an isolated aerodrome, the commander of a turbojet engined aircraft should have a minimum quantity of fuel (additional reserve including the final reserve) sufficient for flying during:",
+  "options": [
+   "2 hours at holding flight speed and 1500 ft.",
+   "2 hours with normal cruise consumption.",
+   "30 minutes at holding flight speed and 1500 ft.",
+   "30 minutes with normal cruising consumption."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In accordance with EASA AIR OPS, for a Category IIIB approach, the RVR shall not be less than:",
+  "options": [
+   "50 m",
+   "150 m",
+   "100 m",
+   "75 m"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "All flight crew members are to be at their duty stations:",
+  "options": [
+   "during taxi, take-off and landing.",
+   "in an emergency.",
+   "in turbulence.",
+   "unless absence is necessary to satisfy physiological needs."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Concerning the operators of complex organisations- who is responsible for (flight) safety?",
+  "options": [
+   "The safety manager and a safety review board.",
+   "The safety manager and the chief pilot.",
+   "The safety manager and the chief executive.",
+   "The owner of the company."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Is refuelling permissible when passengers are on board, embarking or disembarking?",
+  "options": [
+   "It is permissible.",
+   "It is permissible when relevant precautions are taken except when using AVGAS or wide-cut fuels.",
+   "It is not permissible except when using wide cut fuels or AVGAS.",
+   "It is permissible only as long as the passengers remain on board."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When is the oxygen required to be supplied for the crew and 100% of the passengers in an unpressurised aircraft (EASA AIR OPS regulations)?",
+  "options": [
+   "The entire flight time at pressure altitudes above 10 000 ft.",
+   "The entire flight time at pressure altitudes above 11 000 ft.",
+   "The entire flight time at pressure altitudes above 12 000 ft.",
+   "The entire flight time at pressure altitudes above 13 000 ft."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In the absence of wind and without the astronomic precession effect, an aircraft would, at a constant gyro heading, follow a:",
+  "options": [
+   "great circle line.",
+   "rhumb line.",
+   "spherical flight segment.",
+   "straight map line."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "During Low Visibility Take-off Operations, the reported RVR for the initial part of the takeoff run is below limit. The take-off:",
+  "options": [
+   "is not possible under any circumstance.",
+   "is possible provided the captain can visually assess the actual RVR and it is at or above the limit.",
+   "is possible provided the aircraft is equipped with an approved lateral guidance system or HUD (Head-Up Display).",
+   "is possible if high intensity runway centre line lights spaced 15m or less are operational and both pilots are licensed to perform LVO CAT-Ill operations."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What are the autopilot minimum requirements in order to fly single pilot operations in IFR conditions or at night?",
+  "options": [
+   "Two axis autopilot with altitude hold and heading hold.",
+   "Two axis autopilot with altitude hold, heading hold, VOR tracking and Alt acquire.",
+   "Single axis autopilot with altitude hold only.",
+   "Single axis autopilot with heading select and VS."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A check on the operation of the SELCAL equipment during a transatlantic flight using the OTS (Organised Track System) must be done:",
+  "options": [
+   "at or prior entering the oceanic airspace.",
+   "prior entering the NAT region.",
+   "on ATC request only.",
+   "within 15 minutes after crossing the oceanic airspace boundary."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Special categories of passengers or persons with reduced mobility (PRMs) should be allocated seats:",
+  "options": [
+   "next to emergency exits as there is more room available.",
+   "that are not next to emergency exits as they could obstruct access.",
+   "next to the galley.",
+   "wherever they prefer."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Who must finally determine that the load and its distribution is such that the mass and balance limits of the aircraft are not exceeded and confirm their acceptance by countersigning the mass and balance documentation?",
+  "options": [
+   "The operator.",
+   "The commander.",
+   "The flight engineer.",
+   "The airline's dispatcher."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The minimum RVR for a Category III B operation with roll out guidance or fail passive control systems is:",
+  "options": [
+   "50 m",
+   "75 m",
+   "125 m",
+   "200 m"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The minimum lateral separation in the NAT region is:",
+  "options": [
+   "90 NM between aircraft flying above FL285.",
+   "60 NM between all aircraft operating below MNPS airspace.",
+   "60 NM between aircraft meeting minimum navigation performance specifications.",
+   "90 NM between all aircraft flying in the NAT region."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In accordance with the EASA AIR OPS, an airplane with one passenger deck, equipped with 245 passenger seats and effectively carrying 195 passengers, is scheduled to fly a 2-hour flight from Paris to Vienna. It must be equipped with:",
+  "options": [
+   "1 emergency medical kit.",
+   "2 emergency medical kits.",
+   "3 emergency medical kits.",
+   "no emergency medical kits need to be carried."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The planning minima for a destination alternate aerodrome with a circling approach available is:",
+  "options": [
+   "circling visibility, MDH and ceiling for the period ETA +/- 1 hour.",
+   "circling visibility, MDH and ceiling at ETA",
+   "circling visibility plus 1 000 m, MDH and ceiling plus 200ft for the period ETA+/- 1 hour.",
+   "NPA minima at ETA +/- 1 hour."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the scope of Annex Ill, Organisation Requirements for Air Operations (Part-ORO)?",
+  "options": [
+   "commercial air transport operations (CAD and commercial specialised operations",
+   "non-commercial operations with complex motor-powered aircraft",
+   "non-commercial specialised operations with complex motor-powered aircraft",
+   "all of the above"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Fasten seat belt and no smoking signs. Please choose the correct statement:",
+  "options": [
+   "Aeroplanes in which all passenger seats are visible from the flight crew seat(s) shall be equipped with a means of indicating to all passengers and cabin crew when seat belts shall be fastened and when smoking is not allowed.",
+   "Aeroplanes in which not all passenger seats are visible from the flight crew seat(s) shall be equipped with a means of indicating to passengers, who are not visible for the crew, and cabin crew when seat belts shall be fastened and when smoking is not all",
+   "Aeroplanes in which not all passenger seats are visible from the flight crew seat(s) shall be equipped with a means of indicating to some passengers and all cabin crew members when seat belts shall be fastened and when smoking is not allowed.",
+   "Aeroplanes in which not all passenger seats are visible from the flight crew seat(s) shall be equipped with a means of indicating to all passengers and cabin crew when seat belts shall be fastened and when smoking is not allowed."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "On an NDB approach with an MOH of 360 ft and a required RVR of 1 500 m and a reported RVR of 2 500 m, when can you start an approach, i.e. which is most correct?",
+  "options": [
+   "When the cloud base is above the system minimum.",
+   "With any cloud base.",
+   "When the cloud base is above 360ft.",
+   "When the cloud base report is received."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"A rapid decompression may be caused by: 1) a leak in a door seal during normal pressurized flight 2) loss of a cabin compartment window 3) malfunaion of all pressurization systems 4) loss of a cargo-hold door The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 3",
+   "1, 2, 3, 4",
+   "2, 4",
+   "1, 2, 3"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"Bird hazards are likely to be encountered in some of the following areas: 1. Built up area 2. Trees and shrubs 3. Coastal area 4. Ploughed field 5. Noisy environment 6. Rubbish tips and short grass Which of the following combinations is correct?\"",
+  "options": [
+   "3, 4, 6",
+   "1, 2, 3",
+   "1, 3, 6",
+   "2, 4, 6"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When does the anti-icing holdover time begin on a 2 step procedure?",
+  "options": [
+   "From the start of the anti-icing procedure.",
+   "From the end of the anti-icing procedure.",
+   "When all icing deposits have been removed from the airframe.",
+   "From the start of the de-icing procedure."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The operator shall include in the operations manual a Minimum Equipment List which shall be approved by the Authority of:",
+  "options": [
+   "the country where the aircraft is operated.",
+   "the country where the aircraft was manufactured.",
+   "the country of the operator.",
+   "it is not mandatory that such a book be approved by aviation authorities."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "On what type of fire would a C0₂ extinguisher be most effective?",
+  "options": [
+   "Paper.",
+   "Chemicals.",
+   "Plastic.",
+   "Electrical"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When taking off after a wide body aircraft which has just landed, you should take-off:",
+  "options": [
+   "in front of the point where the aircraft's wheels have touched down.",
+   "beyond the point where the aircraft's wheels have touched down.",
+   "at the point where the aircraft's wheels have touched down and on the wind side of the runway.",
+   "at the point where the aircraft's wheels have touched the ground and on the underwind side of the runway."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "According to EASA AIR OPS, the Minimum Equipment List of an aircraft is found in the:",
+  "options": [
+   "operations manual.",
+   "flight record.",
+   "flight manual.",
+   "AIROPS."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The language(s) used for dangerous goods documentations is/are:",
+  "options": [
+   "English and any other required language.",
+   "English, French and any other required language.",
+   "State of departure language.",
+   "State of operator language."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"In case of a fire due to the heating of the brakes, you fight the fire using: 1) a dry powder fire extinguisher 2) a water spray atomizer 3) a water fire extinguisher 4) a C0₂ fire extinguisher to the maximum The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 2",
+   "2, 3, 4",
+   "3, 4",
+   "1, 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The most common extinguishing agent used in gas turbine engine fire protection systems is:",
+  "options": [
+   "C0₂",
+   "water.",
+   "halon.",
+   "dry powder."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Following a heavy mass landing on a short runway, you should check the:",
+  "options": [
+   "temperature of the hydraulic fluid.",
+   "pressure of the hydraulic fluid.",
+   "pressure of the pneumatic tyres.",
+   "temperature of the brakes."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The accumulation of frost, snow or ice on an aeroplane in flight induces, amongst other serious consequences, an increase in the:",
+  "options": [
+   "tuck under.",
+   "value of the stall angle of attack.",
+   "stalling speed.",
+   "roll rate."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which initial cockpit indications should a pilot be aware of when a headwind shears to a calm wind?",
+  "options": [
+   "lAS decreases / pitch up / altitude decreases.",
+   "lAS increases / pitch down / altitude increases.",
+   "lAS decreases / pitch down / altitude decreases.",
+   "lAS increases / pitch up / altitude increases."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Following an explosive decompression at FL370, your first action will be:",
+  "options": [
+   "to put on the oxygen mask.",
+   "to set the transponder to 7700.",
+   "to warn the ATC",
+   "to comfort your passengers."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When experiencing a downdraft, what effect does this have on a aircraft during approach?",
+  "options": [
+   "Decreased angle of attack.",
+   "Flight above glide path.",
+   "Reduces rate of decent.",
+   "Causes the aircraft to pitch up or down dependant on the strength of the downdraft."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The minimum equipment list (MEL) gives the equipment which can be inoperative when undertaking a flight and the additional procedures to be observed accordingly. This list is prepared by:",
+  "options": [
+   "the operator, and it is inserted in the Operations Manual.",
+   "the manufacturer, and it is inserted in the Operations Manual.",
+   "the operator, and it is appended to the Flight Manual.",
+   "the manufacturer, and it is appended to the Flight Manual."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Wake turbulence is created by:",
+  "options": [
+   "Behind high buildings less than 300m from the runway.",
+   "The wingtips of heavy aircraft during the take-off and landing.",
+   "Cumulonimbus clouds.",
+   "Wind forces greater than 50 kts."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In windshear associated with a microburst, you experience a 40 kts headwind. Coming out of the microburst, you will experience a windshear of:",
+  "options": [
+   "-20 kts",
+   "-40 kts",
+   "-60 kts",
+   "-80 kts"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which parameter will change first, when penetrating a horizontal windshear?",
+  "options": [
+   "Ground speed.",
+   "Pitch angle.",
+   "Vertical speed.",
+   "Indicated airspeed."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A runway is considered to be contaminated when its surface is covered more than:",
+  "options": [
+   "10% with ice.",
+   "25% with compacted snow.",
+   "20% with melted snow.",
+   "15% with melted snow."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"State the conditions under which you would be expected to follow a published noise abatement approach procedure: 1) Crosswind of 10 kts 2) Cei ling less than500 ft 3) Visibility greater than 2000 m 4) Rain in the vicinity of airport, but the runway is dry.\"",
+  "options": [
+   "1, 3, 4",
+   "2, 3, 4",
+   "1, 2, 3, 4",
+   "1, 2, 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "You encounter a large downdraft lasting for around five minutes and approximately 20 km. The weather phenomena is called:",
+  "options": [
+   "sea breeze",
+   "inversion",
+   "standing wave",
+   "microburst"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "\"Which of the following items, required to be on board an aircraft for operating reasons in accordance with the relevant OPS regulations, are classified as dangerous goods? 1) Fire extinguishers 2) Self-inflating life jackets 3) Portable oxygen supplies 4) First-aid kits The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 2, 3, 4",
+   "1, 3, 4",
+   "1, 3",
+   "2, 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According DOC 4444 (ICAO), a wake turbulence non-radar separation minima of 2 minutes shall be applied to",
+  "options": [
+   "MEDIUM aircraft taking off behind a HEAVY aircraft from an intermediate part of a parallel separated by less than 760 m.",
+   "MEDIUM aircraft landing behind a HEAVY aircraft.",
+   "LIGHT aircraft taking off behind a MEDIUM aircraft from an intermediate part of the same runway.",
+   "LIGHT aircraft landing behind a MEDIUM aircraft."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Noise abatement procedure type 1 (NADP 1) is used for noise reduction:",
+  "options": [
+   "near the airfield.",
+   "away from the airfield.",
+   "depends on the prevailing wind.",
+   "not applicable, there is no such procedure."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A hand water fire-extinguisher should be used on a fire of:",
+  "options": [
+   "paper, fabric, carpet.",
+   "metals.",
+   "flammable gases.",
+   "flammable liquids."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "H₂0 extinguishers are fit to fight fires on:",
+  "options": [
+   "carbonaceous materials.",
+   "electrical equipment.",
+   "metals, flammable gases, chemical products.",
+   "flammable liquids."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What conditions would describe some of the typical reasons for a precautionary landing?",
+  "options": [
+   "rapidly approaching darkness; deteriorating weather; passenger incapacitation",
+   "total electrical system failure",
+   "engine failure",
+   "uncontained aircraft fire"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "On the approach you encounter a winds hear and have to go around. You should apply go around thrust and:",
+  "options": [
+   "do nothing to your gear and flaps.",
+   "take gear and flap in.",
+   "pitch up to the stick shaker.",
+   "avoid excessive attitude manoeuvres."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "One of the main characteristics of windshear is that it:",
+  "options": [
+   "can occur at any altitude in both the vertical and horizontal planes.",
+   "occurs only at a low altitude (2000 ft) and never in the vertical plane.",
+   "occurs only at a low altitude (2000 ft) and never in the horizontal plane.",
+   "can occur at any altitude and only in the horizontal plane."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Mist in the cabin, pressure and temperature drop characterize:",
+  "options": [
+   "a slow depressurization.",
+   "a rapid depressurization.",
+   "an electrical fire.",
+   "a plastic fire."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Consider the typical characteristics of wake turbulence vortex circulation. As the vortices descend toward the ground surface their vertical velocity decreases and, with no or little wind, they begin to travel horizontally over the ground away from each other at a height of approximately:",
+  "options": [
+   "a quarter of the wing span of the generating aircraft.",
+   "double the wing span of the generating aircraft.",
+   "the wing span of the generating aircraft.",
+   "half the wing span of the generating aircraft."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the evacuation time for an aeroplane with 149 seats?",
+  "options": [
+   "60 sec",
+   "90 sec",
+   "120 sec",
+   "132 sec"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Under what conditions is a radar separation of 5 NM required for wake turbulence spacing?",
+  "options": [
+   "HEAVY following a HEAVY.",
+   "MEDIUM following a HEAVY.",
+   "LIGHT following a HEAVY.",
+   "HEAVY following a MEDIUM."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The engine fire warning system on a multi-engine aircraft consists of:",
+  "options": [
+   "one warning light, individual bells.",
+   "individual warning lights, common bell.",
+   "individual warning lights, individual bells.",
+   "one warning light, one bell."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In calm wind conditions, an aircraft at take-off creates tip vortices that:",
+  "options": [
+   "stagnate on the runway.",
+   "separate outwards on each side of the runway.",
+   "separate outwards to the right side only.",
+   "separate outwards to the left side only."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Who is responsible for initiating the procedures outlined in the Operations Manual in the event of an emergency?",
+  "options": [
+   "In the air the aircraft commander, on the ground the flight dispatcher.",
+   "In the air the pilot, on the ground the operator.",
+   "In the air the flight crew, on the ground ATC.",
+   "In the air the cabin crew, on the ground the handling agent."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"A passenger is allowed to carry match-boxes: 1) only on himself/herself 2) in his/her hand luggage 3) in his/her checked luggage The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 2, 3",
+   "1",
+   "1, 2",
+   "2, 3"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Following a fire in the passenger cabin, the cabin crew should first …",
+  "options": [
+   "move passengers away from the source of the fire.",
+   "provide supplementary oxygen to those who need it.",
+   "put on life jackets and prepare to ditch.",
+   "attend their stations."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The MMEL (Master Minimum Equipment List) is drawn up by:",
+  "options": [
+   "the operator.",
+   "the manufacturer / the type certificate holder.",
+   "the aircraft manufacturers list.",
+   "the aircraft state of registry."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Apart from fire extinguishers the following equipment for fire fighting is typically located on board:",
+  "options": [
+   "crash axes or crowbars.",
+   "water and all type of beverage.",
+   "a hydraulic winch and a big box of tools.",
+   "a big bunch of fire extinguishing blankets."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "For a given aircraft and runway contamination, increased pressure altitude will:",
+  "options": [
+   "maintain or increase the hydroplaning speed.",
+   "decrease the hydroplaning speed.",
+   "maintain the hydroplaning speed.",
+   "increase the hydroplaning speed."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "According to the recommended noise abatement procedures contained in the ICAO PANS OPS 8168 Volume I part V, data available indicate that the procedure which results in the biggest noise relief during the part of the procedure close to the airport:",
+  "options": [
+   "is procedure 2.",
+   "is procedure 1.",
+   "is either procedure 1 or 2, because there is not difference in noise distribution.",
+   "depends on the wind component."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "According to EASA AIR OPS, an operator shall not operate an aircraft in expected or actual icing conditions unless:",
+  "options": [
+   "the aircraft is sprayed with de-icing fluid before flight.",
+   "the aircraft is certificated and equipped to operate in icing conditions.",
+   "the flight is planned so that a change of cruising level can be initiated rapidly.",
+   "the aircraft is sprayed with anti-icing fluid before flight."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Fire fighting in the toilets must be performed with:",
+  "options": [
+   "all available liquids.",
+   "all available extinguishers simultaneously.",
+   "all available extinguishers in sequence.",
+   "only the extinguisher corresponding to the toilets."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The correct statement about extinguishing agents on board aeroplanes is:",
+  "options": [
+   "Halon is an effective extinguishing agent for use in aeroplanes.",
+   "Water may only be used for minor fires.",
+   "A powder extinguisher is suitable for extinguishing a cockpit fire.",
+   "Burning cargo in a cargo-aeroplane is usually extinguished by using carbon dioxide."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Tip vortices which are responsible for wake turbulence appear as soon as the following is established:",
+  "options": [
+   "drag.",
+   "lift.",
+   "spin up.",
+   "lift destruction"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The MEL (Minimum Equipment List) can be changed by:",
+  "options": [
+   "the pilot in command.",
+   "the manufacturer.",
+   "the operator.",
+   "the chief pilot."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What transponder code should be used by the commander of an aircraft to provide recognition that the aircraft is being subjected to unlawful interference (hijack)?",
+  "options": [
+   "Code 7700.",
+   "Code 7600.",
+   "Code 7500.",
+   "Code 2000."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The time needed for the dissipation of a turbulent wake created by a heavy wide-body aircraft during take-off is about:",
+  "options": [
+   "3 minutes.",
+   "30 seconds.",
+   "1 minute.",
+   "10 minutes."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which statement is correct concerning noise abatement?",
+  "options": [
+   "There is no prohibition on the use of thrust reverse.",
+   "Reverse thrust is not permitted at any time.",
+   "At night, thrust reverse is not permitted.",
+   "Thrust reverse may be permitted, but only at idle power."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "As a pilot in command, during flight preparation, if you are notified that a dangerous package has been damaged during its loading, you:",
+  "options": [
+   "accept it after a visual inspection.",
+   "mention it on the Notification to Captain.",
+   "ensure that arrangements are made for its removal.",
+   "mention it on the shipper's declaration."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In a microburst downdraughts in the order of 3000 to 4000 ft/min can produce vector changes in horizontal wind of:",
+  "options": [
+   "30 to 40 kts.",
+   "10 to 20 kts.",
+   "60 to 80 kts.",
+   "100 to 140 kts."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"You will use a water fire extinguisher (straight jet) on a fire of: 1) solids (fabric, carpet. etc.) 2) liquids (ether, gasoline, etc.) 3) gas 4) metals (sodium, etc.) The combination regrouping all the correct statements is:\"",
+  "options": [
+   "3, 4",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "During the winter an aircraft is parked overnight prior to an early morning departure. The crew notice a slight glistening ice deposit on top of the wings or blades which appears translucent. Under these conditions:",
+  "options": [
+   "the take-off performance of the aircraft will not be affected.",
+   "there is no risk of ice accretion.",
+   "the aircraft should be sprayed with de-icing fluid of the correct type.",
+   "a longer starting procedure will be necessary to warm up the aircraft."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In a microburst combined with a violent storm the winds at:",
+  "options": [
+   "high altitude converge on the centre of the phenomenon and the atmospheric pressure increases by a few hectopascals.",
+   "low altitude diverge from the centre of the phenomenon and the atmospheric pressure decreases by a few hectopascals.",
+   "low altitude diverge from the centre of the phenomenon and the atmospheric pressure increases by a few hectopascals.",
+   "low altitude converge on the centre of the phenomenon and the atmospheric pressure decreases by a few hectopascals."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "If cabin altitude increases during level flight, the differential pressure:",
+  "options": [
+   "attains its maximum permitted operating limit.",
+   "increases.",
+   "remains constant.",
+   "decreases."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "At a given configuration, the wake turbulence of an aeroplane is greater when the aeroplane is:",
+  "options": [
+   "heavy at low airspeed.",
+   "light at high airspeed.",
+   "light at low airspeed.",
+   "heavy at high airspeed."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"Just after take-off an aircraft encounters a \"\"microburst\"\" situated directly ahead. The initial indications will be: 1) an increase in headwind 2) an increase in tailwind 3) better climb performance 4) a decrease in climb gradient The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 4",
+   "2, 3",
+   "1, 3",
+   "2,4"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "For an aeroplane with a tyre pressure of 12 bars, there is a risk of dynamic hydroplaning as soon as the:",
+  "options": [
+   "speed is greater than 83 kts.",
+   "water depth is equal to the half of the depth of the tyre grooves.",
+   "speed is greaterthan 119 kts.",
+   "cross wind is greater than 10 kts."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Refer to commercial aircraft operations. In what part of the operations manual would you find type specific information?",
+  "options": [
+   "Part A",
+   "Part B",
+   "Part C",
+   "Part D"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An engine fire warning will switch on the relevant fire shut-off handle. The fire shut-off handle will be switched off when:",
+  "options": [
+   "ire is no longer detected.",
+   "the fire shut-off handle has been pulled.",
+   "the fire extinguisher has been triggered.",
+   "all the fire extinguishers connected to this engine have been triggered."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The anti-icing fluid protecting film can wear off and reduce the holdover time considerably:",
+  "options": [
+   "during strong winds or as a result of other aircraft engines jet blast / propeller blast.",
+   "when the outside temperature is close to 0°C.",
+   "when the temperature of the aeroplane skin is close to 0°C.",
+   "when the aeroplane is parked facing into wind."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following statements is correct concerning a take-off from a contaminated runway?",
+  "options": [
+   "As the amount of contamination increases at constant take-off weight, V₁ should decrease to compensate for decreasing friction.",
+   "The take-off from a contaminated runway is forbidden.",
+   "In general the performance data for take-off has been determined by means of calculation and has not been verified by flight tests.",
+   "The performance corrections for contamination should be applied with any kind of measurable contamination."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The application of a Type II anti-icing fluid on an aircraft on the ground will provide a:",
+  "options": [
+   "limited holdover time.",
+   "protection time up to 24 hours.",
+   "limited time of protection independent of the outside temperature.",
+   "protection against icing for the duration of the flight."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The time of useful consciousness in case of an explosive decompression at an altitude of 40 000 ft is approximately:",
+  "options": [
+   "1 minute.",
+   "30 seconds.",
+   "12 seconds.",
+   "5 minutes."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Wake turbulence category HEAVY refers to aircraft which have a maximum certificated take-off mass of:",
+  "options": [
+   "146000 kg or more.",
+   "135 000 kg or more.",
+   "less than 136 000 kg but more than 126000 kg.",
+   "136 000 kg or more."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In a ditching situation, except for infants, the passengers shall be instructed to inflate their life jackets:",
+  "options": [
+   "as soon as ditching is prepared.",
+   "immediately on the opening of the exits.",
+   "immediately on ditching.",
+   "when exiting the aircraft."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "\"During a landing approach, the aircraft is subjected to windshear with a decreasing headwind. In the absence of a pilot action, the aircraft: 1) flies above the glide path 2) flies below the glide path 3) has an increasing true airspeed 4) has a decreasing true airspeed The combination of correct statements is:\"",
+  "options": [
+   "2, 4",
+   "2, 3",
+   "1, 3",
+   "1, 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When setting up a minimum noise climb, the minimum height at which a power reduaion shall be allowed is:",
+  "options": [
+   "600 m (1 500 ft)",
+   "450 m (1 000 ft)",
+   "150 m (500 ft).",
+   "240 m (800 ft)."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Who is responsible for providing a training for unlawful interference?",
+  "options": [
+   "Head of Training",
+   "CAA",
+   "EASA",
+   "Operator"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "According to DOC 4444 (ICAO), a wake turbulence radar separation minima of 9.3 km (5.0 NM) shall be applied when a",
+  "options": [
+   "LIGHT aircraft is crossing behind a HEAVY aircraft, at the same altitude or less than 300 m (1 000 ft).",
+   "LIGHT aircraft is crossing behind a MEDIUM aircraft, at the same altitude or less than 300 m (1 000 ft)",
+   "HEAVY aircraft is crossing behind a HEAVY aircraft, at the same altitude or less than 300 m (1 000 ft).",
+   "MEDIUM aircraft is crossing behind a MEDIUM aircraft, at the same altitude or less than 300 m (1 000 ft)."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Where would you find information on bird migration areas/routes?",
+  "options": [
+   "AlP ENR 5.6",
+   "IBIS",
+   "EASA AIR OPS",
+   "ATIS"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The maximum validity of a SNOWTAM is:",
+  "options": [
+   "24 hours.",
+   "12 hours.",
+   "6 hours.",
+   "3 hours."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Refer to commercial aircraft operations. In what part of the operations manual would you find information about the minimum equipment list and the configuration deviation list (MEUCDL)?",
+  "options": [
+   "Part A",
+   "Part B",
+   "Part C",
+   "Part D"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In a 5 kts right crosswind component behind a taking off aircraft:",
+  "options": [
+   "the runway will be clear of any hazard turbulence.",
+   "the left wake turbulence stays approximately on the runway.",
+   "the right and left wake turbulence stays approximately on the runway.",
+   "the right wake turbulence stays approximately on the runway."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the definition of a wet runway?",
+  "options": [
+   "25% contamination of the runway with water depth less than 3 mm.",
+   "More than 25% coverage of water greater than 3 mm deep.",
+   "Water standing on a runway without grooves or a porous pavement.",
+   "Water standing on a runway with water depth less than 3 mm appearing nonreflective."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "For an aeroplane with a tyre pressure of 10 bars, there is a risk of dynamic hydroplaning as soon as the:",
+  "options": [
+   "water depth is equal to the half of the depth of the tyre grooves.",
+   "speed is greaterthan 108 kts.",
+   "speed is greater than 96 kts.",
+   "runway temperature is greater than 40°C."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"In accordance to EASA AIR OPS, a runway is referred to as contaminated when more than 25% of the required runway surface is covered with the one of the following elements: 1) a water film sufficiently thick to give a shiny appearance to the runway. 2) a water film or loose or slushy snow equivalent to more than 3 mm of water. 3) compacted snow (a solid mass which may not be compacted further). 4) ice, including wet ice. 5) moist grass. The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 3, 4",
+   "1, 2, 3, 4",
+   "2, 3, 4",
+   "1, 3, 4, 5"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"According to EASA AIR OPS, which of the following are considered dangerous goods that are required to be carried on board the aeroplane? 1) Portable fire extinguishers. 2) Emergency oxygen supplies. 3) Passenger food. 4) First aid kits. 5) Alcoholic beverages.\"",
+  "options": [
+   "1, 2",
+   "1, 2, 4",
+   "1, 3, 4",
+   "2, 4, 5"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the main advantage of Halon 1301 over C0₂ for extinguishing an aircraft cabin fire?",
+  "options": [
+   "C0₂ can extinguish faster than Halon 1301, but the heat will be higher with C0₂.",
+   "Halon 1301 gives a much lower cost than C0₂.",
+   "You will need less Halon 1301 to fight the fire than C0₂.",
+   "Halon 1301 can extinguish a fire with much lower concentration than is required for C0₂. and it will not deprive the occupants of the cabin of the needed oxygen."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In VMC, a runway should not be chosen as preferential for noise abatement procedures when:",
+  "options": [
+   "it has a tailwind regardless its magnitude.",
+   "cross-wind component, including gusts, is 10 kts or less.",
+   "it has no ILS or visual approach slope guidance.",
+   "tailwind component, including gusts, is less than 4 kts."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The tyre pressure of an aeroplane main landing gear is 10.8 bars. There is a risk of hydroplaning as soon as the speed reaches:",
+  "options": [
+   "113 kts",
+   "56 kts",
+   "87 kts",
+   "145 kts"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In accordance with DOC 4444 (ICAO) when a MEDIUM and a LIGHT aircraft are using the same runway (Light following a Medium), or parallel runways separated by less than 760 m, (in approach or departure phases of flight), shall be applied a wake turbulence radar separation minima of:",
+  "options": [
+   "2 NM",
+   "4 NM",
+   "3 NM",
+   "5 NM"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "\"Gradual decompression is caused by: 1) Window leak. 2) Door leak. 3) Window blown. 4) Emergency escape hatch open.\"",
+  "options": [
+   "1, 2",
+   "1, 2, 3, 4",
+   "3, 4",
+   "2, 3"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The most efficient bird scaring technique generally available is:",
+  "options": [
+   "the use of model predators, scarecrows, etc.",
+   "broadcasting of recorded distress calls.",
+   "firing shell crackers.",
+   "various visual methods."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"During a landing approach, the aircraft is subjected to windshear with an increasing headwind. In the absence of a pilot action, the aircraft: 1) Flies above the glide path. 2) Flies below the glide path. 3) Has an increasmg true airspeed. 4) Has a decreasing true airspeed. The combination of correct statements is:\"",
+  "options": [
+   "2, 3",
+   "1, 4",
+   "1, 3",
+   "2, 4"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"A C0₂ fire extinguisher can be used for: 1) a paper fire 2) a hydrocarbon fire 3) a fabric fire 4) an electrical fire 5) a wood fire The combination regrouping all the correct statements is:\"",
+  "options": [
+   "2, 3, 4",
+   "1, 3, 5",
+   "1, 2, 3, 4, 5",
+   "2, 4, 5"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the most important factor to be taken into account concerning dynamic hydroplaning?",
+  "options": [
+   "Weight of the aeroplane.",
+   "Lift off speed.",
+   "Intensity of the rainfall.",
+   "Configuration of the aeroplane."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "just after passing V1 during a take-off roll you suddenly hear a fire warning bell and notice the illumination of engine fire warning light. Your first action is to:",
+  "options": [
+   "establish a safe climb.",
+   "shut down the burning engine.",
+   "extinguish the engine fire.",
+   "communicate with ATC."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "During a de-icing/anti-icing procedure carried out in two stages, the waiting time starts:",
+  "options": [
+   "at the beginning of the second stage (anti-icing stage).",
+   "at the beginning of the first stage (de-icing stage).",
+   "at the end of the second stage (anti-icing stage).",
+   "a the end of the first stage (de-icing stage)."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"When you have been unlawfully interfered with, the state in which you land is required to inform: 1) State of the Operator. 2) ICAO. 3) State of registration of aircraft. 4) EASA.\"",
+  "options": [
+   "1, 2, 3, 4",
+   "1, 2",
+   "1, 2, 3",
+   "2, 4"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "An aircraft which experiences a headwind of 40 kts while making its way towards the centre of a microburst may expect, when crossing the microburst, to face a windshear of:",
+  "options": [
+   "60 kts",
+   "40 kts",
+   "80 kts",
+   "20 kts"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Where can you find general information about flying in icing conditions?",
+  "options": [
+   "Minimum equipment and limitations list, MEL.",
+   "Specific operating data, SOD.",
+   "OPS manual Part A",
+   "OPS manual Part B"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"The protection time of an anti-icing fluid depends on: 1) The type and intensity of the showers. 2) The ambient temperature. 3) The relative humidity. 4) The direction and speed of the wind. 5) The temperature of the airplane skin. 6) The type of fluid, its concentration and temperature. The combination regrouping all the correct statements is:\"",
+  "options": [
+   "2, 3, 4, 5",
+   "1, 2, 3, 4, 5, 6",
+   "1, 2, 4, 6",
+   "1, 3, 5, 6"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Where is it best to carry out fuel jettison?",
+  "options": [
+   "Over water if possible, below flight level 60.",
+   "In a holding pattern if cleared by AT C.",
+   "Above flight level 60.",
+   "On final approach."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "What is the reason for dumping fuel during an emergency after take- off?",
+  "options": [
+   "To not damage the runway while landing.",
+   "Less change offire during landing.",
+   "To get below maximum landing mass (MLM)",
+   "To have a better airplane manoeuvrability and get back to the airport quickly for landing."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "A warning device alerts the crew in case of an excessive cabin altitude. This warning must be triggered on reaching the following altitude:",
+  "options": [
+   "10 000 ft (approx. 3 000 m)",
+   "14 000 ft (approx. 4 200 m)",
+   "8 000 ft (approx. 2400 m).",
+   "12 000 ft (approx. 3 600 m)"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"A halon fire-extinguisher should be used on a fire of: 1) paper, fabric, plastic 2) flammable liquids 3) flammable gases 4) metals The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 2, 3",
+   "1, 2, 3, 4",
+   "2, 3, 4",
+   "1, 2, 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to the EASA AIR OPS, when a commercial transport passenger aircraft is equipped with a door in the flight crew compartment area, this door must include:",
+  "options": [
+   "a locking system to prevent any unauthorized access.",
+   "a device preventing the flight crew from being locked in the cockpit.",
+   "distinctive red or yellow colored markings indicating the access area (in case of a blocked door).",
+   "a sealing system allowing the maintenance for as long as possible of the pressure in the cockpit in case of a depressurization in the compartment area."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"C0₂ type extinguishers are suitable to fight fire on: 1) carbonaceous materials 2) flammable liquids 3) electrical equipment 4) metals Which of the following combinations contains all the correct statements:\"",
+  "options": [
+   "2, 3, 4",
+   "1, 2, 4",
+   "1, 2, 3",
+   "1, 3, 4"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"You will use a halon extinguisher for a fire of: 1) solids (fabric, plastic, etc.) 2) liquids (alcohol, gasoline, etc.) 3) gas 4) metals (aluminium, magnesium, etc.) The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 2, 3",
+   "1, 2, 3, 4",
+   "2, 3, 4",
+   "1, 2, 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When does a pilot start to physically become affected due to lack of oxygen, above what level?",
+  "options": [
+   "8000 ft",
+   "14000 ft",
+   "24000 ft",
+   "6000 ft"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When anti-icing has been applied, when must you make sure it is still active?",
+  "options": [
+   "When clear of icing conditions.",
+   "On rotation.",
+   "At brake release for take-off.",
+   "Until one can use one's own anti-icing equipment."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The content of the dangerous goods transport document is specified in the:",
+  "options": [
+   "Air Transport Permit.",
+   "Flight Manual.",
+   "EU-OPS documentation.",
+   "Technical Instructions."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the best way of clearing birds from an airfield using modern methods?",
+  "options": [
+   "Model predators.",
+   "Shell crackers.",
+   "Flashing lights.",
+   "Recorded distress calls."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The authorization for the transport of hazardous materials is specified on the:",
+  "options": [
+   "airworthiness certificate.",
+   "registration certificate.",
+   "air operator certificate.",
+   "insurance certificate."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In case of a cargo compartment fire, the system which should be switched off, is generally the:",
+  "options": [
+   "total air-conditioning.",
+   "trim air.",
+   "pressurisation.",
+   "ventilation of the cargo compartment."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "If installed, the flight crew compartment door of all aircraft operated for the purpose of carrying passengers shall be capable of being:",
+  "options": [
+   "remotely locked from either inside or outside the compartment.",
+   "locked from within the compartment.",
+   "directly locked from outside the compartment.",
+   "remotely locked by cabin crew operation from outside the compartment."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "For a LIGHT aircraft departing after a MEDIUM what is the minimum time for wake turbulence separation?",
+  "options": [
+   "3 minutes",
+   "2 minutes",
+   "1 minute",
+   "5 minutes"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The highest risk of bird strikes occurs:",
+  "options": [
+   "above 5 000 ft.",
+   "below 2 500 ft.",
+   "between 2 500 ft and 3 500 ft.",
+   "between 3 500 ft and 5 000 ft."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When must wake turbulence be considered?",
+  "options": [
+   "High rate of roll manoeuvres over the runway.",
+   "A HEAVY category aircraft landing with full lift enhancing devices employed.",
+   "A HEAVY aircraft landing in a strong crosswind.",
+   "A LIGHT aircraft lan ding in a light crosswind."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"Under what conditions can the choice of runway disregard any noise abatement procedures? 1) Crosswind > 15 knots 2) Tailwind > 5 knots 3) Windshear and thunderstorm reported\"",
+  "options": [
+   "1, 2, 3",
+   "1, 2",
+   "1, 3",
+   "2, 3"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A runway covered with water 4 mm deep, is considered to be:",
+  "options": [
+   "flooded.",
+   "wet.",
+   "contaminated.",
+   "damp."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"During a landing approach, the aircraft is subjected to windshear with an increasing tailwind. In the absence of a pilot action, the aircraft: 1) Flies above the glide path. 2) Flies below the glide path. 3) Has an increasing true airspeed. 4) Has a decreasing true airspeed. The combination of correct statements is:\"",
+  "options": [
+   "2, 4",
+   "2, 3",
+   "1, 3",
+   "1, 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The Minimum Equipment List (MEL) defines the equipment on which certain in-flight failures can be allowed and the conditions under which this allowance can be accepted. The MEL is drawn up by:",
+  "options": [
+   "the manufacturer and may be less restrictive than the Master Minimum equipment List (MMEL).",
+   "the operator and may be more restrictive than the Master Minimum Equipment List (MMEL).",
+   "the operator and may be less restrictive than the Master Minimum equipment List (MMEL).",
+   "the manufacturer and may be more restrictive than the Master Minimum Equipment List (MMEL)."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "If inflammable gaseous materials, like propane for example, are set on fire; the following extinguisher types should be used for fire fighting:",
+  "options": [
+   "C0₂ and water type extinguishers.",
+   "BCF and C0₂ type extinguishers.",
+   "dry and water type extinguishers.",
+   "water type extinguishers."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "For an aeroplane with a tyre pressure of 14 bars, there is a risk of dynamic hydroplaning as soon as the:",
+  "options": [
+   "tailwind is greater than 10 kts.",
+   "speed is greaterthan 129 kts.",
+   "water depth is equal to the half of the depth of the tyre grooves.",
+   "speed is greater than 98 kts."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"In accordance to EASA AIR OPS, a runway is considered wet when: 1) it is covered with a quantity of water or loose or slushy snow less than or equal to the equivalent of 3 mm of water. 2) the amount of surface moisture is sufficient to modify its colour but does not give it a shiny appearance. 3) the amount of surface moisture is sufficient to make it reflective, but does not create large stagnant sheets of water. 4) it bears stagnant sheets of water. The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 3",
+   "1, 2, 3",
+   "1, 2",
+   "4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The wake turbulence:",
+  "options": [
+   "starts when pulling out the drag devices and stops when retracting the drag devices.",
+   "starts as soon as the aeroplane is running for take-off and stops as soon as it has come to a stop at landing.",
+   "starts when the airplane reaches a height of 300ft above the ground and stops when it crosses this height before landing.",
+   "starts during the rotation and stops as soon as the airplanes wheels touch the ground."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An operator is permitted to use an aircraft with certain items of equipment out of service if this is provided for in:",
+  "options": [
+   "the approval conditions for return to service following maintenance.",
+   "the Maintenance Schedule, in the Approval Specifications Section.",
+   "the Minimum Equipment List (MEL) or Master Minimum Equipment List (MMEL).",
+   "AIR OPS Part-M."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Item D of a SNOWTAM gives the cleared length of a runway in meters. If this is less than the published length, how is this reported:",
+  "options": [
+   "it is not reported",
+   "in plain language at item T (the final paragraph) of a SNOWTAM",
+   "as a percentage of the total length of the runway available as the final item of a SNOWTAM",
+   "by a four figure group added to item D, which gives the length in meters"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "On encountering wind shear what do you do?",
+  "options": [
+   "Apply take-off power and pull to the stick shaker.",
+   "Apply small increase in power.",
+   "Apply moderate power and pull to the stick shaker.",
+   "Pull to the stick shaker."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The type of hydroplaning that is most likely to occur at the touch down area located at both ends of the runway is called:",
+  "options": [
+   "viscous.",
+   "dynamic.",
+   "rubber reversion.",
+   "rubber steaming."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What are Class 6 dangerous goods?",
+  "options": [
+   "Explosives.",
+   "Toxic.",
+   "Radioactive.",
+   "Flammable liquids."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An airplane creates a wake turbulence when:",
+  "options": [
+   "generating lift.",
+   "flying at high speed.",
+   "using a high engine RPM.",
+   "flying with its gear and flaps extended."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"The attitudes to be adopted by the passengers, sitting in the travelling direaion, in case of an emergency landing are: 1) legs together and feet flat on the floor 2) head resting against the back of the front seat 3) forearms on the armrests 4) seat belt very tightly fastened 5) head resting on the forearm The combination regrouping all the correct statements is:\"",
+  "options": [
+   "2, 3, 4",
+   "2, 4, 5",
+   "1, 4, 5",
+   "1, 2, 3, 4"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "When an aircraft flies into a horizontal tail wind gust the aircraft tends:",
+  "options": [
+   "to climb.",
+   "to descend.",
+   "not to change its trajectory.",
+   "to climb or descend, depending on the gust strength."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Refer to commercial aircraft operations. In what part of the operations manual would you find information for de-icing procedures?",
+  "options": [
+   "Part A",
+   "Part B",
+   "Part C",
+   "Part D"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Who has the responsibility for establishing operating procedures for noise abatement purposes during instrument flight in compliance with ICAO PANS OPS 8168/ EASA AIR OPS?",
+  "options": [
+   "The operator.",
+   "The state of the operator.",
+   "The state in which the aircraft is operating.",
+   "The commander."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In regards to ICAO Annex 18, when offering dangerous goods for transportation by air, who initially is responsible for compliance with the regulations?",
+  "options": [
+   "The aerodrome manager.",
+   "The pilot in command.",
+   "The shipper.",
+   "The station manager."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "When can the required noise abatement procedure be disregarded?",
+  "options": [
+   "At PIC's discretion where safety is an issue.",
+   "If there is work in progress on the aerodrome.",
+   "If the RVR is less than 1 500 m.",
+   "Never, it must always be complied with."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "What is the most effective method for scaring birds?",
+  "options": [
+   "Shell crackers.",
+   "Visual methods.",
+   "Scarecrow.",
+   "Making movement."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Aeroplane wake turbulence during take-off starts when:",
+  "options": [
+   "slats and flaps are extended only.",
+   "the take-off roll commences.",
+   "out of ground effect.",
+   "the nose wheel lifts off the runway."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Can reverse thrust be used at 23:S9 UTC if noise abatement hours are from 22:00 - 03:00 UTC?",
+  "options": [
+   "Only in case of a brake malfunction.",
+   "Never.",
+   "If ATC grants permission.",
+   "Yes, there is no restriction to reverse thrust."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What items for use in fire fighting would you expect to see close to a fire extinguisher?",
+  "options": [
+   "Axe.",
+   "Gloves.",
+   "Breathing equipment.",
+   "All of the above."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Which of the following might be a noticeable effect clearly indicating an explosive decompression has just occurred?",
+  "options": [
+   "Slight ear discomfort.",
+   "Loose items located close to a specific area being sucked out of the aircraft.",
+   "Unusual 'surging' sounds coming from the engines, typically followed by all engines shutting down.",
+   "Significant temperature increase occurring suddenly."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The dangerous goods transport document, if required, shall be drawn up by the:",
+  "options": [
+   "shipper.",
+   "operator.",
+   "captain.",
+   "handling agent."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Water fire extinguisher with a directed spray can be used on which fires?",
+  "options": [
+   "Solid fires.",
+   "Liquid fires.",
+   "Gas fires.",
+   "Special fires."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Windshear is:",
+  "options": [
+   "a vertical wind velocity variation over a short distance.",
+   "a horizontal wind velocity variation over a short distance.",
+   "a vertical or horizontal wind velocity and/or wind direction variation over a short distance.",
+   "a vertical or horizontal wind velocity and/or wind direction variation over a large distance."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "ICAO Annex 18 is a document dealing with the:",
+  "options": [
+   "safety of the air transport of dangerous goods.",
+   "technical operational use of cargo aircraft.",
+   "air transport of live animals.",
+   "noise pollution of aircraft."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which windshear condition results in an increase in airspeed?",
+  "options": [
+   "Increasing tailwind.",
+   "Decreasing tailwind.",
+   "Decreasing headwind.",
+   "None of the above."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"In case of an unexpected encounter with windshear on a final approach to landing, you will: 1) set the maximum take-off thrust 2) increase the pitch-up attitude up to the limit actuating the stick shaker 3) pull in the drag devices (gear and flaps) 4) keep the airplanes current configuration 5) try to reach the maximum lift-to-drag ratio The combination regrouping all the correct statements is:\"",
+  "options": [
+   "3, 5",
+   "1, 3, 5",
+   "2, 3",
+   "1, 2, 4"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "According to ICAO noise abatement procedures during landing:",
+  "options": [
+   "precludes the use of thrust reverse.",
+   "should not preclude the use of thrust reverse.",
+   "stops use of thrust reverse before the threshold.",
+   "allows limited use of thrust reverse."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "A bird strike most likely occurs close-by:",
+  "options": [
+   "a hotel and/or a camping site.",
+   "a garbage place and/or a golf course.",
+   "a golf course and/or a hotel.",
+   "a camping site and/or a garbage place."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In case of a serious threat based on the presence of a bomb on board a pressurized aircraft and disregarding any fuel considerations:",
+  "options": [
+   "you descend to the flight level corresponding to the indicated cabin altitude or the safety altitude if higher and take preventive steps by putting yourself in a landing approach configuration.",
+   "you carry out an emergency descent to reach the safety altitude.",
+   "you climb to the maximum flight level which does not need the use of pressurization.",
+   "you go down to the level corresponding to the indicated cabin altitude and keep the airplane in a clean configuration until the final approach."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to the recommended \"noise abatement take-off and climb procedure\" NADP 2, established in ICAO Doc 8168, acceleration and flaps/slats retraction is initiated:",
+  "options": [
+   "at 1 500 ft.",
+   "not below 1 000 ft.",
+   "at 3 000 ft.",
+   "not below 800 ft."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Senior cabin crew member notices traces of smoke in the passenger cabin but can not positively identify its source of origin. The aircraft commander is notified and his/her most likely action will be to:",
+  "options": [
+   "Use the cargo compartment fire extinguisher since no fire is present in the cabin the cargo compartment is the most likely source of the smoke.",
+   "Divert to the nearest aerodrome.",
+   "Activate the passenger oxygen system and proceed to the nearest alternate aerodrome.",
+   "Use the hand fire extinguishers by applying their contents into the area where the smoke is coming from."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Reference shall be made to the Minimum Equipment List (MEL) for equipment found unserviceable at any time:",
+  "options": [
+   "from engine start-up until the aircraft has come to a complete stop at the end of the flight.",
+   "prior to the aircraft take-off.",
+   "prior to the flight time stage.",
+   "during the flight."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "After landing, in case of high temperature of the brakes you:",
+  "options": [
+   "apply the parking brake and you approach the wheels either from fore or aft.",
+   "release the parking brake and you approach the wheels sidewards.",
+   "release the parking brake and you approach the wheels either from aft or fore.",
+   "apply the parking brake and approach the wheels sidewards."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "After a landing, with overweight and overspeed conditions, the tyres and brakes are extremely hot. The firefighters should approach the landing gear tyres:",
+  "options": [
+   "under no circumstances.",
+   "only from left or right side.",
+   "from any side.",
+   "only from front or rear side."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In accordance with EASA AIR OPS, the noise abatement procedures specified by the operator should be:",
+  "options": [
+   "different according to airports and airplane types.",
+   "the same for all airplane types for a specific airport.",
+   "different for the same airplane type, according to airports.",
+   "the same for all airports for the same airplane type."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Wake turbulence risk is highest:",
+  "options": [
+   "if just before landing a much lighter aircraft has landed at the same runway with heavy crosswind.",
+   "when a heavy aircraft has just performed a take-off at a closely situated parallel runway with a light crosswind.",
+   "following a preceding aircraft at high speed.",
+   "when a preceding aircraft has briefly applied reverse-thrust just prior to take- off."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The tip vortices circulate about each wing tip:",
+  "options": [
+   "counterclockwise.",
+   "clockwise.",
+   "from the underwing towards the upper side of the wing.",
+   "from the upper side of the wing towards the underwing."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Flying at FL390, before what cabin altitude must the oxygen drop out masks be automatically presented?",
+  "options": [
+   "12000 ft",
+   "13000 ft",
+   "14000 ft",
+   "15000 ft"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "For the purpose of wake turbulence separation, what is the minimum separation time that is permitted when a light aircraft is taking off behind a heavy aircraft from an intermediate part of the same runway?",
+  "options": [
+   "5 minutes.",
+   "4 minutes.",
+   "3 minutes.",
+   "2 minutes."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"What would be evident during a rapid decompression? 1) Violent rush of gas from lungs. 2) Expansion of body gases. 3) Blast of air to the exterior. 4) Mist in the cabin.\"",
+  "options": [
+   "1, 2, 3, 4",
+   "1, 2, 4",
+   "2, 3, 4",
+   "1, 2, 3"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In addition to informing each State, whose citizens are known to be on board an aircraft, the State of the country in which an aircraft has landed after an act of unlawful interference must immediately notify the:",
+  "options": [
+   "State of the Operator, the EASA and ICAO.",
+   "State of Registry of the aircraft and the EASA.",
+   "State of Registry of the aircraft, the State of the Operator and ICAO.",
+   "State of Registry of the aircraft and the State of the Operator only."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "For a given ambient temperature and type of de-icing fluid used, in which one of the following types of weather condition will the holdover (protection) time be shortest?",
+  "options": [
+   "Steady snow.",
+   "Freezing fog.",
+   "Frost.",
+   "Freezing rain."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "\"After take-off, an aircraft is subjected to windshear with a decreasing headwind. In the absence of a pilot action, the aircraft: 1) flies above the climb-out path 2) flies below the climb-out path 3) has an increasing true airspeed 4) has a decreasing true airspeed\"",
+  "options": [
+   "1, 4",
+   "2, 3",
+   "1, 3",
+   "2, 4"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Attake-off the maximum mass of the aeroplane shall be:",
+  "options": [
+   "not more than the Basic Empty Mass plus the payload.",
+   "not more than the Maximum Landing Mass.",
+   "equal to or less than that at which the take-off run can be completed under ISA conditions and nil headwind.",
+   "not more than that which would enable compliance with any noise abatement procedure."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "A list of dangerous goods, which may not be transported by air, can be found in:",
+  "options": [
+   "the shippers declaration for dangerous goods.",
+   "Annex 18 to the Chicago Convention.",
+   "Annex 6 to the Chicago Convention.",
+   "the technical instructions for the safe transport of dangerous goods by air."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "After an accident or serious incident in flight, the state where the aircraft lands shall report to:",
+  "options": [
+   "State of Registry/ICAO.",
+   "State of Registry/State of the Operator.",
+   "State of Registry/EASA.",
+   "State of Registry/State of the Operator/ICAO."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The holdover time of an anti-icing procedure, for a given ambient temperature, will be longest in weather conditions of:",
+  "options": [
+   "frost.",
+   "freezing fog.",
+   "rain on a cold soaked wing.",
+   "steady snow."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"What do you do in a microburst? 1) Apply engine power. 2) Retract speed brakes. 3) Retract flaps and gear. 4) Retract all drag devices. 5) Pitch up to stick shaker.\"",
+  "options": [
+   "1, 3, 5",
+   "1, 4, 5",
+   "1, 2, 5",
+   "2, 3, 5"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The application of a type II anti-icing fluid on an aircraft on the ground will provide a:",
+  "options": [
+   "limited time of proteaion, dependent on the outside temperature, precipitations and fluid mixture.",
+   "limited time of protection independent of the outside temperature.",
+   "protection against icing for the duration of the flight.",
+   "protection time up to 24 hours."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "According to ICAO Doc 8168, a noise abatement departure procedure is not to be initiated at less than:",
+  "options": [
+   "1 500 ft above aerodrome elevation.",
+   "1 000 ft above aerodrome elevation.",
+   "800 ft above aerodrome elevation.",
+   "2 000 ft above aerodrome elevation."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "A braking action of 0.25 and below reported on a SNOWTAM is:",
+  "options": [
+   "poor.",
+   "unreliable.",
+   "medium.",
+   "good."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In accordance with ICAO and PANS RAC procedures, which letter should be entered into a flight plan to denote an aeroplane which has a weight of less than 136000 kg but greater than 7 000 kg:",
+  "options": [
+   "H",
+   "M",
+   "L",
+   "S"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Articles and substances are considered to be dangerous goods if defined as such by:",
+  "options": [
+   "the directives of the EASA.",
+   "the UN document entitled \"Dangerous goods regulations\".",
+   "the ICAO document entitled \"Technicallnstruaions for the safe transport of dangerous goods by air\".",
+   "the lATA document entitled \"Regulations governing the transportation of dangerous goods by air\"."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "In accordance with (ICAO) DOC 8168 - OPS, noise preferential routes are established to ensure that departing and arriving aeroplanes avoid overflying noise-sensitive areas in the vicinity of the aerodrome as far as practicable. In establishing noise preferential routes:",
+  "options": [
+   "turns during take-off and climb should not be required unless the bank angle for turns is limited to 20° (climbing at V₂ + 10 to 20 kts).",
+   "turns during take-off and climb should not be required unless the aeroplane has reached and can maintain throughout the turn a height of no less than 100m above terrain and the highest obstacle.",
+   "no turns should be required coincident with a reduction of power associated with a noise abatement procedure.",
+   "turns during take-off and climb should not be required unless the bank angle for turns is limited to 28° (climbing at V₂ + 10 to 20 kts)."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The presence of dynamic hydroplaning depends primarily on the:",
+  "options": [
+   "aircraft's weight.",
+   "depth of the standing water on the runway.",
+   "strength of the headwind.",
+   "value of the lift off speed."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Where dangerous goods are carried on a flight which takes place wholly or partly outside the territory of a State, which language must be used on the transport document in addition to any other language?",
+  "options": [
+   "Spanish.",
+   "French.",
+   "English.",
+   "English, French, Spanish, Russian, Chinese."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"In icing conditions and after the application of an anti-icing fluid on your airplane, you are waiting to take-off by: 1) avoiding positioning yourself in the engine jet wash of the preceding aircraft 2) avoiding positioning yourself in the turbo-props wash of the preceding aircraft 3) positioning yourself in the engine jet wash of the preceding aircraft 4) positioning yourself in the turbo-props wash of the preceding aircraft The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 2",
+   "3, 4",
+   "2, 3",
+   "1, 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "After de-icing/anti-icing still in freezing conditions, how should you position the aircraft?",
+  "options": [
+   "In prop and jet wash.",
+   "In jet wash but not prop wash.",
+   "In prop wash but not jet wash.",
+   "In neither."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "\"Malfunctioning of the automatic pressurization system is indicated by: 1) a change in environmental sounds. 2) the cabin altitude gauge indicates an abnormal rate of climb. 3) the differential pressure between the exterior and the interior of the aircraft decreases. The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 2",
+   "1, 2, 3",
+   "1, 3",
+   "2, 3"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "For aeroplanes having a seating capacity of more than 44 passengers, it must be shown by actual demonstration that the maximum seating capacity, including the required number of crew members, can be evacuated from the aeroplane to the ground in:",
+  "options": [
+   "90 seconds.",
+   "132 seconds.",
+   "120 seconds.",
+   "60 seconds."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"The wake turbulence is the most severe when the aircraft is: 1) slow 2) heavy 3) in a clean configuration 4) flying with a high thrust The combination of correct statement is:\"",
+  "options": [
+   "1, 4",
+   "1, 2, 3",
+   "1, 2, 3, 4",
+   "2, 3, 4"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Viscous hydroplaning occurs primary if the runway is covered with a thin film of water and:",
+  "options": [
+   "is rough textured.",
+   "is very smooth and clean.",
+   "is very smooth and dirty.",
+   "the tyre treads are not in a good state."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "When taking-off behind a heavy aircraft, with the wind coming from the left side, you adopt, whenever possible:",
+  "options": [
+   "a different flight path from the preceding aircraft, by remaining to the right of and above its path.",
+   "a different flight path from the preceding aircraft, by remaining to the left of and above its path.",
+   "a different flight path from the preceding aircraft, by remaining behind it and under its path.",
+   "an identical flight path to the one of the preceding aircraft."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"You can use a powder fire extinguisher for: 1) a paper fire 2) a plastic fire 3) a hydrocarbon fire 4) an electrical fire The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 2, 3",
+   "1, 2, 3, 4",
+   "2, 3",
+   "1, 4"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "If obliged to jettison part of the fuel in flight, it would be better to do so:",
+  "options": [
+   "under FL50.",
+   "in a holding stack, after control clearance.",
+   "in a straight line and at a relatively high flight level.",
+   "during final phase of approach."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Under which conditions will ice form on the airframe?",
+  "options": [
+   "Water in a liquid state.",
+   "Ambient air temperature below 0 degrees Celsius and airframe temperature below 0 degrees Celsius.",
+   "Ambient air temperature below 0 degrees Celsius and airframe temperature below -10 degrees Celsius.",
+   "Water in a liquid state, ambient air temperature below 0° C and airframe temperature below 0° C."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In high ambient temperatures ( 30° C) and at relative humidity as low as 40%, in air free from cloud, fog and precipitation, serious carburettor icing What would be most likely to attract birds near an airfield? A. Mineral extraction. B. A refuse tip. C. Mowed grass kept long. D. Modern sewerage plant.",
+  "options": [
+   "Can occur, but only at full power and cruise settings.",
+   "Cannot occur.",
+   "Can occur but only at low power settings.",
+   "Can occur at any power settings."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The ICAO procedure designed to collect and disseminate information on bird strikes to aircraft is called:",
+  "options": [
+   "IBHA (ICAO Bird Hazard Annex)",
+   "IBSA (ICAO Bird Safety Alert)",
+   "IBIS (ICAO Bird Strike Information System).",
+   "IBSR (ICAO Bird Strike Report)."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "For an aeroplane with a tyre pressure of 8 bars, there is a risk of dynamic hydroplaning as soon as the:",
+  "options": [
+   "Water depth is equal to the half of the depth of tyregrooves.",
+   "Speed is greater than 127 kts.",
+   "Speed is greater than 98 kts.",
+   "Cross wind is greater than 20 kts."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "\"For an airplane with a tyre pressure of 10 bars, there is a risk of dynamic hydroplaning as soon as the: 1) water height is equal to the depth of the tyre grooves. 2) speed is greater than 127 kts. 3) water height is equal to the half of the depth of the tyre grooves. 4) speed is greater than 108 kts. The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 4",
+   "1, 2",
+   "2, 3",
+   "3, 4"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When there is a risk of hydroplaning, the pilot of an aeroplane:",
+  "options": [
+   "should make a positive landing. apply maximum reverse thrust and start braking as quickly as possible.",
+   "should use maximum reverse thrust, however should start braking below the hydroplaning speed.",
+   "should use normal landing, braking and reverse technique.",
+   "must wait for landing until the risk for hydroplaning is no longer existing."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"For an airplane with a tyre pressure of 12 bars, there is a risk of dynamic hydroplaning as soon as the: 1) Water height is equal to the depth of the tyre grooves. 2) Speed is greater than 117 kts. 3) Water height is equal to the half of the depth of the tyre grooves. 4) Speed is greater than 83 kts. The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 4",
+   "1, 2",
+   "2, 3",
+   "3, 4"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "In general, what is one of your initial actions after a high-speed aborted take- off with overheated brakes?",
+  "options": [
+   "You should always remain on the runway until fire assistance arrives.",
+   "You give consideration to appropriate parking area.",
+   "You set the parking brake after coming to a complete stop.",
+   "You inform the ground personnel to approach the tyres from the side."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The reference document you shall use when a piece of equipment on your aircraft fails during taxi is:",
+  "options": [
+   "the MMEL.",
+   "the EU-OPS.",
+   "the Operations Manual under the heading \"MEL\".",
+   "the Operations Manual under the heading \"Abnormal and Emergency Procedures\"."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "\"The wake turbulence caused by an aircraft is mainly the result of: 1) An aerodynamic effect (wing tip vortices). 2) The engines action (propellers rotation or engine gas exhausts). 3) The importance of the drag devices (size of the landing gear, of the flaps, etc.). The combination regrouping all the correct statements is:\"",
+  "options": [
+   "1, 2, 3",
+   "3",
+   "2, 3",
+   "1"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Regarding wake turbulence, what is the ICAO minimum non-radar separation time for a LIGHT aircraft behind a MEDIUM or HEAVY aeroplane on approach to the same runway?",
+  "options": [
+   "2 minutes",
+   "3 minutes",
+   "4 minutes",
+   "5 minutes"
+  ],
+  "answer": 1
+ }
+]

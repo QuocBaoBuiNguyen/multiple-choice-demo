@@ -1,11 +1,12 @@
 'use strict';
 
 const NUM_QUESTIONS = 80;
-const PASS_RATIO = 0.75; // 75% để đạt
+const PASS_RATIO = 0.75; // 75% to pass
 
-let bank = [];      // toàn bộ ngân hàng câu hỏi
-let exam = [];      // 80 câu của lượt thi hiện tại
-let answers = [];   // đáp án người dùng chọn cho từng câu (index hoặc null)
+let bank = [];      // question bank of the selected exam
+let examMeta = null;// {id, name, file, count}
+let exam = [];      // the 80 questions for the current attempt
+let answers = [];   // user's chosen option index per question (or null)
 let graded = false;
 
 const $ = (id) => document.getElementById(id);
@@ -22,14 +23,41 @@ function shuffle(arr) {
 
 async function init() {
   try {
-    const res = await fetch('questions.json');
+    const res = await fetch('exams.json');
+    const exams = await res.json();
+    renderExamList(exams);
+  } catch (e) {
+    $('exam-list').innerHTML = '<p style="color:#dc2626">Failed to load the exam list.</p>';
+  }
+  $('submit-btn').addEventListener('click', submit);
+  $('submit-btn2').addEventListener('click', submit);
+}
+
+function renderExamList(exams) {
+  const list = $('exam-list');
+  list.innerHTML = '';
+  exams.forEach((ex) => {
+    const row = document.createElement('button');
+    row.className = 'exam-card';
+    row.innerHTML =
+      `<span class="exam-name">${escapeHtml(ex.name)}</span>` +
+      `<span class="exam-meta">${ex.count} questions</span>` +
+      `<span class="exam-go">Start &rarr;</span>`;
+    row.addEventListener('click', () => loadAndStart(ex));
+    list.appendChild(row);
+  });
+}
+
+async function loadAndStart(ex) {
+  examMeta = ex;
+  try {
+    const res = await fetch(ex.file);
     bank = await res.json();
   } catch (e) {
-    $('start-screen').innerHTML = '<p style="color:#dc2626">Không tải được ngân hàng câu hỏi.</p>';
+    alert('Failed to load questions for this exam.');
     return;
   }
-  $('bank-size').textContent = bank.length;
-  $('start-btn').addEventListener('click', startExam);
+  startExam();
 }
 
 function startExam() {
@@ -58,7 +86,7 @@ function renderQuiz() {
 
     const head = document.createElement('div');
     head.className = 'q-head';
-    head.innerHTML = `<span class="num">Câu ${qi + 1}.</span>${escapeHtml(q.question)}`;
+    head.innerHTML = `<span class="num">Q${qi + 1}.</span>${escapeHtml(q.question)}`;
     card.appendChild(head);
 
     q.options.forEach((opt, oi) => {
@@ -67,7 +95,7 @@ function renderQuiz() {
       label.id = `q${qi}o${oi}`;
       label.innerHTML =
         `<input type="radio" name="q${qi}" value="${oi}">` +
-        `<span class="letter">${String.fromCharCode(97 + oi)})</span>` +
+        `<span class="letter">${String.fromCharCode(65 + oi)}.</span>` +
         `<span class="body">${escapeHtml(opt)}</span>`;
       label.querySelector('input').addEventListener('change', () => selectAnswer(qi, oi));
       card.appendChild(label);
@@ -79,7 +107,6 @@ function renderQuiz() {
 function selectAnswer(qi, oi) {
   if (graded) return;
   answers[qi] = oi;
-  // cập nhật highlight lựa chọn
   for (let o = 0; o < exam[qi].options.length; o++) {
     $(`q${qi}o${o}`).classList.toggle('selected', o === oi);
   }
@@ -88,13 +115,13 @@ function selectAnswer(qi, oi) {
 
 function updateProgress() {
   const done = answers.filter((a) => a !== null).length;
-  $('progress').textContent = `Đã trả lời ${done}/${exam.length}`;
+  $('progress').textContent = `Answered ${done}/${exam.length}`;
 }
 
 function submit() {
   const unanswered = answers.filter((a) => a === null).length;
   if (!graded && unanswered > 0) {
-    const ok = confirm(`Còn ${unanswered} câu chưa trả lời. Vẫn nộp bài?`);
+    const ok = confirm(`${unanswered} question(s) still unanswered. Submit anyway?`);
     if (!ok) return;
   }
   graded = true;
@@ -103,18 +130,16 @@ function submit() {
   exam.forEach((q, qi) => {
     const chosen = answers[qi];
     if (chosen === q.answer) correct++;
-    // tô màu đáp án
     for (let oi = 0; oi < q.options.length; oi++) {
       const el = $(`q${qi}o${oi}`);
       el.classList.remove('selected');
-      const input = el.querySelector('input');
-      input.disabled = true;
+      el.querySelector('input').disabled = true;
       if (oi === q.answer) {
         el.classList.add('correct');
-        addTag(el, 'correct', 'Đáp án đúng');
+        addTag(el, 'correct', 'Correct answer');
       } else if (oi === chosen) {
         el.classList.add('wrong');
-        addTag(el, 'wrong', 'Bạn chọn');
+        addTag(el, 'wrong', 'Your choice');
       }
     }
   });
@@ -137,11 +162,13 @@ function showResult(correct) {
   const box = $('result');
   box.className = 'card center';
   box.innerHTML =
-    `<h2>${pass ? '🎉 Đạt!' : 'Chưa đạt'}</h2>` +
+    `<h2>${pass ? '🎉 Passed!' : 'Not passed'}</h2>` +
+    `<div class="muted">${escapeHtml(examMeta.name)}</div>` +
     `<div class="score ${pass ? 'pass' : 'fail'}">${correct}/${total}</div>` +
-    `<div class="pct">${pct}% • cần ${Math.round(PASS_RATIO * 100)}% để đạt</div>` +
-    `<button class="btn primary" id="retry-btn">Làm bài mới</button>` +
-    `<button class="btn primary" id="review-btn" style="background:#6b7280">Xem lại bài</button>`;
+    `<div class="pct">${pct}% &bull; ${Math.round(PASS_RATIO * 100)}% required to pass</div>` +
+    `<button class="btn primary" id="review-btn">Review answers</button>` +
+    `<button class="btn primary" id="retry-btn">Retake this exam</button>` +
+    `<button class="btn ghost" id="home-btn">Choose another exam</button>`;
   box.classList.remove('hidden');
 
   $('statusbar').classList.add('hidden');
@@ -149,10 +176,21 @@ function showResult(correct) {
 
   $('retry-btn').addEventListener('click', startExam);
   $('review-btn').addEventListener('click', () => {
-    $('q0')?.scrollIntoView({ behavior: 'smooth' });
+    $('q0') && $('q0').scrollIntoView({ behavior: 'smooth' });
   });
+  $('home-btn').addEventListener('click', goHome);
 
   box.scrollIntoView({ behavior: 'smooth' });
+}
+
+function goHome() {
+  $('quiz').classList.add('hidden');
+  $('quiz').innerHTML = '';
+  $('result').classList.add('hidden');
+  $('bottom-actions').classList.add('hidden');
+  $('statusbar').classList.add('hidden');
+  $('start-screen').classList.remove('hidden');
+  window.scrollTo(0, 0);
 }
 
 function escapeHtml(s) {
@@ -160,8 +198,5 @@ function escapeHtml(s) {
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 }
-
-$('submit-btn') && $('submit-btn').addEventListener('click', submit);
-$('submit-btn2') && $('submit-btn2').addEventListener('click', submit);
 
 init();

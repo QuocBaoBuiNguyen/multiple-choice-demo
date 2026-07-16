@@ -1,0 +1,20 @@
+[
+ {
+  "id": "communications",
+  "name": "Communications",
+  "file": "communications.json",
+  "count": 500
+ },
+ {
+  "id": "meteorology",
+  "name": "Meteorology",
+  "file": "meteorology.json",
+  "count": 900
+ },
+ {
+  "id": "operational",
+  "name": "Operational Procedures",
+  "file": "operational.json",
+  "count": 407
+ }
+]

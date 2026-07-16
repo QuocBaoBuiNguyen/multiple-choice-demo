@@ -1,40 +1,39 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thi trắc nghiệm — Communications</title>
+  <title>Aviation Quiz</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
     <header>
-      <h1>Bài thi trắc nghiệm — Communications</h1>
-      <p class="sub">80 câu ngẫu nhiên • Không giới hạn thời gian</p>
+      <h1>Aviation Exam</h1>
+      <p class="sub">80 random questions &bull; No time limit</p>
     </header>
 
-    <!-- Màn hình bắt đầu -->
-    <section id="start-screen" class="card center">
-      <p>Bài thi gồm <strong>80 câu hỏi</strong> chọn ngẫu nhiên từ ngân hàng
-         <strong id="bank-size">…</strong> câu.</p>
-      <p class="muted">Chọn 1 đáp án cho mỗi câu, sau đó bấm "Nộp bài" để xem điểm và đáp án đúng.</p>
-      <button id="start-btn" class="btn primary">Bắt đầu làm bài</button>
+    <!-- Exam selection screen -->
+    <section id="start-screen" class="card">
+      <h2 class="center">Choose an exam</h2>
+      <p class="muted center">Each attempt draws 80 random questions from the selected question bank.</p>
+      <div id="exam-list" class="exam-list">Loading…</div>
     </section>
 
-    <!-- Thanh trạng thái -->
+    <!-- Status bar -->
     <div id="statusbar" class="statusbar hidden">
-      <span id="progress">Đã trả lời 0/80</span>
-      <button id="submit-btn" class="btn primary small">Nộp bài</button>
+      <span id="progress">Answered 0/80</span>
+      <button id="submit-btn" class="btn primary small">Submit</button>
     </div>
 
-    <!-- Danh sách câu hỏi -->
+    <!-- Questions -->
     <main id="quiz" class="hidden"></main>
 
     <div id="bottom-actions" class="hidden center">
-      <button id="submit-btn2" class="btn primary">Nộp bài</button>
+      <button id="submit-btn2" class="btn primary">Submit exam</button>
     </div>
 
-    <!-- Kết quả -->
+    <!-- Result -->
     <section id="result" class="card center hidden"></section>
   </div>
 

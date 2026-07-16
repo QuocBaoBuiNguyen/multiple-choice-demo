@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: communications-quiz
+    name: aviation-quiz
     runtime: static
     buildCommand: ""
     staticPublishPath: web

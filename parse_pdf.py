@@ -1,23 +1,37 @@
 #!/usr/bin/env python3
-"""Trích câu hỏi trắc nghiệm từ COMMUNICATIONS.pdf.
-Đáp án đúng = phương án được in đậm (bold) trong PDF.
-Xuất ra questions.json.
+"""Extract multiple-choice questions from the project PDFs into web/*.json
+
+Two answer-key formats are supported:
+  - "bold":   the correct option is printed in BOLD, options look like "a) ..."
+              (COMMUNICATIONS, METEOROLOGY)
+  - "answer": the correct option is stated on an "ANSWER: X" line, options
+              look like "A. ..." (Operational Procedure)
+
+Outputs: web/<id>.json per exam, plus web/exams.json (the manifest).
 """
 import fitz  # PyMuPDF
 import json
+import os
 import re
 
-PDF = "COMMUNICATIONS.pdf"
-OUT = "web/questions.json"
+# id, display name, PDF file, format
+EXAMS = [
+    ("communications", "Communications", "COMMUNICATIONS.pdf", "bold"),
+    ("meteorology",    "Meteorology",    "METEOROLOGY.pdf",    "bold"),
+    ("operational",    "Operational Procedures", "Operational Procedure.pdf", "answer"),
+]
+
+OUTDIR = "web"
+
 
 def is_bold(span):
-    # flags bit 4 (value 16) = bold, hoặc tên font chứa "bold"
-    if span["flags"] & 16:
+    if span["flags"] & 16:  # bit 4 = bold
         return True
     return "bold" in span["font"].lower()
 
+
 def get_lines(pdf_path):
-    """Trả về danh sách các dòng theo thứ tự đọc, mỗi dòng: {text, bold}."""
+    """Return lines in reading order: {text, bold}."""
     doc = fitz.open(pdf_path)
     lines = []
     for page in doc:
@@ -30,78 +44,125 @@ def get_lines(pdf_path):
                 text = "".join(s["text"] for s in spans).strip()
                 if not text:
                     continue
-                # dòng được coi là "bold" nếu phần lớn ký tự (không phải khoảng trắng) là bold
                 bold_chars = sum(len(s["text"].strip()) for s in spans if is_bold(s))
-                total_chars = sum(len(s["text"].strip()) for s in spans)
-                bold = total_chars > 0 and bold_chars >= total_chars * 0.5
+                total = sum(len(s["text"].strip()) for s in spans)
+                bold = total > 0 and bold_chars >= total * 0.5
                 lines.append({"text": text, "bold": bold})
     doc.close()
     return lines
 
-QNUM_RE = re.compile(r"^(\d+)\.\s*(.*)$")
-OPT_RE = re.compile(r"^([a-d])\)\s*(.*)$", re.IGNORECASE)
 
-def parse(lines):
-    questions = []
-    cur = None
-    cur_opt = None  # đang gom option nào (index trong cur["options"])
+QNUM_RE = re.compile(r"^(\d+)\.\s*(.*)$")
+OPT_LOWER_RE = re.compile(r"^([a-d])\)\s*(.*)$")          # a) ...
+OPT_UPPER_RE = re.compile(r"^([A-D])\.\s*(.*)$")          # "A." (on its own) or "A.  text"
+ANSWER_RE = re.compile(r"^ANSWER:\s*([A-D])", re.IGNORECASE)
+
+
+def parse_bold(lines):
+    """Bold-answer format, options like 'a) ...'."""
+    questions, cur, cur_opt = [], None, None
 
     def flush():
         nonlocal cur
         if cur and len(cur["options"]) == 4 and cur["answer"] is not None:
             questions.append(cur)
         elif cur:
-            print(f"BỎ QUA câu {cur['n']}: {len(cur['options'])} đáp án, answer={cur['answer']}")
+            print(f"  SKIP Q{cur['n']}: {len(cur['options'])} options, answer={cur['answer']}")
 
     for ln in lines:
         text = ln["text"]
-        m_opt = OPT_RE.match(text)
+        m_opt = OPT_LOWER_RE.match(text)
         m_q = QNUM_RE.match(text)
-
-        # Ưu tiên nhận diện option trước (vì "a)" cũng có thể khớp nhầm câu hỏi không)
         if m_opt:
-            letter = m_opt.group(1).lower()
-            body = m_opt.group(2).strip()
             if cur is None:
                 continue
             idx = len(cur["options"])
-            cur["options"].append(body)
+            cur["options"].append(m_opt.group(2).strip())
             if ln["bold"]:
                 cur["answer"] = idx
             cur_opt = idx
         elif m_q and (cur is None or len(cur["options"]) >= 4):
-            # câu hỏi mới chỉ bắt đầu khi câu cũ đã đủ 4 đáp án (tránh nhầm số trong đề)
             flush()
             cur = {"n": int(m_q.group(1)), "question": m_q.group(2).strip(),
                    "options": [], "answer": None}
             cur_opt = None
         else:
-            # dòng nối tiếp: nối vào option đang gom, hoặc vào câu hỏi
             if cur is None:
                 continue
-            if cur_opt is not None and len(cur["options"]) > 0:
+            if cur_opt is not None and cur["options"]:
                 cur["options"][cur_opt] += " " + text
                 if ln["bold"]:
                     cur["answer"] = cur_opt
-            elif len(cur["options"]) == 0:
+            elif not cur["options"]:
                 cur["question"] += " " + text
     flush()
     return questions
 
+
+def parse_answer(lines):
+    """'ANSWER: X' format, options like 'A. ...' (label may sit on its own line)."""
+    questions, cur, cur_opt = [], None, None
+
+    def flush():
+        nonlocal cur
+        if cur and len(cur["options"]) == 4 and cur["answer"] is not None:
+            questions.append(cur)
+        elif cur:
+            print(f"  SKIP Q{cur['n']}: {len(cur['options'])} options, answer={cur['answer']}")
+
+    for ln in lines:
+        text = ln["text"]
+        m_ans = ANSWER_RE.match(text)
+        m_opt = OPT_UPPER_RE.match(text)
+        m_q = QNUM_RE.match(text)
+        if m_ans:
+            if cur is not None:
+                cur["answer"] = ord(m_ans.group(1).upper()) - ord("A")
+            cur_opt = None
+        elif m_opt and cur is not None and cur["answer"] is None:
+            cur["options"].append(m_opt.group(2).strip())
+            cur_opt = len(cur["options"]) - 1
+        elif m_q and (cur is None or cur["answer"] is not None or len(cur["options"]) >= 4):
+            flush()
+            cur = {"n": int(m_q.group(1)), "question": m_q.group(2).strip(),
+                   "options": [], "answer": None}
+            cur_opt = None
+        else:
+            if cur is None:
+                continue
+            if cur_opt is not None and cur["options"]:
+                # continuation of the option text (label "A." was on its own line)
+                cur["options"][cur_opt] = (cur["options"][cur_opt] + " " + text).strip()
+            else:
+                cur["question"] = (cur["question"] + " " + text).strip()
+    flush()
+    return questions
+
+
+def main():
+    os.makedirs(OUTDIR, exist_ok=True)
+    manifest = []
+    for eid, name, pdf, fmt in EXAMS:
+        if not os.path.exists(pdf):
+            print(f"[SKIP] missing {pdf}")
+            continue
+        print(f"\n=== {name} ({pdf}, format={fmt}) ===")
+        lines = get_lines(pdf)
+        qs = parse_bold(lines) if fmt == "bold" else parse_answer(lines)
+        out = [{"question": q["question"], "options": q["options"], "answer": q["answer"]}
+               for q in qs]
+        path = os.path.join(OUTDIR, f"{eid}.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, indent=1)
+        print(f"  -> {len(out)} questions, wrote {path}")
+        from collections import Counter
+        print("  Answer distribution:", dict(sorted(Counter(q["answer"] for q in out).items())))
+        manifest.append({"id": eid, "name": name, "file": f"{eid}.json", "count": len(out)})
+
+    with open(os.path.join(OUTDIR, "exams.json"), "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=1)
+    print(f"\nWrote manifest web/exams.json: {[m['id'] for m in manifest]}")
+
+
 if __name__ == "__main__":
-    lines = get_lines(PDF)
-    qs = parse(lines)
-    print(f"\nTổng số câu hợp lệ: {len(qs)}")
-    # kiểm tra trùng số câu
-    nums = [q["n"] for q in qs]
-    dups = set(n for n in nums if nums.count(n) > 1)
-    if dups:
-        print("Số câu trùng:", sorted(dups))
-    import os
-    os.makedirs("web", exist_ok=True)
-    # bỏ trường 'n' khi xuất, giữ gọn
-    out = [{"question": q["question"], "options": q["options"], "answer": q["answer"]}
-           for q in qs]
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=1)
-    print(f"Đã ghi {OUT}")
+    main()
