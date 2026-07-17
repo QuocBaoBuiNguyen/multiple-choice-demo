@@ -10,6 +10,7 @@ Three exam banks are extracted from the source PDFs:
 | Communications | `COMMUNICATIONS.pdf` | 500 |
 | Meteorology | `METEOROLOGY.pdf` | 900 |
 | Operational Procedures | `Operational Procedure.pdf` | 407 |
+| Air Law | `AIRLAW.pdf` | 80 |
 
 ## Structure
 
@@ -41,10 +42,11 @@ pip install pymupdf
 python3 parse_pdf.py     # rewrites web/*.json and web/exams.json
 ```
 
-The extractor handles two PDF answer-key formats:
+The extractor handles three PDF layouts:
 
-- **bold** — the correct option is printed in bold (Communications, Meteorology).
-- **answer** — the correct option is given on an `ANSWER: X` line (Operational Procedures).
+- **bold** — correct option in bold, questions numbered `1.` (Communications, Meteorology).
+- **bold_paren** — correct option in bold, questions numbered `1)`, page headers stripped (Air Law).
+- **answer** — correct option given on an `ANSWER: X` line (Operational Procedures).
 
 Questions whose answer cannot be determined (e.g. a PDF section with no answer key)
 are skipped so only reliably-keyed questions reach the exam.

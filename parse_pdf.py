@@ -15,10 +15,14 @@ import os
 import re
 
 # id, display name, PDF file, format
+#   "bold"       -> correct option in bold, questions numbered "1."
+#   "bold_paren" -> correct option in bold, questions numbered "1)", page headers to strip
+#   "answer"     -> correct option on an "ANSWER: X" line
 EXAMS = [
     ("communications", "Communications", "COMMUNICATIONS.pdf", "bold"),
     ("meteorology",    "Meteorology",    "METEOROLOGY.pdf",    "bold"),
     ("operational",    "Operational Procedures", "Operational Procedure.pdf", "answer"),
+    ("airlaw",         "Air Law",        "AIRLAW.pdf",         "bold_paren"),
 ]
 
 OUTDIR = "web"
@@ -53,12 +57,19 @@ def get_lines(pdf_path):
 
 
 QNUM_RE = re.compile(r"^(\d+)\.\s*(.*)$")
+QNUM_PAREN_RE = re.compile(r"^(\d+)\)\s*(.*)$")           # 1) ...
 OPT_LOWER_RE = re.compile(r"^([a-d])\)\s*(.*)$")          # a) ...
 OPT_UPPER_RE = re.compile(r"^([A-D])\.\s*(.*)$")          # "A." (on its own) or "A.  text"
 ANSWER_RE = re.compile(r"^ANSWER:\s*([A-D])", re.IGNORECASE)
 
+# repeating page-header/footer lines to drop (Air Law question bank)
+HEADER_RE = re.compile(
+    r"^(QUESTIONS BANK|Airlaw|Page:|Issue:|Revision:|\d+|\d\d\s+\d\d-\d{4})$",
+    re.IGNORECASE,
+)
 
-def parse_bold(lines):
+
+def parse_bold(lines, qnum_re=QNUM_RE, strip_headers=False):
     """Bold-answer format, options like 'a) ...'."""
     questions, cur, cur_opt = [], None, None
 
@@ -71,8 +82,10 @@ def parse_bold(lines):
 
     for ln in lines:
         text = ln["text"]
+        if strip_headers and HEADER_RE.match(text):
+            continue
         m_opt = OPT_LOWER_RE.match(text)
-        m_q = QNUM_RE.match(text)
+        m_q = qnum_re.match(text)
         if m_opt:
             if cur is None:
                 continue
@@ -148,8 +161,15 @@ def main():
             continue
         print(f"\n=== {name} ({pdf}, format={fmt}) ===")
         lines = get_lines(pdf)
-        qs = parse_bold(lines) if fmt == "bold" else parse_answer(lines)
-        out = [{"question": q["question"], "options": q["options"], "answer": q["answer"]}
+        if fmt == "bold":
+            qs = parse_bold(lines)
+        elif fmt == "bold_paren":
+            qs = parse_bold(lines, qnum_re=QNUM_PAREN_RE, strip_headers=True)
+        else:
+            qs = parse_answer(lines)
+        out = [{"question": q["question"].strip(),
+                "options": [o.strip() for o in q["options"]],
+                "answer": q["answer"]}
                for q in qs]
         path = os.path.join(OUTDIR, f"{eid}.json")
         with open(path, "w", encoding="utf-8") as f:

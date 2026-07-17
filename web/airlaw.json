@@ -1,0 +1,802 @@
+[
+ {
+  "question": "The aircraft commander, when he has reasonable grounds to believe that a person has committed or is about to commit, on board the aircraft, an offence against penal law",
+  "options": [
+   "may deliver such person to the competent authorities",
+   "may not require or authorise the assistance of other crew members",
+   "may require the assistance of passengers to restrain such person",
+   "may request such person to disembark"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The loading limitations shall include:",
+  "options": [
+   "all limiting mass and centres of gravity",
+   "all limiting mass, centres of gravity position, mass distributions and floor loading",
+   "all limiting mass, centres of gravity position and floor loading",
+   "all limiting mass, mass distributions and centres of gravity"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The (operator) proficiency check of a pilot took place the 15th of April. The validity of the previous proficiency check was the 30th of June. The period of the new proficiency check can be and can't exceed:",
+  "options": [
+   "31st of December the same year",
+   "30th of April the following year",
+   "30th of October the same year",
+   "15th of October the same year"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The validity of the instrument rating (IR) is:",
+  "options": [
+   "5 years",
+   "6 months",
+   "2 years",
+   "1 year"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The duration of the period of currency of a medical assessment shall begin on the date:",
+  "options": [
+   "the licence is issued or validated",
+   "the medical assessment is issued",
+   "the licence is delivered to the pilot",
+   "the licence is issued or renewed"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "When the holders of aircraft transport pilot licences aeroplane and helicopter have passed their 40th birthday the medical examination shall be reduced from:",
+  "options": [
+   "12 months to 3 months",
+   "12 months to 6 months",
+   "none of the answers are correct",
+   "24 months to 12 months"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The holder of a pilot licence when acting as co-pilot performing under the supervision of the pilot in command the functions and duties of a pilot in command shall be entitled to be credit:",
+  "options": [
+   "the flight time towards the total time required for higher grade of pilot licence in accordance with the requirements of the licensing authority",
+   "in full with his flight but not more than 300 hours towards the total time required for a higher grade of pilot licence",
+   "50% of his flight time towards the total time required for higher grade of pilot licence",
+   "in full with his flight time towards the total time required for higher grade of pilot licence"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "The final authority as to the disposition of the aircraft is the:",
+  "options": [
+   "ATC controller whenever the aircraft is flying in controlled airspace",
+   "Pilot-in-command",
+   "Operator",
+   "Aircraft owner"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "The VMC minima for an airspace classified as 'B' above 10000' MSL are:",
+  "options": [
+   "1500 m horizontally and 1000' vertically from clouds; 8 km visibility",
+   "1 nautical mile horizontally and 1000' vertically from clouds; 8 km visibility",
+   "2000 metres horizontally, 1000' vertically from clouds; 8 km visibility",
+   "1 mile horizontally and 1000' vertically from clouds; 5 km visibility"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following actions shall be taken in case of a controlled flight deviates from the track?",
+  "options": [
+   "Inform the ATC unit immediately",
+   "If VMC, maintain this condition, waiting for the ATC instructions",
+   "Adjust the heading of aircraft to regain track as soon as practicable",
+   "Notify ATC of the new track immediately and comply with instructions"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "A signalman will ask the pilot to apply parking brakes by the following signals:",
+  "options": [
+   "Crossing arms extended above his head",
+   "Arms down , palms facing inwards, moving arms from extended position inwards.",
+   "Horizontally moving his hands, fingers extended, palms toward ground",
+   "Raise arm and hand, with fingers extended, horizontally in front of body , then clench fist"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An aircraft is flying under Instrument Flight Rules in an area where the visibility is unlimited and the sky is clear (free of clouds), when it totally loses radio communications. The procedure to be followed is:",
+  "options": [
+   "adopt a VFR flight level and continue flight onto destination",
+   "land on the closest appropriate aerodrome, then advise Air Traffic Services of landing",
+   "descend to En-route Minimum Safe Altitude and join closest airfield open to IFR operations",
+   "continue flight onto destination, complying with last received clearances then with filed flight plan."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An aircraft shall display, if so equipped, an anti-collision light:",
+  "options": [
+   "while taxiing, but not when it is being towed;",
+   "outside the daylight-period in flight, but not on the ground when it is being towed;",
+   "outside the daylight-period at engine-start. During the daylight-period this is not applicable;",
+   "on the ground when the engines are running"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An aircraft which is being subjected to unlawful interference ('hijacked') and is forced to divert from the cleared track or cruising level without being able to communicate with ATS shall try to:",
+  "options": [
+   "Fly the emergency triangle",
+   "Declare an emergency",
+   "Continue at an altitude that differs from the semicircular rule with 1000 feet when above FL 290 and 500 feet when lower than FL 290",
+   "As soon as possible commence emergency descent in order minimise the difference between cabin pressure and outside pressure"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Definitions (ICAO Doc 8168) What is: A turn executed by the aircraft during the initial approach between the end of the outbound track and the beginning of the intermediate or final approach track. The tracks are not reciprocal.",
+  "options": [
+   "Procedure turn",
+   "Base turn",
+   "Race track",
+   "Reversal procedure"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Definitions What is: A manoeuvre in which a turn is made away from a designated track followed by a turn in the opposite direction to permit the aircraft to intercept and proceed along the reciprocal of the designated track:",
+  "options": [
+   "Race track.",
+   "Base turn.",
+   "Reversal track.",
+   "Procedure turn."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Instrument Departure Procedures - Obstacle Clearance The minimum obstacle clearance at the departure end of runway equals:",
+  "options": [
+   "3.3 % gradient.",
+   "35 ft.",
+   "0 ft.",
+   "0.8 % gradient."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Standard Instrument Departure Procedures - Straight Departures A straight departure is one in which the initial departure track does not deviate from the alignment of the extended runway centre line by more than:",
+  "options": [
+   "30°.",
+   "45°.",
+   "15°.",
+   "12.5°."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "OCA An OCA is referenced to:",
+  "options": [
+   "the Aerodrome Reference Point",
+   "the relevant Runway Threshold",
+   "Mean Sea Level",
+   "an Aerodrome Elevation"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Circling approach One of the conditions to descent below the MDA on a circling approach is:",
+  "options": [
+   "The landing runway and an alternative landing possibility (runway) are in sight.",
+   "The required visual references have been established and can be maintained.",
+   "The Ceiling is 1500 ft or higher.",
+   "The horizontal Visibility is at least 5 NM and the Ceiling is 1500 ft or higher."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Holding procedures - Offset Entry Above 14000 ft in still air, the outbound time on a 30° offset track is limited to:",
+  "options": [
+   "1 minute 30 seconds.",
+   "3 minutes.",
+   "2 minutes.",
+   "1 minute."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Arrival and Approach segments, General What are the names of all separate segments that can be part of an instrument approach procedure?",
+  "options": [
+   "Initial, intermediate, final.",
+   "Arrival, holding, initial, intermediate, final, missed approach.",
+   "Arrival, initial, intermediate, final, missed approach.",
+   "Descend, holding arrival, initial, intermediate, final, missed approach."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Approach Procedures -Arrival and Approach Segments, The minimum obstacle clearance in the primary area of the initial approach segment for an instrument approach procedure is at least:",
+  "options": [
+   "150m (492 ft).",
+   "300m (984 ft).",
+   "600m (1968 ft).",
+   "450m (1476 ft)."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Approach procedures - Final approach segment. In a precision approach (ILS), the final approach segment begins at the:",
+  "options": [
+   "FAF.",
+   "MAP.",
+   "FAP.",
+   "IF."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Approach procedures - final approach segment. In a precision approach (ILS), generally glide path interception occurs at heights above runway elevation from:",
+  "options": [
+   "300m (984 ft) to 600m (1968 ft).",
+   "150m (492 ft) to 300m (984 ft).",
+   "300m (984 ft) to 900m (2955 ft).",
+   "150m (492 ft) to 900m (2955 ft)."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Approach procedures - Final approach segment - precision approach – ILS, The ILS obstacle clearance surfaces assume that the pilot does not normally deviate from the centreline more than:",
+  "options": [
+   "One full scale deflection after being established on the track.",
+   "Half a scale deflection after being established on the track.",
+   "One and a half of a scale deflection after being established on the track.",
+   "A quarter of a scale deflection after being established on the track."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Approach Procedures – Circling. The term used to describe the visual phase of flight after completing an instrument approach, to bring an aircraft into position for landing on a runway which is not suitably located for straight-in approach, is:",
+  "options": [
+   "Visual manoeuvring (circling).",
+   "Aerodrome traffic pattern.",
+   "Contact approach.",
+   "Visual approach."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Approach Procedures - Visual Flight Manoeuvre – Circling. A circling approach is:",
+  "options": [
+   "A visual manoeuvre to be conducted only in IMC.",
+   "A visual flight manoeuvre keeping the runway environment in sight while at MDA/H.",
+   "A visual flight manoeuvre that may be carried out as long as visual ground contact can be maintained.",
+   "A visual flight manoeuvre to be performed when radar vectoring is available."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Approach Procedures - Non-precision - straight-in. A so-called 'straight-in- approach' is considered to be acceptable for a non-precision approach, if the angle between the final approach track and the runway centreline is:",
+  "options": [
+   "40° or less",
+   "30° or less",
+   "10° or less",
+   "20° or less"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Holding procedures (outbound time). The outbound time in a holding pattern at 14000 ft or below in still air conditions is:",
+  "options": [
+   "1,5 minutes.",
+   "2 minutes.",
+   "30 seconds.",
+   "1 minute."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Altimeter setting (change during climb). On flights in accordance with IFR, the change of the altimeter setting from QNH to Standard shall be made at the:",
+  "options": [
+   "transition altitude.",
+   "level specified by ATC.",
+   "transition level.",
+   "transition layer."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Altimeter setting procedures - Transition Layer. When flying through the transition layer the vertical position of the aircraft should be expressed as:",
+  "options": [
+   "altitude during climb",
+   "altitude during descent",
+   "either altitude or flight level during climb",
+   "flight level during descent"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Altimeter setting procedures – Definitions.The Transition Level:",
+  "options": [
+   "shall be the lowest flight level available for use above the transition altitude.",
+   "is calculated and declared for an approach by the Pilot-in command.",
+   "is published for the aerodrome in the Section ENR of the AIP.",
+   "shall be the highest available flight level below the transition altitude that has been established."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Altimeter setting procedures - transition level. The transition level:",
+  "options": [
+   "is published on the approach and landing chart for each aerodrome",
+   "will be passed to aircraft by ATS units",
+   "is published and updated in the NOTAM",
+   "is calculated by the Pilot-in command"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "SSR – Transponder. When acknowledging mode / code setting instructions, pilots shall:",
+  "options": [
+   "use the word ROGER",
+   "use the word WILCO",
+   "read back the mode and code to be set",
+   "read back the code to be set and SQUAWK IDENT"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "ATS airspace's where IFR and VFR flights are permitted, all flights are subject to air traffic control service and are separated from each other is classified as:",
+  "options": [
+   "Class A.",
+   "Class B.",
+   "Class E.",
+   "Class D."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "An ATS airspace where IFR and VFR flights are permitted, all flights are subject to air traffic control service and IFR flights are separated from other IFR flights and from VFR flights. VFR flights are separated from IFR flights and receive traffic information in respect of other VFR flights, is classified as:",
+  "options": [
+   "Airspace E",
+   "Airspace D",
+   "Airspace B",
+   "Airspace C"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "An ATS airspace where IFR and VFR are permitted IFR flights are subject to Air Traffic Control Service and are separated from other IFR flights. All flights receive traffic information as far as is practical, is classified as",
+  "options": [
+   "Airspace D",
+   "Airspace B",
+   "Airspace E",
+   "Airspace A"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "General provisions - Responsibility for terrain clearance. Who is in general responsible for an ATC clearance to be safe in respect to terrain clearance?",
+  "options": [
+   "The ATC.",
+   "The aircraft operator.",
+   "The ATS reporting office accepting the flight plan.",
+   "The pilot-in-command."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "In a standard holding pattern turns are made:",
+  "options": [
+   "to the left.",
+   "in a direction depending on the entry.",
+   "in a direction depending on the wind direction.",
+   "to the right."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Below and at the transition altitude, the altimeter setting should be:",
+  "options": [
+   "QNE",
+   "QFE",
+   "1.013,2 hPa",
+   "QNH"
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Where does the intermediate missed approach segment end?",
+  "options": [
+   "Where 50 m obstacle clearance is obtained and can be maintained.",
+   "At 394 ft AGL.",
+   "Where the turn towards the IAF is made.",
+   "At the point where the climb is established."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "In general, during a straight-in approach, the MDH cannot be below:",
+  "options": [
+   "200 ft.",
+   "the OCH.",
+   "400 ft.",
+   "350 ft."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Based on operational considerations, a margin may be added to the OCA of a non-precision approach. The result is then called:",
+  "options": [
+   "DH",
+   "MDA",
+   "DA",
+   "MDH"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "As a standard rule, while establishing the instrument departure procedures, the procedure assumes that the aeroplane has a climb gradient of:",
+  "options": [
+   "2,4% with all engines operating and 1,5% with one engine inoperative.",
+   "5% with all engines operating and a climb gradient margin respectively of 0,8%, 0,9%, 1% with two, three and four engines, taking in account one engine inoperative.",
+   "2,4% with two engines, 2,7% with three engines, 3% with four engines.",
+   "3,3% with all engines operating."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "If a stepdown fix is established on the final approach track, a descend shall be made so as to:",
+  "options": [
+   "pass the fix at the rate of descent of 500 ft/min, which is obligatory.",
+   "follow approximately 50 ft above the nominal glide path.",
+   "pass the fix not below the specified crossing altitude.",
+   "leave the intermediate approach altitude step by step until reaching the MAPt."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "The term used to describe the visual phase of flight after completing an instrument approach, to bring an aircraft into position for landing on runway which is not suitably located for straight-in approach, is:",
+  "options": [
+   "contact approach.",
+   "visual manoeuvring (circling).",
+   "aerodrome traffic pattern.",
+   "visual approach."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "A radial is:",
+  "options": [
+   "a magnetic bearing to a VOR station.",
+   "a magnetic bearing extending from a VOR station.",
+   "a QDM.",
+   "a magnetic bearing to or from a VOR station, depending on whether the aircraft is inbound or outbound to or from the VOR."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Who is responsible for the development of the contingency procedures required to cover the case of engine failure during an instrument departure, which occurs after V1?",
+  "options": [
+   "The designer of the procedure (normally the State).",
+   "ATC will provide radar vector for obstacle clearance.",
+   "The operator of the aircraft.",
+   "The pilot in close co-operation with ATC."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "For an instrument departure (SID) what is the procedure design gradient (PDG)?",
+  "options": [
+   "2.5%",
+   "3.3%",
+   "3.5%",
+   "5%"
+  ],
+  "answer": 1
+ },
+ {
+  "question": "For a turning departure turns may be specified at:",
+  "options": [
+   "at a fix.",
+   "an altitude or height.",
+   "at a facility.",
+   "all of the above."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Under which conditions may an aircraft on a straight-in-VOR approach continue its descend below the OCA?",
+  "options": [
+   "When it seems possible to land.",
+   "When the aircraft has the control tower in sight.",
+   "When the aircraft is in visual contact with the ground and with the runway lights in sight.",
+   "When the aircraft is in contact with the ground but not with the runway in sight yet."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "A circling approach is:",
+  "options": [
+   "a visual flight manoeuvre to be performed when radar vectoring is available.",
+   "a visual flight manoeuvre keeping the runway environment in sight while at MDA/H.",
+   "a visual manoeuvre to be conducted only in IMC.",
+   "a visual flight manoeuvre that may be carried out as long as visual ground contact can be maintained."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"TODA\" take-off distance available is:",
+  "options": [
+   "the length of the takeoff run available plus the length of clearway available (if provided).",
+   "the length of the takeoff run available plus the length of the stopway.",
+   "the length of the takeoff run available plus the length of the stopway and clearway (if provided).",
+   "the length of the runway available plus the length of clearway available (if provided)."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "A is defined as an area of specified dimensions enclosing a runway and taxiway to provide for the safety of aircraft operations.",
+  "options": [
+   "strip",
+   "threshold",
+   "obstacle free zone",
+   "shoulder"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The \"stopway\" is a defined rectangular area on the ground at the end of takeoff run available prepared as a suitable area where:",
+  "options": [
+   "a landing aircraft can be stopped if overcoming the end of runway.",
+   "a landing aircraft can be stopped only in emergency.",
+   "an aircraft taking-off or landing can be stopped.",
+   "an aircraft can be stopped in the case of an abandoned takeoff."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What is the colour of runway edge lights?",
+  "options": [
+   "White",
+   "Red",
+   "Yellow",
+   "Blue"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Runway threshold lights shall be:",
+  "options": [
+   "fixed unidirectional lights showing white in the direction of approach to the runway.",
+   "fixed unidirectional lights showing green in the direction of approach to the runway.",
+   "fixed lights showing green or white colours.",
+   "fixed lights green colours."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "\"An area symmetrical about the extended runway centreline and adjacent to the end of the strip primarily intended to reduce the risk of damage to an aeroplane undershooting or overrunning the runway\" is the definition for:",
+  "options": [
+   "clearway.",
+   "stopway.",
+   "runway end safety area.",
+   "none of the above."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which of the following group shows the correct designators for three parallel runways seen from the direction of the approach?",
+  "options": [
+   "29L, 29C, 29R.",
+   "29L, 29, 29R.",
+   "29R, 29C, 29L.",
+   "29, 29C, 29."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Mandatory signs consist of an inscription in on a background.",
+  "options": [
+   "red; white",
+   "yellow; white",
+   "white; red",
+   "white; black"
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Taxiway centreline lights on a taxiway other than an exit taxiway shall be fixed light showing:",
+  "options": [
+   "green",
+   "blue",
+   "white",
+   "yellow"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The colour of a runway designation marking on a paved runway shall be:",
+  "options": [
+   "yellow.",
+   "white.",
+   "contrasting to the runway surface.",
+   "white or yellow."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "Taxiway markings and aircraft stand markings are:",
+  "options": [
+   "yellow",
+   "red",
+   "grey",
+   "white"
+  ],
+  "answer": 0
+ },
+ {
+  "question": "\"ASDA\" (Acceleration Stop Distance Available) is:",
+  "options": [
+   "the length of the takeoff run available plus the length of stopway (if stopway provided).",
+   "the length of the takeoff run available plus the length of the clearway.",
+   "the length of the takeoff run available plus the length of stopway and clearway (if provided).",
+   "the length of the runway plus the length of stopway available (if stopway provided)."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Runway end lights shall be:",
+  "options": [
+   "Fixed unidirectional lights showing red in the direction of the runway.",
+   "Fixed lights showing variable white.",
+   "Fixed lights showing variable red.",
+   "Fixed unidirectional lights showing white in the direction of the runway."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Which of the following describes an \"Location sign\"?",
+  "options": [
+   "Yellow writing on a black background.",
+   "Red writing on a yellow background.",
+   "White writing on a red background.",
+   "Red writing on a white background."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Runway direction is indicated by two digits:",
+  "options": [
+   "the units are expressed in 10° to the nearest 5° of True North.",
+   "the units are expressed in 10° to the nearest 10° of True North.",
+   "the units are expressed in 10° to the nearest 5° of the magnetic compass.",
+   "the units are expressed in 10° to the nearest 10° of the magnetic compass."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "What do alternating green/yellow centreline lights along a taxiway mean?",
+  "options": [
+   "A fast turn off lane.",
+   "An ILS sensitive area.",
+   "Runway proximity.",
+   "A speed restriction area."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "What is the principle requirement for a signals area on an aerodrome?",
+  "options": [
+   "It must be big enough to contain all signals.",
+   "It must be clearly visible from the air.",
+   "It is used for VFR + IFR operations.",
+   "It must be clearly visible from all parts of the manoeuvring area."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "How is a paved pre-threshold area which is greater than 60 m in length but not suitable for use by aircraft, marked?",
+  "options": [
+   "By a white X.",
+   "By a yellow X.",
+   "By yellow chevrons pointing towards the threshold.",
+   "By white arrows directing approaching aircraft to the displaced threshold."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The documents for entry and departure of aircraft:",
+  "options": [
+   "are accepted in hand-written block lettering in ink.",
+   "are accepted at the Contracting State discretion.",
+   "has to be type-written.",
+   "has to be type-written or produced by electronic data processing techniques."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "The Crew Member Certificate (CMC) shall be accepted by each Contracting State for identification purposes:",
+  "options": [
+   "none of the above.",
+   "together with a valid passport.",
+   "together with a visa if required.",
+   "together with a valid flight crew license."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "When a PIC observes that either another aircraft or a surface craft is in distress he shall, unless he is unable, or in the circumstances of the case considers it unreasonable or unnecessary:",
+  "options": [
+   "keep in sight of the craft in distress until such time as his presence is no longer necessary.",
+   "all of the above.",
+   "act as instructed by the rescue co-ordination centre or the air traffic services unit.",
+   "report to the rescue co-ordination centre or the air traffic services as much information as possible."
+  ],
+  "answer": 1
+ },
+ {
+  "question": "If unidentified baggage is found at an airport:",
+  "options": [
+   "the baggage must be placed in a secure and isolated area in case it contains explosive devices.",
+   "it is not to be transported by air.",
+   "the baggage is to be subject to additional security measures.",
+   "the baggage must be searched before loading on to an aeroplane."
+  ],
+  "answer": 0
+ },
+ {
+  "question": "Definition of Security, the ICAO Annex 17, is a combination of measures:",
+  "options": [
+   "intended to safeguard civil aviation against acts of unlawful interference.",
+   "intended to safeguard international civil aviation against acts of unlawful interference.",
+   "and human and material resources intended to safeguard international civil aviation.",
+   "and human and material resources intended to safeguard international civil aviation against acts of unlawful interference."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "Each member state should designate an appropriate authority with its administration to be responsible for the development implementation and maintenance of a national aviation security programme. This programme should apply:",
+  "options": [
+   "only to passengers and aircrew in international civil transport flights.",
+   "only to passangers and aircrew in international civil transport flights and domestic flights.",
+   "to all international civil air transport including aircraft engaged solely in the carriage of cargo and yet to domestic flights at the discretion of each member state.",
+   "only to all international civil transport including aircraft engaged solely in the carriage of cargo."
+  ],
+  "answer": 2
+ },
+ {
+  "question": "Which of the following statements is correct with respect to unlawful interference?",
+  "options": [
+   "Each State shall ensure that aircraft unlawfully seized which have landed in their country are detained and not allowed to leave under any circumstances.",
+   "As Annex 17 does not adequately cover it, the States concerned should communicate between each other when a hijacking occurs.",
+   "Each State shall not provide any air traffic services and navigation aids to aircraft that are unlawfully seized.",
+   "Each State shall ensure that aircraft unlawfully seized which have landed in their country are detained on the ground unless the overriding factor is to protect passenger's lives."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When an accident occurs in the territory of a Contracting State, the investigation will be done by:",
+  "options": [
+   "the State of Registry.",
+   "the State of the Operator.",
+   "the State of Design.",
+   "the State of Occurrence."
+  ],
+  "answer": 3
+ },
+ {
+  "question": "When the accident or the serious incident has occurred in the territory of a non- Contracting State (to ICAO Convention) which does not intend to conduct an investigation in accordance with Annex 13:",
+  "options": [
+   "The State of Registry should attempt to conduct an investigation in cooperation with the State of Occurrence.",
+   "All of the above.",
+   "When the location of the accident cannot definitely be established as being in the territory of any State, the State of Registry shall conduct investigation of the accident.",
+   "The State of Registry should itself conduct an investigation with such information as is available."
+  ],
+  "answer": 1
+ }
+]
